@@ -1,5 +1,7 @@
 # Avery 的 AI 视频风格库
 
+[打开在线风格库](https://averrryhu.github.io/avery-motion-atlas/) · [试用「细节对照」](https://averrryhu.github.io/avery-motion-atlas/studio.html?style=detail-compare)
+
 四个可以换文案或素材的镜头。首页看样片，点进工作台调参数，复制给 AI 的指令，下载保留当前设置的工程。四个首发模板是独立制作的试用样例，覆盖口播、讲解、科普和产品演示。
 
 ![重音留白、旁注接力、逐点成像和细节对照的默认画面](docs/collection.jpg)

@@ -53,7 +53,7 @@ if [[ "$origin_set" == false ]]; then
     fail "创建 $repo 失败。如同名仓库已存在，请在该仓库的本地克隆中发布，或从项目 Settings 核对归属。"
   fi
 fi
-git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push -u origin HEAD:refs/heads/main
+git -c http.version=HTTP/1.1 -c http.postBuffer=16777216 -c credential.helper= -c 'credential.helper=!gh auth git-credential' push -u origin HEAD:refs/heads/main
 
 endpoint="repos/$repo/pages"
 repo_page="https://github.com/$repo"
