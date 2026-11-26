@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111210">
+  <title>灵感收件箱 · Avery 的视频风格收藏库</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./inbox.css">
+  <script src="./inbox.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <nav aria-label="主导航" class="shell nav">
+      <a class="brand" href="./index.html" aria-label="Avery 的视频风格收藏库首页">
+        <img src="./mark.svg" width="32" height="32" alt="">
+        <span>AVERY</span><i aria-hidden="true">/</i><small>MOTION ARCHIVE</small>
+      </a>
+      <a class="back" href="./index.html">返回收藏库</a>
+    </nav>
+  </header>
+  <main class="shell">
+    <section class="intro">
+      <h1>灵感收件箱<span aria-hidden="true">.</span></h1>
+      <p>先记下喜欢的那几秒。草稿保存在当前浏览器，导出后可以整理进公开风格目录。</p>
+    </section>
+    <div class="layout">
+      <section class="form-section" aria-labelledby="form-title">
+        <div class="section-top"><h2 id="form-title">记录一条灵感</h2></div>
+        <form id="inspiration-form">
+          <label for="source">原作链接 <span class="required">必填</span></label>
+          <input id="source" type="url" inputmode="url" placeholder="https://" required>
+          <label for="title">风格或片段名</label>
+          <input id="title" maxlength="100" placeholder="例如，随重音跳出的字幕">
+          <div class="pair">
+            <div><label for="author">作者</label><input id="author" maxlength="100" placeholder="作者或项目名称"></div>
+            <div><label for="time">片段时间</label><input id="time" maxlength="80" placeholder="如 00:12–00:18"></div>
+          </div>
+          <label for="note">喜欢哪一点</label>
+          <textarea id="note" rows="3" maxlength="3000" placeholder="哪一个画面、动作或节奏让你想记下来？"></textarea>
+          <fieldset>
+            <legend>适用场景 <small>可多选</small></legend>
+            <div class="chips">
+              <label><input type="checkbox" name="scene" value="talk"><span>口播包装</span></label>
+              <label><input type="checkbox" name="scene" value="explain"><span>讲解画面</span></label>
+              <label><input type="checkbox" name="scene" value="science"><span>知识科普</span></label>
+              <label><input type="checkbox" name="scene" value="product"><span>产品演示</span></label>
+            </div>
+          </fieldset>
+          <div class="form-actions">
+            <button type="submit" class="primary" id="save">存入收件箱</button>
+            <button type="button" class="outline" id="cancel" hidden>取消编辑</button>
+          </div>
+        </form>
+      </section>
+      <section class="drafts" aria-labelledby="drafts-title">
+        <div class="section-top">
+          <h2 id="drafts-title">我的草稿 <span class="count" id="count">0</span></h2>
+          <button type="button" class="outline" id="download" disabled>导出 JSON</button>
+        </div>
+        <p id="storage-warning" role="status" hidden></p>
+        <div id="items"></div>
+        <noscript>启用 JavaScript 后，即可保存和导出草稿。</noscript>
+        <div class="empty" id="empty">
+          <svg viewBox="0 0 106 82" width="98" height="76" fill="none" aria-hidden="true"><path d="m16 45 19-30h38l18 30v22H16Z" stroke="currentColor" stroke-width="1.4"/><path d="M16 45h23l5 8h18l5-8h24" stroke="currentColor" stroke-width="1.4"/><path d="m34 31 10-16h22l9 16M40 37h26" stroke="currentColor" stroke-width=".8" opacity=".5"/><path d="m49 23 6-10 6 10" stroke="#c2f64b" stroke-width="2"/><path d="M55 13V5" stroke="#c2f64b" stroke-width="2"/></svg>
+          <h3>还没有草稿</h3>
+          <p>存下一个原作链接，它就会出现在这里。</p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

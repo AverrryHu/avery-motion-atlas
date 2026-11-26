@@ -1,0 +1,36 @@
+name: 推荐一个视频风格
+description: 分享一个值得收藏的原片、动效演示或项目
+title: "[推荐] "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: 原作链接
+      description: 填作者原始视频、具体样片或开源项目地址。
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 作者
+  - type: input
+    id: time
+    attributes:
+      label: 值得看的时间段
+      placeholder: "例如 00:12–00:18"
+  - type: checkboxes
+    id: scene
+    attributes:
+      label: 适用场景
+      options:
+        - label: 口播包装
+        - label: 讲解画面
+        - label: 知识科普
+        - label: 产品演示
+  - type: textarea
+    id: detail
+    attributes:
+      label: 哪个设计值得收藏？
+      description: 可以描述一个镜头动作、剪辑点，或整片贯穿的视觉做法。
+    validations:
+      required: true
