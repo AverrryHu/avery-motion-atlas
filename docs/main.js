@@ -107,8 +107,10 @@ function bindPrompt(button, style) {
   };
 }
 
+const activePlayers = new WeakMap();
+
 function createPlayer(container, style, videoId) {
-  container.querySelector("video")?.pause();
+  activePlayers.get(container)?.();
   const shell = make("div", "film-shell");
   const video = make("video");
   video.id = videoId;
@@ -145,20 +147,95 @@ function createPlayer(container, style, videoId) {
   video.addEventListener("error", () => { error.hidden = false; });
   container.replaceChildren(shell, error);
 
+  let frameTarget = null;
+  let seekSourceReady = false;
+  let rangeRequest;
+  let blobUrl;
+  const transfer = new AbortController();
+
+  function dispose() {
+    transfer.abort();
+    video.pause();
+    if (blobUrl) URL.revokeObjectURL(blobUrl);
+    window.removeEventListener("pagehide", leave);
+  }
+  function leave(event) {
+    if (!event.persisted) dispose();
+  }
+  activePlayers.set(container, dispose);
+
+  function resume() {
+    video.play()?.catch(failure => {
+      // Swapping a non-seekable stream for a Blob cancels the old playback request.
+      if (failure.name === "AbortError" || transfer.signal.aborted) return;
+      if (video.error) error.hidden = false;
+      else announce("可点播放器的播放键继续");
+    });
+  }
+
+  function seekLatestFrame() {
+    if (frameTarget === null || !seekSourceReady || video.readyState < 1) return;
+    video.currentTime = frameTarget;
+    frameTarget = null;
+  }
+  video.addEventListener("loadedmetadata", seekLatestFrame);
+
+  // A server that ignores Range can play sequentially and silently reset all seeks to zero.
+  // Probe once, on the first frame jump. A 206 transfers just one byte; a 200 supplies
+  // the file needed to give the browser a seekable, reusable local source.
+  async function prepareSeekSource() {
+    window.addEventListener("pagehide", leave);
+    try {
+      const response = await fetch(style.film, {
+        headers: { Range: "bytes=0-0" },
+        signal: transfer.signal,
+      });
+      if (!response.ok) throw new Error("Seek source unavailable");
+      if (response.status === 206) {
+        seekSourceReady = true;
+        void response.body?.cancel();
+        seekLatestFrame();
+        return;
+      }
+      const blob = await response.blob();
+      if (transfer.signal.aborted) return;
+      const wasPlaying = !video.paused;
+      blobUrl = URL.createObjectURL(blob);
+      video.src = blobUrl;
+      video.load();
+      seekSourceReady = true;
+      if (wasPlaying) resume();
+    } catch (failure) {
+      if (transfer.signal.aborted) return;
+      rangeRequest = null;
+      // A cross-origin or otherwise unavailable probe may still allow a native seek.
+      if (video.readyState >= 1 && frameTarget !== null) video.currentTime = frameTarget;
+      announce("无法预载跳转位置，可使用播放器进度条");
+    }
+  }
+
   function start(at) {
     poster.hidden = true;
     video.removeAttribute("aria-hidden");
     video.tabIndex = 0;
-    if (typeof at === "number") {
-      if (video.readyState >= 1) video.currentTime = at;
-      else video.addEventListener("loadedmetadata", () => { video.currentTime = at; }, {once:true});
-    }
     video.focus({preventScroll:true});
-    const playing = video.play();
-    playing?.catch(() => {
-      if (video.error) error.hidden = false;
-      else announce("可点播放器的播放键继续");
-    });
+    if (Number.isFinite(at)) {
+      frameTarget = at;
+      // Prefer a range the browser already knows, including previously buffered media.
+      const ranges = video.seekable;
+      for (let i = 0; i < ranges.length; i++) {
+        if (at >= ranges.start(i) && at <= ranges.end(i)) {
+          video.currentTime = at;
+          frameTarget = null;
+          break;
+        }
+      }
+      if (frameTarget !== null) {
+        if (seekSourceReady) seekLatestFrame();
+        else if (!rangeRequest) rangeRequest = prepareSeekSource();
+      }
+    }
+    resume();
   }
   poster.addEventListener("click", () => start());
   return start;
@@ -323,7 +400,7 @@ async function renderDetail(style, scenes, sceneId) {
 }
 
 async function init() {
-  const response = await fetch("./styles/index.json");
+  const response = await fetch("./styles/index.json", {cache: "no-cache"});
   if (!response.ok) throw new Error("Index unavailable");
   const {styles, scenes = []} = await response.json();
   if (!Array.isArray(styles) || !styles.length) throw new Error("No styles");
