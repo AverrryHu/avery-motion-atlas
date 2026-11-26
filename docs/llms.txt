@@ -1,0 +1,43 @@
+# Avery 的 AI 视频风格库
+
+给我一个选题和风格名，就可以开始。也可以按场景浏览目录，每种风格附独立导演提示词和原创示例短片。
+
+读取选中风格的 Markdown 全文，把用光、镜头距离、叙述视角、剪辑和声音运用到用户自己的主题。短片是这个风格的一次演绎，具体人物、情节、镜头数与时长由新题材决定。用户给出的素材、片长和平台要求优先。
+
+[机器可读目录](https://averrryhu.github.io/avery-motion-atlas/styles/index.json)
+
+## 午夜电台 · Midnight Frequency
+
+把很大的城市讲得很近。暗处的空间由细小的光源和先于画面传来的声音串起来。
+
+口播 / 讲解
+
+- [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/midnight-frequency/style.md)
+- [样片《城市睡着以后》](https://averrryhu.github.io/avery-motion-atlas/styles/midnight-frequency/film.mp4)
+
+## 纸上调查 · Paper Trail
+
+让观众和你一起读线索。纸张的折痕、边注和相互矛盾的记录推动叙事，直到两件证物彼此印证。
+
+讲解 / 科普
+
+- [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/paper-trail/style.md)
+- [样片《消失的一站》](https://averrryhu.github.io/avery-motion-atlas/styles/paper-trail/film.mp4)
+
+## 微观漫游 · Small Universe
+
+贴近一个平时看不见的变化。让光和焦点带路，在变化真正发生时，把时间留给观众。
+
+科普 / 产品体验
+
+- [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/small-universe/style.md)
+- [样片《两滴之间》](https://averrryhu.github.io/avery-motion-atlas/styles/small-universe/film.mp4)
+
+## 随身影像手记 · Pocket Essay
+
+从第一人称经历讲起。让手边的物件、无意录下的环境声，以及说话时的停顿留下各自的位置。
+
+口播 / 产品体验
+
+- [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/pocket-essay/style.md)
+- [样片《我把手机翻了个面》](https://averrryhu.github.io/avery-motion-atlas/styles/pocket-essay/film.mp4)

@@ -22,7 +22,7 @@
   <main class="shell">
     <section class="intro">
       <h1>灵感收件箱<span aria-hidden="true">.</span></h1>
-      <p>先记下喜欢的那几秒。草稿保存在当前浏览器。把喜欢的动作、重音和画面变化记下来，留给下次做模板时参考。</p>
+      <p>看到喜欢的片子，记下画面给你的感觉、声音怎样带动剪辑，以及换个选题后还想留下什么。草稿保存在当前浏览器。</p>
     </section>
     <div class="layout">
       <section class="form-section" aria-labelledby="form-title">
@@ -31,13 +31,13 @@
           <label for="source">原作链接 <span class="required">必填</span></label>
           <input id="source" type="url" inputmode="url" placeholder="https://" required>
           <label for="title">风格或片段名</label>
-          <input id="title" maxlength="100" placeholder="例如，随重音跳出的字幕">
+          <input id="title" maxlength="100" placeholder="例如，像深夜电台一样的城市随笔">
           <div class="pair">
             <div><label for="author">作者</label><input id="author" maxlength="100" placeholder="作者或项目名称"></div>
-            <div><label for="time">片段时间</label><input id="time" maxlength="80" placeholder="如 00:12–00:18"></div>
+            <div><label for="time">参考时间段（选填）</label><input id="time" maxlength="80" placeholder="如 00:12–00:18"></div>
           </div>
           <label for="note">喜欢哪一点</label>
-          <textarea id="note" rows="3" maxlength="3000" placeholder="哪一个画面、动作或节奏让你想记下来？"></textarea>
+          <textarea id="note" rows="3" maxlength="3000" placeholder="如果换一个题材，你还想保留怎样的质感、视角或节奏？"></textarea>
           <fieldset>
             <legend>适用场景 <small>可多选</small></legend>
             <div class="chips">
@@ -62,7 +62,7 @@
         <div id="items"></div>
         <noscript>启用 JavaScript 后，即可保存和导出草稿。</noscript>
         <div class="empty" id="empty">
-          <svg viewBox="0 0 106 82" width="98" height="76" fill="none" aria-hidden="true"><path d="m16 45 19-30h38l18 30v22H16Z" stroke="currentColor" stroke-width="1.4"/><path d="M16 45h23l5 8h18l5-8h24" stroke="currentColor" stroke-width="1.4"/><path d="m34 31 10-16h22l9 16M40 37h26" stroke="currentColor" stroke-width=".8" opacity=".5"/><path d="m49 23 6-10 6 10" stroke="#c2f64b" stroke-width="2"/><path d="M55 13V5" stroke="#c2f64b" stroke-width="2"/></svg>
+          <svg viewBox="0 0 106 82" width="98" height="76" fill="none" aria-hidden="true"><path d="m16 45 19-30h38l18 30v22H16Z" stroke="currentColor" stroke-width="1.4"/><path d="M16 45h23l5 8h18l5-8h24" stroke="currentColor" stroke-width="1.4"/><path d="m34 31 10-16h22l9 16M40 37h26" stroke="currentColor" stroke-width=".8" opacity=".5"/><path d="m49 23 6-10 6 10" stroke="#e9bb66" stroke-width="2"/><path d="M55 13V5" stroke="#e9bb66" stroke-width="2"/></svg>
           <h3>还没有草稿</h3>
           <p>存下一个原作链接，它就会出现在这里。</p>
         </div>

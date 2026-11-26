@@ -1,0 +1,71 @@
+{
+  "title": "Avery 的 AI 视频风格库",
+  "base": "../",
+  "instructions": "Paths resolve from base, relative to this catalog URL. Read the selected prompt as direction for the new topic. The example film illustrates the look, rhythm and sound.",
+  "styles": [
+    {
+      "id": "midnight-frequency",
+      "name": "午夜电台",
+      "english": "Midnight Frequency",
+      "description": "把很大的城市讲得很近。暗处的空间由细小的光源和先于画面传来的声音串起来。",
+      "scenes": [
+        "口播",
+        "讲解"
+      ],
+      "filmTitle": "城市睡着以后",
+      "logline": "深夜电台的最后一段旋律，从调谐刻度越过屋顶，交给了清晨的鸟鸣。",
+      "duration": 19,
+      "film": "styles/midnight-frequency/film.mp4",
+      "cover": "styles/midnight-frequency/cover.jpg",
+      "prompt": "styles/midnight-frequency/style.md"
+    },
+    {
+      "id": "paper-trail",
+      "name": "纸上调查",
+      "english": "Paper Trail",
+      "description": "让观众和你一起读线索。纸张的折痕、边注和相互矛盾的记录推动叙事，直到两件证物彼此印证。",
+      "scenes": [
+        "讲解",
+        "科普"
+      ],
+      "filmTitle": "消失的一站",
+      "logline": "一张旧车票写着「盐仓」，线路图上却找不到这一站。在虚构的鸥港，一份停站通告给出线索。",
+      "duration": 21,
+      "film": "styles/paper-trail/film.mp4",
+      "cover": "styles/paper-trail/cover.jpg",
+      "prompt": "styles/paper-trail/style.md"
+    },
+    {
+      "id": "small-universe",
+      "name": "微观漫游",
+      "english": "Small Universe",
+      "description": "贴近一个平时看不见的变化。让光和焦点带路，在变化真正发生时，把时间留给观众。",
+      "scenes": [
+        "科普",
+        "产品体验"
+      ],
+      "filmTitle": "两滴之间",
+      "logline": "叶面上，两颗露珠渐渐靠近。从相触到重新平静，微小的形变占满银幕。",
+      "duration": 18,
+      "film": "styles/small-universe/film.mp4",
+      "cover": "styles/small-universe/cover.jpg",
+      "prompt": "styles/small-universe/style.md"
+    },
+    {
+      "id": "pocket-essay",
+      "name": "随身影像手记",
+      "english": "Pocket Essay",
+      "description": "从第一人称经历讲起。让手边的物件、无意录下的环境声，以及说话时的停顿留下各自的位置。",
+      "scenes": [
+        "口播",
+        "产品体验"
+      ],
+      "filmTitle": "我把手机翻了个面",
+      "logline": "吃早饭时，手机一遍遍亮起。我把屏幕扣在桌上，才听见巷口经过的那声车铃。",
+      "duration": 19.5,
+      "film": "styles/pocket-essay/film.mp4",
+      "cover": "styles/pocket-essay/cover.jpg",
+      "prompt": "styles/pocket-essay/style.md"
+    }
+  ]
+}

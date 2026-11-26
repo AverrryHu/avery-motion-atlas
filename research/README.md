@@ -1,7 +1,7 @@
-# 研究资料
+# 风格研究笔记
 
-这里保留早期版本六条候选参考的出处和观察，以及当时自绘的示意。样例的外部视频由原作者托管。它们用于研究，公开模板工作台的样片与工程均从本库读取。
+这里保留用于研究的早期参考、出处和观察。站内的四段提示词和四支短片是为这本风格库独立制作的示例。
 
-- OpenMotion 把参考视频的镜头顺序、时长、转场和可替换素材写入 Motion.md；有可编辑源码的工程可以交给 Agent 改编。这版借用的是交付方式。[项目说明](https://github.com/nexu-io/openmotion/blob/main/README.zh-CN.md) · [可编辑项目与指导模板](https://github.com/nexu-io/openmotion/blob/main/library/templates/README.md)
-- 细节对照参考了 Vincent 对同屏滑动比较这一手法的展示；本库另设计了「全图定位、固定焦点推近、对照、回到全图」的时间线，默认光圈画面和实现独立创作。[Video ShotCraft](https://vincentwei1021.github.io/video-shotcraft/#before-after-slider-scrub)
-- 科技口播的字效、科学可视化和纸面讲解参考来自早期片单，具体作者与链接保存在 references.js。复用外部素材时请参照对应素材的授权和署名要求。
+- Lemo-Opuscar 把导演风格写成独立提示词，配一支短片，供创作者带着自己的题目来使用。这是当前风格库的组织参考。[Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar)
+- OpenMotion 用 Motion.md 组织镜头顺序、转场和素材。需要把风格落成一支具体作品时，可以研究这种执行说明。[OpenMotion](https://github.com/nexu-io/openmotion)
+- 早期的单镜头研究包括 Vincent 的同屏比较，以及科技口播、纸面讲解和科学可视化。作者与具体参考保存在 [references.js](references.js)。[Video ShotCraft](https://vincentwei1021.github.io/video-shotcraft/)

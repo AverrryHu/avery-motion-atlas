@@ -7,7 +7,7 @@ cd -- "$(dirname -- "$0")"
 fail() { printf '\n%s\n' "$*" >&2; exit 1; }
 command -v git >/dev/null || fail '请先在终端运行 xcode-select --install 安装 Git。'
 command -v gh >/dev/null || fail '请先安装 GitHub CLI（https://cli.github.com），再双击发布。'
-[[ -f docs/index.html && -f docs/recipes/talk.js ]] || fail '请先完整解压项目，并保留 docs 文件夹。'
+[[ -f docs/index.html && -f docs/styles/index.json ]] || fail '请先完整解压项目，并保留 docs 文件夹。'
 
 # Read account identity from GitHub. Browser login keeps passwords out of the script.
 if ! account=$(gh api user --jq '[.login, .id] | @tsv' 2>/dev/null); then

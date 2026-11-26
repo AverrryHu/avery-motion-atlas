@@ -1,5 +1,5 @@
 name: 推荐一个视频风格
-description: 分享一个值得收藏的原片、动效演示或项目
+description: 推荐一支原片，写下你想跨选题复用的影像风格
 title: "[推荐] "
 body:
   - type: input
@@ -30,7 +30,7 @@ body:
   - type: textarea
     id: detail
     attributes:
-      label: 哪个设计值得收藏？
-      description: 可以描述一个镜头动作、剪辑点，或整片贯穿的视觉做法。
+      label: 换一个题材，还想保留怎样的风格？
+      description: 可以写镜头离人物有多近、剪辑听从什么、画面和声音给你什么感觉。
     validations:
       required: true

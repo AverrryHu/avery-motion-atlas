@@ -2,67 +2,10 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#111210">
-  <title>模板工作台 · Avery Motion Archive</title>
-  <link rel="icon" href="./mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./studio.css">
-  <script defer src="./recipes/talk.js"></script>
-  <script defer src="./recipes/explain.js"></script>
-  <script defer src="./recipes/science.js"></script>
-  <script defer src="./recipes/product.js"></script>
-  <script defer src="./package.js"></script>
-  <script defer src="./studio.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="refresh" content="0; url=./index.html">
+  <title>进入 Avery 的影像风格库</title>
+  <link rel="canonical" href="./index.html">
 </head>
-<body>
-  <a href="#controls" class="skip">跳到可编辑参数</a>
-  <header class="site-header">
-    <nav class="wrap nav" aria-label="主导航">
-      <a class="brand" href="./index.html"><img src="./mark.svg" width="34" height="34" alt=""><b>AVERY</b><span>/</span><small>MOTION ARCHIVE</small></a>
-      <div class="nav-links"><a class="return-link" href="./index.html#library">返回模板目录</a><a class="return-link" id="portable-preview" href="./preview.mp4" target="_blank" rel="noopener" hidden>看默认样片</a></div>
-    </nav>
-  </header>
-  <main class="wrap" id="study" hidden>
-    <header class="intro">
-      <div class="intro-name"><p id="category" class="category"></p><h1 id="name"></h1><p id="summary" class="summary"></p></div>
-      <div class="edition"><span id="english"></span><small id="spec"></small></div>
-    </header>
-    <div class="workspace">
-      <div class="preview-col">
-        <section class="screen" aria-label="可编辑模板预览">
-          <div class="stage"><canvas width="1280" height="720" id="stage">模板动态预览</canvas></div>
-          <div class="transport">
-            <button id="play" type="button" class="transport-button" aria-label="播放预览"><svg viewBox="0 0 20 20" aria-hidden="true"><path id="play-icon" d="M6 3.5 17 10 6 16.5Z"/></svg></button>
-            <button id="replay" type="button" class="transport-button" aria-label="从头重播" title="从头重播"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" aria-hidden="true"><path d="M4.5 8A6 6 0 1 1 4 12.2M4 4v4.5h4.5"/></svg></button>
-            <input id="timeline" type="range" aria-label="预览时间" min="0" step="0.01" value="0">
-            <span class="clock"><span id="clock">0.0</span> / <span id="length">0</span> s</span>
-          </div>
-        </section>
-        <section class="beats"><h2>镜头节奏</h2><div id="beats" class="beat-list"></div></section>
-      </div>
-      <aside class="inspector" id="controls" aria-labelledby="params-title">
-        <div class="panel-head"><h2 id="params-title">调这条镜头</h2><button id="reset" class="link-button" type="button">恢复默认</button></div>
-        <form id="settings" autocomplete="off"></form>
-        <div class="actions">
-          <button class="primary" type="button" id="download">下载当前模板</button>
-          <button class="secondary" type="button" id="copy">复制 AI 指令</button>
-          <p id="save-hint">模板包保留当前设置，可继续编辑。</p>
-          <p id="notice" class="notice" role="status" aria-live="polite"></p>
-          <textarea id="copy-fallback" aria-label="可手动复制的 AI 指令" hidden readonly rows="5"></textarea>
-        </div>
-      </aside>
-    </div>
-    <section class="recipe-notes">
-      <h2>复用笔记</h2>
-      <p id="idea" class="idea"></p>
-      <div class="notes-grid">
-        <div><h3>保留的动作</h3><ul id="keep"></ul></div>
-        <div><h3>可以替换</h3><ul id="change"></ul></div>
-      </div>
-    </section>
-  </main>
-  <section id="missing" class="wrap missing" hidden><h1>找不到这个模板</h1><a href="./index.html#library">查看模板目录</a></section>
-  <dialog id="sample-dialog" aria-labelledby="sample-heading"><header><h2 id="sample-heading">默认样片</h2><button id="close-sample" type="button" aria-label="关闭默认样片">关闭</button></header><video id="sample-player" controls playsinline preload="none"></video><a id="save-sample">下载默认 MP4</a></dialog>
-  <noscript><p class="wrap">请启用 JavaScript，以便预览和编辑模板。</p></noscript>
-</body>
+<body><p><a href="./index.html">进入 Avery 的影像风格库，观看样片与复制风格提示词。</a></p></body>
 </html>
