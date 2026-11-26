@@ -9,38 +9,62 @@ CATALOG = DOCS / 'styles/index.json'
 SITE = 'https://averrryhu.github.io/avery-motion-atlas/'
 
 
+def check_asset(path):
+    media = DOCS / path
+    if not media.is_file() or not media.stat().st_size:
+        raise ValueError(f'Missing gallery media: {path}')
+
+
 def build_agent_guide():
     catalog = json.loads(CATALOG.read_text(encoding='utf-8'))
-    entries = catalog['styles']
-    ids = set()
+    styles = {entry['id']: entry for entry in catalog['styles']}
+    if len(styles) != len(catalog['styles']):
+        raise ValueError('Style IDs must be unique.')
     lines = [
         '# Avery 的 AI 视频风格库',
         '',
-        '给我一个选题和风格名，就可以开始。也可以按场景浏览目录，每种风格附独立导演提示词和原创示例短片。',
+        '读取选中风格的导演提示词，把镜头、剪辑和声音的做法用到用户的选题。片长、平台、人物和故事随当前任务确定。',
         '',
-        '读取选中风格的 Markdown 全文，把用光、镜头距离、叙述视角、剪辑和声音运用到用户自己的主题。短片是这个风格的一次演绎，具体人物、情节、镜头数与时长由新题材决定。用户给出的素材、片长和平台要求优先。',
+        f'[完整目录 JSON]({urljoin(SITE, "styles/index.json")})',
         '',
-        f'[机器可读目录]({urljoin(SITE, "styles/index.json")})',
+        '## 从场景选风格',
     ]
-    for s in entries:
-        slug = s['id']
-        if slug in ids:
-            raise ValueError(f'Duplicate style ID: {slug}')
-        ids.add(slug)
-        for key in ('prompt', 'film', 'cover'):
-            media = DOCS / s[key]
-            if not media.is_file() or not media.stat().st_size:
-                raise ValueError(f'Missing {key} for {slug}: {media}')
+    seen_scenes = set()
+    for scene in catalog['scenes']:
+        if scene['id'] in seen_scenes:
+            raise ValueError(f'Duplicate scene ID: {scene["id"]}')
+        seen_scenes.add(scene['id'])
+        style = styles[scene['style']]
         lines.extend([
             '',
-            f'## {s["name"]} · {s["english"]}',
+            f'### {scene["name"]} · {style["name"]}',
             '',
-            s['description'],
+            f'示范片是《{style["filmTitle"]}》。换一个选题可以拍《{scene["topic"]}》。{scene["application"]}',
             '',
-            ' / '.join(s['scenes']),
+            f'[导演提示词]({urljoin(SITE, style["prompt"])}) · [看场景示例]({SITE}?scene={scene["id"]})',
+        ])
+    lines.extend(['', '## 全部风格'])
+    for style in styles.values():
+        for key in ('prompt', 'film', 'cover'):
+            check_asset(style[key])
+        last_frame = -1
+        for beat in style.get('beats', []):
+            if not last_frame < beat['at'] < style['duration'] or not beat['label'].strip():
+                raise ValueError(f'Invalid still in {style["id"]}: {beat}')
+            last_frame = beat['at']
+            check_asset(beat['image'])
+        lines.extend([
             '',
-            f'- [导演提示词]({urljoin(SITE, s["prompt"])})',
-            f'- [样片《{s["filmTitle"]}》]({urljoin(SITE, s["film"])})',
+            f'### {style["name"]} · {style["english"]}',
+            '',
+            style['description'],
+            '',
+            ' / '.join(style['scenes']),
+            '',
+            f'- 画面：{style["look"]}',
+            f'- 节奏：{style["pacing"]}',
+            f'- [导演提示词]({urljoin(SITE, style["prompt"])})',
+            f'- [样片《{style["filmTitle"]}》]({urljoin(SITE, style["film"])})',
         ])
     (DOCS / 'llms.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
 

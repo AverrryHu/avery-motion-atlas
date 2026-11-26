@@ -17,7 +17,26 @@
       "duration": 19,
       "film": "styles/midnight-frequency/film.mp4",
       "cover": "styles/midnight-frequency/cover.jpg",
-      "prompt": "styles/midnight-frequency/style.md"
+      "prompt": "styles/midnight-frequency/style.md",
+      "look": "在暗处找一盏有来处的光，沿着它看清一个物件和正在做事的人。",
+      "pacing": "让声音先传到下个空间，镜头随后跟过去，停到一个小动作完成。",
+      "beats": [
+        {
+          "at": 5.75,
+          "label": "调谐刻度在暗处发亮",
+          "image": "styles/midnight-frequency/frame-1.jpg"
+        },
+        {
+          "at": 11.25,
+          "label": "播音员守在话筒旁",
+          "image": "styles/midnight-frequency/frame-2.jpg"
+        },
+        {
+          "at": 16.5,
+          "label": "发射塔外，晨光漫开",
+          "image": "styles/midnight-frequency/frame-3.jpg"
+        }
+      ]
     },
     {
       "id": "paper-trail",
@@ -33,7 +52,26 @@
       "duration": 21,
       "film": "styles/paper-trail/film.mp4",
       "cover": "styles/paper-trail/cover.jpg",
-      "prompt": "styles/paper-trail/style.md"
+      "prompt": "styles/paper-trail/style.md",
+      "look": "把票据、地图和通告放在同一张桌上，带着上一个疑问读下一件证物。",
+      "pacing": "新线索出现时切到近处，读到关键字时停下来，让观众自己连起来。",
+      "beats": [
+        {
+          "at": 6.75,
+          "label": "旧票上圈出「盐仓」",
+          "image": "styles/paper-trail/frame-1.jpg"
+        },
+        {
+          "at": 11.7,
+          "label": "地图上少了这一站",
+          "image": "styles/paper-trail/frame-2.jpg"
+        },
+        {
+          "at": 15.8,
+          "label": "通告写明停站的缘由",
+          "image": "styles/paper-trail/frame-3.jpg"
+        }
+      ]
     },
     {
       "id": "small-universe",
@@ -49,7 +87,26 @@
       "duration": 18,
       "film": "styles/small-universe/film.mp4",
       "cover": "styles/small-universe/cover.jpg",
-      "prompt": "styles/small-universe/style.md"
+      "prompt": "styles/small-universe/style.md",
+      "look": "逐渐贴近表面，用侧光照亮边缘，让微小的形变占满画面。",
+      "pacing": "等待时稳住镜头，变化发生时拉近，平息后再退远看一次。",
+      "beats": [
+        {
+          "at": 5.5,
+          "label": "两颗露珠沿叶脉靠近",
+          "image": "styles/small-universe/frame-1.jpg"
+        },
+        {
+          "at": 10.75,
+          "label": "相触的边缘并拢",
+          "image": "styles/small-universe/frame-2.jpg"
+        },
+        {
+          "at": 15.5,
+          "label": "退远看合成的一滴",
+          "image": "styles/small-universe/frame-3.jpg"
+        }
+      ]
     },
     {
       "id": "pocket-essay",
@@ -65,7 +122,91 @@
       "duration": 19.5,
       "film": "styles/pocket-essay/film.mp4",
       "cover": "styles/pocket-essay/cover.jpg",
-      "prompt": "styles/pocket-essay/style.md"
+      "prompt": "styles/pocket-essay/style.md",
+      "look": "沿着第一人称的视线，看一眼手边的东西，再抬眼看看周围。",
+      "pacing": "分心时切近，重新专注时把镜头留久一些，让现场声接上。",
+      "beats": [
+        {
+          "at": 6,
+          "label": "屏幕亮起，视线被拉走",
+          "image": "styles/pocket-essay/frame-1.jpg"
+        },
+        {
+          "at": 10.5,
+          "label": "手边的手机扣在桌上",
+          "image": "styles/pocket-essay/frame-2.jpg"
+        },
+        {
+          "at": 16.5,
+          "label": "抬眼看见巷口的单车",
+          "image": "styles/pocket-essay/frame-3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tactile-test",
+      "name": "手感实测",
+      "english": "Touch Test",
+      "description": "用一次看得清、听得见的操作，拍出产品在手里的感觉。",
+      "scenes": [
+        "产品体验",
+        "讲解"
+      ],
+      "filmTitle": "把音量拧小一点",
+      "logline": "桌面上的音乐有点吵。手指落在金属旋钮上，拧了一下，房间的声音随之改变。",
+      "duration": 17,
+      "film": "styles/tactile-test/film.mp4",
+      "cover": "styles/tactile-test/cover.jpg",
+      "prompt": "styles/tactile-test/style.md",
+      "look": "让手、控制部件和使用后的变化在同一个空间里可以对照。",
+      "pacing": "在手碰到产品前留一点时间，操作发生时跟紧，再让结果留在画面里。",
+      "beats": [
+        {
+          "at": 2,
+          "label": "先听桌上音箱的音乐",
+          "image": "styles/tactile-test/frame-1.jpg"
+        },
+        {
+          "at": 10,
+          "label": "旋钮转动，音乐变轻",
+          "image": "styles/tactile-test/frame-2.jpg"
+        },
+        {
+          "at": 14.7,
+          "label": "安静下来，听见笔尖",
+          "image": "styles/tactile-test/frame-3.jpg"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "talk",
+      "name": "口播叙事",
+      "style": "pocket-essay",
+      "topic": "我第一次带机器狗下楼",
+      "application": "讲到等电梯时，把镜头让给停在门前的机器狗；留住电梯的叮声，再接回你的感受。"
+    },
+    {
+      "id": "explain",
+      "name": "知识讲解",
+      "style": "paper-trail",
+      "topic": "「保存」图标为什么长这样？",
+      "application": "把一张软盘、旧软件截图和今天的保存按钮摆在一起，让观众先认出轮廓，再解释它们的关系。"
+    },
+    {
+      "id": "science",
+      "name": "科普可视化",
+      "style": "small-universe",
+      "topic": "一滴墨落进清水，会怎样散开？",
+      "application": "先让人认出水杯，再贴近墨水的边缘。等第一缕颜色分开时多停一会儿，让变化自己说明问题。"
+    },
+    {
+      "id": "product",
+      "name": "产品体验",
+      "style": "tactile-test",
+      "topic": "这颗键盘旋钮，盲操作好用吗？",
+      "application": "用一次真实操作回答：手离开键盘、摸到旋钮、转动；把手指的迟疑和声音变化都保留下来。"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # 风格研究笔记
 
-这里保留用于研究的早期参考、出处和观察。站内的四段提示词和四支短片是为这本风格库独立制作的示例。
+这里保留用于研究的早期参考、出处和观察。站内的提示词和短片是为这本风格库独立制作的示例。
 
 - Lemo-Opuscar 把导演风格写成独立提示词，配一支短片，供创作者带着自己的题目来使用。这是当前风格库的组织参考。[Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar)
 - OpenMotion 用 Motion.md 组织镜头顺序、转场和素材。需要把风格落成一支具体作品时，可以研究这种执行说明。[OpenMotion](https://github.com/nexu-io/openmotion)

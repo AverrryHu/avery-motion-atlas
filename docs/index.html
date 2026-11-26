@@ -3,51 +3,55 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#10110e">
-  <meta name="description" content="Avery 的 AI 视频风格库。看一支原创短片，带走它的导演描述，让 AI 用你的题材拍一部新片。">
-  <title>Avery 的 AI 视频风格库 · Motion Atlas</title>
+  <meta name="theme-color" content="#f7f6f0">
+  <meta name="description" content="Avery 的 AI 影像风格库。按口播、讲解、科普和产品体验选片，观看原创样片，把风格提示词带给自己的 AI。">
+  <title>Avery 影像风格库 · Motion Atlas</title>
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./main.css">
   <script defer src="./main.js"></script>
 </head>
 <body data-page="home" id="top">
-  <a class="skip" href="#catalog">跳到风格目录</a>
-  <header class="mast">
-    <div class="shell mast-inner">
-      <a class="identity" href="./index.html" aria-label="Avery 的 AI 视频风格库首页"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><span class="wordmark">Avery<span>.</span></span><span class="brand-name">影像风格库</span></a>
-      <nav aria-label="主导航"><a href="#catalog">风格目录</a><a href="./llms.txt">Agent 索引 <span aria-hidden="true">↗</span></a></nav>
-    </div>
-  </header>
-  <main>
-    <section class="feature" aria-labelledby="feature-name" id="feature" aria-busy="true">
-      <img class="feature-art" id="feature-art" alt="" fetchpriority="high" hidden>
-      <div class="feature-shadow"></div>
-      <div class="shell feature-inner">
-        <div class="feature-copy">
-          <p class="eyebrow feature-kicker"><span class="live-dot"></span>本期放映<span class="kicker-line"></span><span lang="en" id="feature-english"></span></p>
-          <h1 id="feature-name">影像风格库</h1>
-          <p class="feature-description" id="feature-desc"></p>
-          <div class="actions" id="feature-actions" hidden>
-            <button class="button primary" id="play-feature" type="button"><span class="play-symbol" aria-hidden="true"></span>播放样片</button>
-            <button class="button on-image" id="copy-feature" type="button"><span class="copy-symbol" aria-hidden="true"></span>复制风格 Prompt</button>
-          </div>
+  <a class="skip" href="#scene-picker">跳到场景选择</a>
+  <header class="mast"><div class="shell mast-row">
+    <a class="identity" href="./index.html" aria-label="Avery 影像风格库首页"><span class="wordmark" lang="en">Avery<span>.</span></span><span class="brand-title">影像风格库</span></a>
+    <nav aria-label="主导航"><a href="#catalog">全部风格</a><a class="github" href="https://github.com/AverrryHu/avery-motion-atlas">GitHub <span aria-hidden="true">↗</span></a></nav>
+  </div></header>
+  <main class="shell">
+    <section class="intro" aria-labelledby="page-title">
+      <h1 id="page-title">这条视频，<em>怎么拍？</em></h1>
+      <p>按场景看样片，选一种喜欢的风格。<br class="desktop-break">复制提示词，交给 AI 拍你的选题。</p>
+    </section>
+    <section id="scene-picker" class="selector" aria-label="按使用场景选样片">
+      <div id="scene-options" class="scene-options" role="group" aria-label="视频场景"></div>
+    </section>
+    <section id="feature" class="feature" aria-labelledby="feature-name" hidden>
+      <div id="feature-player" class="player"></div>
+      <div class="feature-copy">
+        <div class="feature-head">
+          <p class="field-label">推荐风格</p>
+          <h2 id="feature-name"></h2>
+          <p id="feature-desc" class="body-copy"></p>
         </div>
-        <div class="feature-caption" id="feature-caption" hidden><div><span class="caption-label">示范短片</span><span id="feature-film"></span><span class="duration" id="feature-time"></span></div><a id="open-feature">阅读风格描述 <span aria-hidden="true">↗</span></a></div>
+        <div class="topic">
+          <p class="field-label">换个选题试试</p>
+          <h3 id="topic-title"></h3>
+          <p id="topic-how"></p>
+        </div>
+        <div class="feature-actions">
+          <button id="copy-feature" class="button primary" type="button"><span class="copy-glyph" aria-hidden="true"></span>复制风格提示词</button>
+          <a id="open-feature" class="text-link">看风格拆解 <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
-    <section class="shell library" id="catalog" aria-labelledby="library-title">
-      <div class="library-top"><h2 id="library-title">风格目录</h2><div id="filters" class="filters" role="group" aria-label="按使用场景筛选"></div></div>
-      <p id="results-count" class="sr" role="status"></p>
+    <p role="status" class="sr" id="selection-status"></p>
+    <section id="catalog" class="catalog" aria-labelledby="catalog-title">
+      <div class="section-title"><h2 id="catalog-title">全部风格</h2><span id="style-count" class="count" hidden></span></div>
       <div class="cards" id="cards"></div>
     </section>
-    <p class="load-error shell" id="load-error" hidden>暂时无法打开风格目录。<a href="./styles/index.json">查看原始索引</a></p>
-    <noscript><p class="shell"><a href="./styles/index.json">查看风格、样片和 Prompt 索引</a></p></noscript>
+    <p class="error" id="load-error" hidden>风格目录暂时无法读取。<a href="./llms.txt">查看文字版目录</a></p>
+    <noscript><p class="error">此页面需要 JavaScript 来播放和选择样片。<a href="./llms.txt">查看文字版目录和短片链接</a></p></noscript>
   </main>
-  <footer class="footer"><div class="shell footer-inner"><span>Avery 胡同学 <span class="footer-divider">/</span> Motion Atlas</span><a href="#top">回到顶部 ↑</a></div></footer>
-  <dialog id="screening" class="screening" aria-labelledby="screening-title">
-    <div class="screening-head"><h2 id="screening-title">短片放映</h2><button type="button" id="close-screening">关闭 <span aria-hidden="true">×</span></button></div>
-    <video id="screening-video" controls playsinline preload="none"></video>
-  </dialog>
+  <footer class="footer"><div class="shell foot-row"><span>Avery 胡同学 <span class="footer-slash">/</span> Motion Atlas</span><a href="./llms.txt">给 Agent 的目录 <span aria-hidden="true">↗</span></a></div></footer>
   <div id="notice" class="notice" role="status" aria-live="polite"></div>
 </body>
 </html>

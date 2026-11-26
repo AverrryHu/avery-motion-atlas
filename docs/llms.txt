@@ -1,43 +1,88 @@
 # Avery 的 AI 视频风格库
 
-给我一个选题和风格名，就可以开始。也可以按场景浏览目录，每种风格附独立导演提示词和原创示例短片。
+读取选中风格的导演提示词，把镜头、剪辑和声音的做法用到用户的选题。片长、平台、人物和故事随当前任务确定。
 
-读取选中风格的 Markdown 全文，把用光、镜头距离、叙述视角、剪辑和声音运用到用户自己的主题。短片是这个风格的一次演绎，具体人物、情节、镜头数与时长由新题材决定。用户给出的素材、片长和平台要求优先。
+[完整目录 JSON](https://averrryhu.github.io/avery-motion-atlas/styles/index.json)
 
-[机器可读目录](https://averrryhu.github.io/avery-motion-atlas/styles/index.json)
+## 从场景选风格
 
-## 午夜电台 · Midnight Frequency
+### 口播叙事 · 随身影像手记
+
+示范片是《我把手机翻了个面》。换一个选题可以拍《我第一次带机器狗下楼》。讲到等电梯时，把镜头让给停在门前的机器狗；留住电梯的叮声，再接回你的感受。
+
+[导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/pocket-essay/style.md) · [看场景示例](https://averrryhu.github.io/avery-motion-atlas/?scene=talk)
+
+### 知识讲解 · 纸上调查
+
+示范片是《消失的一站》。换一个选题可以拍《「保存」图标为什么长这样？》。把一张软盘、旧软件截图和今天的保存按钮摆在一起，让观众先认出轮廓，再解释它们的关系。
+
+[导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/paper-trail/style.md) · [看场景示例](https://averrryhu.github.io/avery-motion-atlas/?scene=explain)
+
+### 科普可视化 · 微观漫游
+
+示范片是《两滴之间》。换一个选题可以拍《一滴墨落进清水，会怎样散开？》。先让人认出水杯，再贴近墨水的边缘。等第一缕颜色分开时多停一会儿，让变化自己说明问题。
+
+[导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/small-universe/style.md) · [看场景示例](https://averrryhu.github.io/avery-motion-atlas/?scene=science)
+
+### 产品体验 · 手感实测
+
+示范片是《把音量拧小一点》。换一个选题可以拍《这颗键盘旋钮，盲操作好用吗？》。用一次真实操作回答：手离开键盘、摸到旋钮、转动；把手指的迟疑和声音变化都保留下来。
+
+[导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/tactile-test/style.md) · [看场景示例](https://averrryhu.github.io/avery-motion-atlas/?scene=product)
+
+## 全部风格
+
+### 午夜电台 · Midnight Frequency
 
 把很大的城市讲得很近。暗处的空间由细小的光源和先于画面传来的声音串起来。
 
 口播 / 讲解
 
+- 画面：在暗处找一盏有来处的光，沿着它看清一个物件和正在做事的人。
+- 节奏：让声音先传到下个空间，镜头随后跟过去，停到一个小动作完成。
 - [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/midnight-frequency/style.md)
 - [样片《城市睡着以后》](https://averrryhu.github.io/avery-motion-atlas/styles/midnight-frequency/film.mp4)
 
-## 纸上调查 · Paper Trail
+### 纸上调查 · Paper Trail
 
 让观众和你一起读线索。纸张的折痕、边注和相互矛盾的记录推动叙事，直到两件证物彼此印证。
 
 讲解 / 科普
 
+- 画面：把票据、地图和通告放在同一张桌上，带着上一个疑问读下一件证物。
+- 节奏：新线索出现时切到近处，读到关键字时停下来，让观众自己连起来。
 - [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/paper-trail/style.md)
 - [样片《消失的一站》](https://averrryhu.github.io/avery-motion-atlas/styles/paper-trail/film.mp4)
 
-## 微观漫游 · Small Universe
+### 微观漫游 · Small Universe
 
 贴近一个平时看不见的变化。让光和焦点带路，在变化真正发生时，把时间留给观众。
 
 科普 / 产品体验
 
+- 画面：逐渐贴近表面，用侧光照亮边缘，让微小的形变占满画面。
+- 节奏：等待时稳住镜头，变化发生时拉近，平息后再退远看一次。
 - [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/small-universe/style.md)
 - [样片《两滴之间》](https://averrryhu.github.io/avery-motion-atlas/styles/small-universe/film.mp4)
 
-## 随身影像手记 · Pocket Essay
+### 随身影像手记 · Pocket Essay
 
 从第一人称经历讲起。让手边的物件、无意录下的环境声，以及说话时的停顿留下各自的位置。
 
 口播 / 产品体验
 
+- 画面：沿着第一人称的视线，看一眼手边的东西，再抬眼看看周围。
+- 节奏：分心时切近，重新专注时把镜头留久一些，让现场声接上。
 - [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/pocket-essay/style.md)
 - [样片《我把手机翻了个面》](https://averrryhu.github.io/avery-motion-atlas/styles/pocket-essay/film.mp4)
+
+### 手感实测 · Touch Test
+
+用一次看得清、听得见的操作，拍出产品在手里的感觉。
+
+产品体验 / 讲解
+
+- 画面：让手、控制部件和使用后的变化在同一个空间里可以对照。
+- 节奏：在手碰到产品前留一点时间，操作发生时跟紧，再让结果留在画面里。
+- [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/tactile-test/style.md)
+- [样片《把音量拧小一点》](https://averrryhu.github.io/avery-motion-atlas/styles/tactile-test/film.mp4)

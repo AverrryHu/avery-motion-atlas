@@ -81,106 +81,214 @@ async function copyContent(content, message) {
   else manualCopy(content);
 }
 
-function filmCard(style) {
-  const article = make("article", "film-card");
-  const link = make("a", "card-link");
-  link.href = detailLink(style.id);
-  link.setAttribute("aria-label", style.name + "，观看《" + style.filmTitle + "》并查看风格描述");
-  const picture = make("div", "card-art");
-  const img = make("img");
-  img.src = style.cover;
-  img.alt = "";
-  img.loading = "lazy";
-  img.decoding = "async";
-  img.width = 960;
-  img.height = 540;
-  picture.append(img, make("span", "duration", durationText(style.duration)));
-  const meta = make("div", "card-meta");
-  const english = make("span", "card-english", style.english);
-  english.lang = "en";
-  meta.append(make("span", "card-scenes", style.scenes.join(" / ")), english);
-  const heading = make("div", "card-title");
-  const arrow = make("span", "", "↗");
-  arrow.setAttribute("aria-hidden", "true");
-  heading.append(make("h3", "", style.name), arrow);
-  link.append(picture, meta, heading, make("p", "card-description", style.description));
-  article.append(link);
-  return article;
+const promptCache = new Map();
+
+function cachedPrompt(path) {
+  if (!promptCache.has(path)) {
+    const pending = readPrompt(path).catch(error => {
+      promptCache.delete(path);
+      throw error;
+    });
+    promptCache.set(path, pending);
+  }
+  return promptCache.get(path);
+}
+
+function bindPrompt(button, style) {
+  let ready = "";
+  cachedPrompt(style.prompt).then(text => { ready = text; }).catch(() => {});
+  button.onclick = async () => {
+    try {
+      const text = ready || await cachedPrompt(style.prompt);
+      await copyContent(text, "已复制风格提示词，可和你的选题一起发给 AI");
+    } catch {
+      announce("提示词暂时无法读取，可在风格详情打开 Markdown 原文");
+    }
+  };
+}
+
+function createPlayer(container, style, videoId) {
+  container.querySelector("video")?.pause();
+  const shell = make("div", "film-shell");
+  const video = make("video");
+  video.id = videoId;
+  video.controls = true;
+  video.playsInline = true;
+  video.preload = "none";
+  video.poster = style.cover;
+  video.src = style.film;
+  video.tabIndex = -1;
+  video.setAttribute("aria-label", "示例短片《" + style.filmTitle + "》");
+  video.setAttribute("aria-hidden", "true");
+
+  const poster = make("button", "poster");
+  poster.type = "button";
+  poster.setAttribute("aria-label", "播放样片《" + style.filmTitle + "》，" + style.duration + " 秒");
+  const photo = make("img");
+  photo.src = style.cover;
+  photo.alt = "";
+  photo.fetchPriority = "high";
+  const overlay = make("span", "poster-info");
+  const titles = make("span");
+  titles.append(make("span", "poster-label", "有声样片 / " + durationText(style.duration)), make("strong", "poster-title", style.filmTitle));
+  const play = make("span", "play-circle");
+  play.setAttribute("aria-hidden", "true");
+  overlay.append(titles, play);
+  poster.append(photo, overlay);
+  shell.append(video, poster);
+
+  const error = make("p", "film-error", "浏览器未能播放短片。");
+  const direct = make("a", "", "打开 MP4");
+  direct.href = style.film;
+  error.append(direct);
+  error.hidden = true;
+  video.addEventListener("error", () => { error.hidden = false; });
+  container.replaceChildren(shell, error);
+
+  function start(at) {
+    poster.hidden = true;
+    video.removeAttribute("aria-hidden");
+    video.tabIndex = 0;
+    if (typeof at === "number") {
+      if (video.readyState >= 1) video.currentTime = at;
+      else video.addEventListener("loadedmetadata", () => { video.currentTime = at; }, {once:true});
+    }
+    video.focus({preventScroll:true});
+    const playing = video.play();
+    playing?.catch(() => {
+      if (video.error) error.hidden = false;
+      else announce("可点播放器的播放键继续");
+    });
+  }
+  poster.addEventListener("click", () => start());
+  return start;
 }
 
 function renderCatalog(styles) {
-  const filters = byId("filters");
-  const cards = byId("cards");
-  const scenes = [...new Set(styles.flatMap(style => style.scenes))];
-  const filtersByScene = new Map();
-  function select(scene) {
-    const visible = scene ? styles.filter(style => style.scenes.includes(scene)) : styles;
-    for (const [value, button] of filtersByScene) {
-      button.setAttribute("aria-pressed", String(scene === value));
-    }
-    cards.replaceChildren(...visible.map(filmCard));
-    byId("results-count").textContent = (scene || "全部场景") + "，共 " + visible.length + " 种风格";
+  const cards = styles.map(style => {
+    const item = make("article", "card");
+    const link = make("a", "card-link");
+    link.href = detailLink(style.id);
+    const picture = make("div", "card-art");
+    const img = make("img");
+    img.src = style.cover;
+    img.alt = "";
+    img.width = 960;
+    img.height = 540;
+    img.loading = "lazy";
+    picture.append(img, make("span", "duration", durationText(style.duration)));
+    const heading = make("div", "card-title");
+    const arrow = make("span", "", "↗");
+    arrow.setAttribute("aria-hidden", "true");
+    heading.append(make("h3", "", style.name), arrow);
+    link.append(picture, make("p", "card-meta", style.scenes.join(" / ")), heading, make("p", "card-desc", style.description));
+    item.append(link);
+    return item;
+  });
+  byId("cards").replaceChildren(...cards);
+  const count = byId("style-count");
+  count.textContent = styles.length + " 种风格";
+  count.hidden = false;
+}
+
+const scenePaths = {
+  talk: ["M12 15a4 4 0 0 0 4-4V7a4 4 0 0 0-8 0v4a4 4 0 0 0 4 4Z","M5.5 10.5a6.5 6.5 0 0 0 13 0M12 17.5V21m-3 0h6"],
+  explain: ["M3 5.5c3-1.2 5.9-.9 9 1.2 3.1-2.1 6-2.4 9-1.2v13c-3-1.2-5.9-.9-9 1.2-3.1-2.1-6-2.4-9-1.2z","M12 6.7v13"],
+  science: ["M9 3h6m-5 0v6l-6 9.8A1.4 1.4 0 0 0 5.2 21h13.6a1.4 1.4 0 0 0 1.2-2.2L14 9V3","M7.7 15h8.6"],
+  product: ["m12 2.8 8.7 4.8v9L12 21.5l-8.7-4.9v-9z","m3.6 7.8 8.4 4.8 8.4-4.8M12 12.6v8.5"]
+};
+
+function sceneIcon(id) {
+  const paths = scenePaths[id];
+  if (!paths) return null;
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("fill", "none");
+  svg.setAttribute("stroke", "currentColor");
+  svg.setAttribute("stroke-linecap", "round");
+  svg.setAttribute("stroke-linejoin", "round");
+  svg.setAttribute("aria-hidden", "true");
+  for (const line of paths) {
+    const path = document.createElementNS(ns, "path");
+    path.setAttribute("d", line);
+    svg.append(path);
   }
-  for (const scene of [null, ...scenes]) {
-    const button = make("button", "", scene || "全部");
+  return svg;
+}
+
+function renderHome(styles, scenes) {
+  renderCatalog(styles);
+  const available = scenes.filter(scene => styles.some(style => style.id === scene.style));
+  if (!available.length) throw new Error("No scenes");
+  const buttons = new Map();
+  let currentId;
+  function select(id) {
+    const scene = available.find(item => item.id === id) || available[0];
+    if (currentId === scene.id) return;
+    currentId = scene.id;
+    const style = styles.find(item => item.id === scene.style);
+    for (const [key, button] of buttons) button.setAttribute("aria-pressed", String(key === scene.id));
+    createPlayer(byId("feature-player"), style, "feature-video");
+    byId("feature-name").textContent = style.name;
+    byId("feature-desc").textContent = style.description;
+    byId("topic-title").textContent = scene.topic;
+    byId("topic-how").textContent = scene.application;
+    const link = new URL(detailLink(style.id), location.href);
+    link.searchParams.set("scene", scene.id);
+    byId("open-feature").href = link.href;
+    bindPrompt(byId("copy-feature"), style);
+    byId("feature").hidden = false;
+    byId("selection-status").textContent = scene.name + "，推荐风格：" + style.name;
+  }
+  for (const scene of available) {
+    const button = make("button", "scene-choice");
     button.type = "button";
-    button.addEventListener("click", () => select(scene));
-    filtersByScene.set(scene, button);
-    filters.append(button);
+    const icon = sceneIcon(scene.id);
+    if (icon) button.append(icon);
+    button.append(make("span", "", scene.name));
+    button.setAttribute("aria-controls", "feature");
+    button.addEventListener("click", () => {
+      if (currentId === scene.id) return;
+      const url = new URL(location.href);
+      url.searchParams.set("scene", scene.id);
+      url.hash = "";
+      history.pushState(null, "", url);
+      select(scene.id);
+    });
+    buttons.set(scene.id, button);
+    byId("scene-options").append(button);
   }
-  select(null);
+  function fromLocation() { select(new URLSearchParams(location.search).get("scene")); }
+  fromLocation();
+  window.addEventListener("popstate", fromLocation);
 }
 
-function renderFeature(style) {
-  const art = byId("feature-art");
-  art.src = style.cover;
-  art.hidden = false;
-  byId("feature-english").textContent = style.english;
-  byId("feature-name").textContent = style.name;
-  byId("feature-desc").textContent = style.description;
-  byId("feature-film").textContent = "《" + style.filmTitle + "》";
-  byId("feature-time").textContent = durationText(style.duration);
-  byId("open-feature").href = detailLink(style.id);
-  byId("feature-caption").hidden = false;
-
-  const screening = byId("screening");
-  const video = byId("screening-video");
-  const title = "《" + style.filmTitle + "》";
-  byId("screening-title").textContent = title;
-  video.setAttribute("aria-label", "播放" + title);
-  video.poster = style.cover;
-  video.src = style.film;
-  byId("play-feature").addEventListener("click", () => {
-    screening.showModal();
-    const playback = video.play();
-    if (playback) playback.catch(() => { video.focus(); });
+function renderFrames(style, play) {
+  if (!style.beats?.length) return;
+  const buttons = style.beats.map(beat => {
+    const button = make("button", "frame");
+    button.type = "button";
+    button.setAttribute("aria-label", "从 " + beat.at + " 秒播放，" + beat.label);
+    const picture = make("span", "frame-art");
+    const img = make("img");
+    img.loading = "lazy";
+    img.src = beat.image;
+    img.alt = "";
+    picture.append(img, make("span", "frame-time", durationText(Math.floor(beat.at)) || "0:00"));
+    button.append(picture, make("span", "frame-caption", beat.label));
+    button.addEventListener("click", () => {
+      byId("detail-player").scrollIntoView({block:"center"});
+      play(Number(beat.at));
+    });
+    return button;
   });
-  byId("close-screening").addEventListener("click", () => screening.close());
-  screening.addEventListener("close", () => { video.pause(); });
-  screening.addEventListener("click", event => {
-    if (event.target !== screening) return;
-    const bounds = screening.getBoundingClientRect();
-    if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) screening.close();
-  });
-
-  const copy = byId("copy-feature");
-  let prompt = "";
-  // Cache the body ahead of the click so clipboard access retains the user's gesture.
-  readPrompt(style.prompt).then(content => { prompt = content; }).catch(() => {});
-  copy.addEventListener("click", async () => {
-    try {
-      if (!prompt) prompt = await readPrompt(style.prompt);
-      await copyContent(prompt, "已复制风格 Prompt");
-    } catch {
-      announce("风格描述暂时无法读取，请打开详情重试");
-    }
-  });
-  byId("feature-actions").hidden = false;
-  byId("feature").setAttribute("aria-busy", "false");
+  byId("frames").replaceChildren(...buttons);
+  byId("frames-section").hidden = false;
 }
 
-async function renderDetail(style) {
-  document.title = style.name + " · Avery 的 AI 视频风格库";
+async function renderDetail(style, scenes, sceneId) {
+  document.title = style.name + " · Avery 影像风格库";
   document.querySelector('meta[name="description"]').content = style.description;
   const raw = new URL(style.prompt, document.baseURI).href;
   const alternate = make("link");
@@ -188,30 +296,27 @@ async function renderDetail(style) {
   alternate.type = "text/markdown";
   alternate.href = raw;
   document.head.append(alternate);
+  if (scenes.some(scene => scene.id === sceneId)) byId("back").href = "./index.html?scene=" + encodeURIComponent(sceneId);
   byId("detail-name").textContent = style.name;
-  byId("detail-english").textContent = style.english;
-  byId("detail-desc").textContent = style.description;
-  byId("detail-scenes").textContent = style.scenes.join(" / ");
+  byId("detail-en").textContent = style.english;
   byId("film-title").textContent = "《" + style.filmTitle + "》";
-  byId("detail-logline").textContent = style.logline;
-  byId("detail-time").textContent = durationText(style.duration);
-  const film = byId("detail-video");
-  film.poster = style.cover;
-  film.src = style.film;
+  byId("film-logline").textContent = style.logline;
+  byId("look").textContent = style.look || style.description;
+  byId("pacing").textContent = style.pacing || style.description;
+  const play = createPlayer(byId("detail-player"), style, "detail-video");
+  renderFrames(style, play);
   byId("prompt-source").href = raw;
-  byId("copy-agent").addEventListener("click", () => copyContent(raw, "已复制 Agent 可读取的链接"));
+  byId("copy-agent").onclick = () => copyContent(raw, "已复制 Agent 可读取的风格链接");
+  bindPrompt(byId("copy-prompt"), style);
+  bindPrompt(byId("copy-full"), style);
   byId("detail-content").hidden = false;
 
   const body = byId("prompt-body");
   try {
-    const content = await readPrompt(style.prompt);
-    const paragraphs = content.split(/\r?\n\s*\r?\n/);
-    body.replaceChildren(...paragraphs.map(paragraph => make("p", "", paragraph)));
-    const button = byId("copy-prompt");
-    button.disabled = false;
-    button.addEventListener("click", () => copyContent(content, "已复制风格 Prompt"));
+    const prompt = await cachedPrompt(style.prompt);
+    body.replaceChildren(...prompt.split(/\r?\n\s*\r?\n/).map(paragraph => make("p", "", paragraph)));
   } catch {
-    body.append(make("p", "", "风格描述暂时无法载入，可通过下方 Markdown 原文查看。"));
+    body.textContent = "提示词暂时无法读取，可打开 Markdown 原文重试。";
   } finally {
     body.setAttribute("aria-busy", "false");
   }
@@ -220,19 +325,15 @@ async function renderDetail(style) {
 async function init() {
   const response = await fetch("./styles/index.json");
   if (!response.ok) throw new Error("Index unavailable");
-  const {styles} = await response.json();
+  const {styles, scenes = []} = await response.json();
   if (!Array.isArray(styles) || !styles.length) throw new Error("No styles");
   if (document.body.dataset.page === "home") {
-    renderCatalog(styles);
-    renderFeature(styles.find(style => style.id === "midnight-frequency") || styles[0]);
+    renderHome(styles, scenes);
     return;
   }
-  const id = new URLSearchParams(location.search).get("style");
-  const style = styles.find(entry => entry.id === id);
+  const params = new URLSearchParams(location.search);
+  const style = styles.find(entry => entry.id === params.get("style"));
   if (!style) throw new Error("Unknown style");
-  await renderDetail(style);
+  await renderDetail(style, scenes, params.get("scene"));
 }
-init().catch(() => {
-  byId("load-error").hidden = false;
-  byId("feature")?.setAttribute("aria-busy", "false");
-});
+init().catch(() => { byId("load-error").hidden = false; });

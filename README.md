@@ -1,15 +1,18 @@
 # Avery 的 AI 视频风格库
 
-[进入放映室](https://averrryhu.github.io/avery-motion-atlas/) · [给 Agent 的风格目录](https://averrryhu.github.io/avery-motion-atlas/llms.txt)
+[打开风格库](https://averrryhu.github.io/avery-motion-atlas/) · [浏览所有风格](https://averrryhu.github.io/avery-motion-atlas/#catalog) · [Agent 目录](docs/llms.txt)
 
-挑一种你喜欢的影像气质，先看一支短片，再把风格 prompt 和自己的选题一起交给 AI。每段 prompt 描述导演如何看待题材、镜头靠近什么、剪辑跟着什么走，以及声音如何参与叙事。样片里的故事只是其中一种拍法。
+选你要拍的场景，看一支十几秒的原创短片。喜欢它的画面与节奏，就把导演提示词连同自己的选题发给 AI。每个风格页都精选三张剧照，点开可以跳到片中对应的一刻。
 
-| 风格 | 样片 | 适合尝试 |
-| --- | --- | --- |
-| [午夜电台](https://averrryhu.github.io/avery-motion-atlas/style.html?style=midnight-frequency) | 《城市睡着以后》 | 科技口播、城市随笔 |
-| [纸上调查](https://averrryhu.github.io/avery-motion-atlas/style.html?style=paper-trail) | 《消失的一站》 | 有证据可循的产品讲解、知识科普 |
-| [微观漫游](https://averrryhu.github.io/avery-motion-atlas/style.html?style=small-universe) | 《两滴之间》 | 科普、材质与工业设计 |
-| [随身影像手记](https://averrryhu.github.io/avery-motion-atlas/style.html?style=pocket-essay) | 《我把手机翻了个面》 | 第一人称口播、产品体验 |
+| 口播叙事 | 知识讲解 |
+| --- | --- |
+| [![餐桌和窗边的一顿早饭](docs/styles/pocket-essay/cover.jpg)](https://averrryhu.github.io/avery-motion-atlas/?scene=talk) | [![纸页上印着一座空站台](docs/styles/paper-trail/cover.jpg)](https://averrryhu.github.io/avery-motion-atlas/?scene=explain) |
+| [**随身影像手记** ·《我把手机翻了个面》](https://averrryhu.github.io/avery-motion-atlas/?scene=talk) | [**纸上调查** ·《消失的一站》](https://averrryhu.github.io/avery-motion-atlas/?scene=explain) |
+| **科普可视化** | **产品体验** |
+| [![叶面上的露珠](docs/styles/small-universe/cover.jpg)](https://averrryhu.github.io/avery-motion-atlas/?scene=science) | [![桌面音量旋钮](docs/styles/tactile-test/cover.jpg)](https://averrryhu.github.io/avery-motion-atlas/?scene=product) |
+| [**微观漫游** ·《两滴之间》](https://averrryhu.github.io/avery-motion-atlas/?scene=science) | [**手感实测** ·《把音量拧小一点》](https://averrryhu.github.io/avery-motion-atlas/?scene=product) |
+
+也可从[午夜电台 ·《城市睡着以后》](https://averrryhu.github.io/avery-motion-atlas/style.html?style=midnight-frequency)试听声音怎样把几个空间接成一个故事。
 
 ## 给自己的 Agent
 
@@ -23,7 +26,7 @@
 
 1. 在[个人灵感收件箱](https://averrryhu.github.io/avery-motion-atlas/inbox.html)记下原作、喜欢的处理，以及换一个题材后仍想保留的做法。草稿保存在当前浏览器。公开风格页里的片子与文字单独创作。
 2. 用独立的一段中文写出导演提示词。把它套在另一个选题上读一遍，两条片子应当可以讲不同的故事。
-3. 在 `docs/styles/<风格 ID>/` 放入 `style.md`、`film.mp4` 和 `cover.jpg`。在 `docs/styles/index.json` 登记风格与样片，并运行 `python3 tools/catalog.py` 更新 Agent 目录。
+3. 在 `docs/styles/<风格 ID>/` 放入 `style.md`、`film.mp4` 和 `cover.jpg`。在 `docs/styles/index.json` 登记风格与样片。选出能看清变化的画面，将截图、时间点和短说明登记在 `beats`。首页四个场景的推荐与迁移选题放在同一文件的 `scenes` 中。运行 `python3 tools/catalog.py` 更新 Agent 目录。
 4. 在项目根目录运行 `python3 -m http.server --directory docs 8000` 本地浏览。GitHub Pages 发布源为 `main` 分支的 `/docs`。
 
 ## 参考

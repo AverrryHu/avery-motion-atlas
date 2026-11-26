@@ -3,46 +3,49 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#10110e">
-  <meta name="description" content="观看 Avery 的原创示范短片，复制可用于新题材的风格描述或将原文链接交给 Agent。">
-  <title>风格放映 · Avery 的 AI 视频风格库</title>
+  <meta name="theme-color" content="#f7f6f0">
+  <meta name="description" content="从真实短片与关键画面读懂风格，复制导演提示词，交给自己的 AI。">
+  <title>风格拆解 · Avery 影像风格库</title>
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./main.css">
   <script defer src="./main.js"></script>
 </head>
 <body data-page="detail" id="top">
-  <a class="skip" href="#prompt-section">跳到风格 Prompt</a>
-  <header class="mast">
-    <div class="shell mast-inner">
-      <a class="identity" href="./index.html" aria-label="Avery 的 AI 视频风格库首页"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><span class="wordmark">Avery<span>.</span></span><span class="brand-name">影像风格库</span></a>
-      <nav aria-label="主导航"><a href="./index.html#catalog">风格目录</a><a href="./llms.txt">Agent 索引 <span aria-hidden="true">↗</span></a></nav>
-    </div>
-  </header>
+  <a class="skip" href="#prompt-section">跳到风格提示词</a>
+  <header class="mast"><div class="shell mast-row">
+    <a class="identity" href="./index.html" aria-label="Avery 影像风格库首页"><span class="wordmark" lang="en">Avery<span>.</span></span><span class="brand-title">影像风格库</span></a>
+    <nav aria-label="主导航"><a href="./index.html#catalog">全部风格</a><a class="github" href="https://github.com/AverrryHu/avery-motion-atlas">GitHub <span aria-hidden="true">↗</span></a></nav>
+  </div></header>
   <main class="shell detail">
     <div id="detail-content" hidden>
-      <div class="detail-lead">
-        <a href="./index.html#catalog" class="back-link">← 返回风格目录</a>
-        <div class="detail-heading"><div><p class="eyebrow english" lang="en" id="detail-english"></p><h1 id="detail-name"></h1></div><p id="detail-desc"></p></div>
+      <a class="back" id="back" href="./index.html#catalog">← 返回风格库</a>
+      <div class="detail-title">
+        <div><p id="detail-en" class="english" lang="en"></p><h1 id="detail-name"></h1></div>
+        <div class="detail-actions"><button id="copy-prompt" class="button primary" type="button"><span class="copy-glyph" aria-hidden="true"></span>复制风格提示词</button><a href="#prompt-section" class="text-link">读提示词 ↓</a></div>
       </div>
-      <div class="detail-grid">
-        <section class="film-panel" aria-labelledby="film-title">
-          <video id="detail-video" aria-labelledby="film-title" controls playsinline preload="metadata"></video>
-          <div class="film-meta"><span>示范短片</span><span class="duration" id="detail-time"></span></div>
-          <h2 class="film-title" id="film-title"></h2>
-          <p class="film-logline" id="detail-logline"></p>
-        </section>
-        <section id="prompt-section" class="prompt-panel" aria-labelledby="prompt-heading">
-          <div class="prompt-head"><h2 id="prompt-heading">风格 Prompt</h2><div id="detail-scenes" class="scene-list"></div></div>
-          <div class="prompt-actions"><button type="button" class="button primary" id="copy-prompt" disabled><span class="copy-symbol" aria-hidden="true"></span>复制风格 Prompt</button><button type="button" class="button secondary" id="copy-agent"><span aria-hidden="true">↗</span>复制 Agent 链接</button></div>
+      <div class="feature detail-feature">
+        <div id="detail-player" class="player"></div>
+        <div class="detail-summary">
+          <div><p class="field-label">示例短片</p><h2 id="film-title"></h2><p id="film-logline" class="body-copy"></p></div>
+          <dl class="characteristics"><div><dt>画面</dt><dd id="look"></dd></div><div><dt>节奏</dt><dd id="pacing"></dd></div></dl>
+        </div>
+      </div>
+      <section id="frames-section" class="frames-section" aria-labelledby="frames-title" hidden>
+        <div class="section-title"><h2 id="frames-title">从三帧看风格</h2><span class="section-note">点画面，跳到片中这一刻</span></div>
+        <div id="frames" class="frames"></div>
+      </section>
+      <section class="prompt-section" id="prompt-section" aria-labelledby="prompt-title">
+        <div class="prompt-intro"><h2 id="prompt-title">风格提示词</h2><p>连同你的选题一起发给 AI。</p><a id="prompt-source" class="text-link">Markdown 原文 <span aria-hidden="true">↗</span></a></div>
+        <div class="prompt-article">
           <div id="prompt-body" class="prompt-body" aria-busy="true"></div>
-          <a class="source-link" id="prompt-source">查看 Markdown 原文 <span aria-hidden="true">↗</span></a>
-        </section>
-      </div>
+          <div class="prompt-actions"><button id="copy-full" class="button primary" type="button"><span class="copy-glyph" aria-hidden="true"></span>复制风格提示词</button><button id="copy-agent" type="button" class="button secondary">复制 Agent 链接 <span aria-hidden="true">↗</span></button></div>
+        </div>
+      </section>
     </div>
-    <p class="load-error" id="load-error" hidden>没有找到这个风格。<a href="./index.html#catalog">返回风格目录</a></p>
-    <noscript><p><a href="./styles/index.json">查看风格、样片和 Prompt 索引</a></p></noscript>
+    <p class="error" id="load-error" hidden>暂时无法显示这个风格。<a href="./index.html#catalog">浏览全部风格</a></p>
+    <noscript><p class="error"><a href="./llms.txt">查看文字版风格目录和短片链接</a></p></noscript>
   </main>
-  <footer class="footer"><div class="shell footer-inner"><span>Avery 胡同学 <span class="footer-divider">/</span> Motion Atlas</span><a href="./index.html#catalog">浏览所有风格 ↗</a></div></footer>
+  <footer class="footer"><div class="shell foot-row"><span>Avery 胡同学 <span class="footer-slash">/</span> Motion Atlas</span><a href="./llms.txt">给 Agent 的目录 <span aria-hidden="true">↗</span></a></div></footer>
   <div id="notice" class="notice" role="status" aria-live="polite"></div>
 </body>
 </html>
