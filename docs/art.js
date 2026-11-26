@@ -239,7 +239,7 @@
   }
 
   function beforeAfter(c,p){
-    const split=410+120*Math.sin(TAU*p);
+    const split=400+113*Math.sin(TAU*(p-.32));
     solid(c,gradient(c,0,0,W,H,[[0,"#f6dbae"],[1,"#dfae7c"]]));
     dust(c,481,"rgba(96,74,51,.2)",2900);
     device(c,false);
@@ -384,6 +384,14 @@
     }
   }
 
+  let sharedRelief=null;
+  function reliefFor(width) {
+    if(!sharedRelief || (width>sharedRelief.width*1.35 && sharedRelief.width<1650)) {
+      sharedRelief=buildCloud(width);
+    }
+    return sharedRelief;
+  }
+
   const aliases={
     "point-cloud":"cloud", "kinetic-type":"kinetic","paper-balance":"paper",
     "before-after":"product","vintage-collage":"collage","exploded-view":"hardware",
@@ -402,7 +410,7 @@
       const w=Math.max(1,Math.round(rect.width*ratio)),h=Math.max(1,Math.round(rect.height*ratio));
       if(w!==width||h!==height){
         canvas.width=w;canvas.height=h;width=w;height=h;
-        if(type==="cloud"&&(!cloud || (w>cloud.width*1.35&&cloud.width<1650)))cloud=buildCloud(w);
+        if(type==="cloud")cloud=reliefFor(w);
       }
       const p=clamp(Number(progress)||0);
       const scale=Math.max(w/W,h/H);
