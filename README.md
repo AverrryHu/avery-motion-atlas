@@ -1,22 +1,31 @@
-# Avery 的 AI 视频风格收藏库
+# Avery 的 AI 视频风格库
 
-按口播包装、讲解画面、知识科普、产品演示查找有出处的视频风格。每张卡都关联一个具体手法、原作者和作品。初始六张卡是供 Avery 挑选的公开参考。
+四个可以换文案或素材的镜头。首页看样片，点进工作台调参数，复制给 AI 的指令，下载保留当前设置的工程。四个首发模板是独立制作的试用样例，覆盖口播、讲解、科普和产品演示。
 
-![六种候选风格的自制手法示意](docs/collection.jpg)
+![重音留白、旁注接力、逐点成像和细节对照的默认画面](docs/collection.jpg)
 
-| 口播包装 | 讲解画面 | 知识科普 | 产品演示 |
-| --- | --- | --- | --- |
-| [节拍字效](https://adunext.github.io/adu-motion-video/examples/gallery/?template=01-E) | [纸面天平](https://adunext.github.io/adu-motion-video/examples/gallery/?template=02-A) · [复古版画拼贴](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/vintage-collage/) | [点云测绘](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/lidar-survey/) | [滑动对照](https://vincentwei1021.github.io/video-shotcraft/#before-after-slider-scrub) · [产品拆解](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/teardown/) |
+| 场景与模板 | 可以换什么 | 可直接取用 |
+| --- | --- | --- |
+| **口播 · 重音留白** | 铺垫句、重音词、补充句、强调色 | [默认样片](docs/media/pause-type.mp4) · [镜头说明](docs/recipes/pause-type.md) · [模板包](docs/downloads/pause-type.zip) |
+| **讲解 · 旁注接力** | 同一张笔记上的三处摘录、批注、标题与墨色 | [默认样片](docs/media/margin-notes.mp4) · [镜头说明](docs/recipes/margin-notes.md) · [模板包](docs/downloads/margin-notes.zip) |
+| **科普 · 逐点成像** | 标题、观察对象标签与点云颜色。内置地形用来演示采样，标签不会改变几何形状 | [默认样片](docs/media/scan-relief.mp4) · [镜头说明](docs/recipes/scan-relief.md) · [模板包](docs/downloads/scan-relief.zip) |
+| **产品演示 · 细节对照** | 两张图片、标签、共同关注的位置和分界线颜色 | [默认样片](docs/media/detail-compare.mp4) · [镜头说明](docs/recipes/detail-compare.md) · [模板包](docs/downloads/detail-compare.zip) |
 
-**本地浏览**　完整解压后，双击 `docs/index.html`。本地即可浏览目录和播放手法示意，观看原作需要网络。
+## 使用
 
-**公开发布**　在 Mac 上双击根目录的 `发布到GitHub.command`。脚本需要 [GitHub CLI](https://cli.github.com) 和 Git。按提示登录后，它会在当前 GitHub 账号下创建公开仓库 `avery-motion-atlas`，发布 `main` 分支的 `/docs`，并在终端显示 GitHub 返回的网址。之后从同一文件夹再次运行即可更新。若使用现有同名仓库，请从该仓库的本地克隆操作。也可以把本项目文件提交到自己的仓库，在 Settings → Pages 选择 Deploy from a branch、main 和 /docs。[GitHub Pages 文档](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+解压后双击 `docs/index.html`，或者打开随分发包附带的「打开风格库.html」。浏览和调参数都在本机进行。下载的每个 ZIP 包含预览 MP4、独立编辑页、完整绘图代码、带时间的 MOTION.md、当前设置和本地渲染脚本。MP4 是默认样片，改过的设置可在解压后的文件夹运行 `node render.cjs` 输出新片，依赖见模板包内 README。
 
-## 添加一条收藏
+## 从参考到模板
 
-1. 刷到喜欢的片段，在网页的「灵感收件箱」记下原作链接、作者、时间点和喜欢之处。本机草稿存在当前浏览器里，切换设备前可以导出留存。
-2. 公开展示时，在 `docs/catalog.js` 的 `ATLAS_CARDS` 中复制一条相近记录，填入唯一的英文 `id`、标题、作者、原作 `source` 和自己的观察。仅有视频原片、没有仓库时可省略 `repo`。可用 `segment` 记重点片段的起止，用 `why` 写你喜欢这一段的具体原因。有作者官方可直接播放的 MP4 时可增加 `video`，官方样片页仍保留。
-3. `scenes` 可多选，`talk`、`explain`、`science`、`product` 对应四个场景。用 `tags` 标记审美或剪辑特征。用 `candidate` 标待挑参考，确认值得长期收录后将 `status` 改成 `selected`。`art` 可沿用相近的站内示意，独特的新示意在 `docs/art.js` 中添加。
-4. 检查网页上的卡片、原片和来源，提交改动后 Pages 会更新。读者可在 GitHub 仓库的 Issues → New issue → 推荐一个视频风格，提交带时间点的建议。
+1. 本机灵感收件箱用来记片段链接、作者、感兴趣的几秒和想借的动作。可以导出草稿。旧版六条外部候选在 [研究资料](research/README.md)。
+2. 用自己的内容写出动作、节拍和替换项，另做绘图和演示。优先验证换一段文案或第二组素材后是否仍然讲得通。
+3. 节拍、参数和绘图函数放在 `docs/recipes/*.js`。默认静音样片和封面放进 `docs/media/`。给新模板添加首页与工作台脚本引用，并在 `tools/build.py` 注册。
+4. 从仓库根目录运行 `python3 tools/build.py` 重建镜头说明、默认模板包及站内定制打包文件。使用 `--portable 输出文件.html` 可生成单文件全站；该输出应放在 docs 之外。
 
-作者原片、素材与开源工程的使用范围以各原作说明为准。站内 Canvas 预览为独立绘制的手法示意。分享具体片段时，保留原作者、可定位的原链接及必要署名。
+## 发布
+
+Mac 可双击根目录的「发布到GitHub.command」，按提示使用当前 GitHub 账号。脚本需要 Git 和 [GitHub CLI](https://cli.github.com)，默认新建公开仓库 `avery-motion-atlas`，推送后配置 GitHub Pages。已有项目按 GitHub 的 Settings → Pages 选择 main 分支与 /docs 即可。发布后的浏览和改参数仍由静态网页完成。
+
+## 制作参考
+
+模板的工程组织借鉴了 OpenMotion 关于时间线、可替换项、预览和源码同行分发的做法。本库使用自己的浏览器 Canvas 2D 实现和渲染脚本。OpenMotion Studio 的直接导入兼容性未经验证。[OpenMotion 原项目](https://github.com/nexu-io/openmotion)

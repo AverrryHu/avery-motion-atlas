@@ -2,55 +2,33 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Avery 的视频风格收藏库 · Motion Archive</title>
-<meta name="description" content="按口播、讲解、科普和产品演示浏览视频风格，看片段，找创作者和原始工程。">
-<meta name="theme-color" content="#111210">
+<title>Avery 的 AI 视频风格库 · Motion Archive</title>
+<meta name="description" content="按口播包装、讲解画面、知识科普和产品演示选镜头。直接预览，换自己的文案或图片，带走可编辑模板。">
+<meta name="theme-color" content="#10110f">
 <link rel="icon" href="./mark.svg" type="image/svg+xml"><link rel="stylesheet" href="./main.css">
-<script defer src="./catalog.js"></script><script defer src="./art.js"></script><script defer src="./main.js"></script>
+<script defer src="./recipes/talk.js"></script><script defer src="./recipes/explain.js"></script><script defer src="./recipes/science.js"></script><script defer src="./recipes/product.js"></script><script defer src="./main.js"></script>
 </head>
 <body>
-<a class="skip" href="#directory">跳到风格目录</a>
-<header class="header"><div class="header-inner">
-<a class="brand" href="./index.html" aria-label="Avery Motion Archive 首页"><img src="./mark.svg" alt="" width="34" height="34"><b>AVERY</b><span class="brand-slash">/</span><span class="brand-name">MOTION ARCHIVE</span></a>
-<nav aria-label="主导航"><a class="nav-active" href="#directory">风格目录</a><a href="./inbox.html">灵感收件箱</a><a id="repo-nav" hidden target="_blank" rel="noopener noreferrer">GitHub</a></nav>
+<a class="skip" href="#library">跳到模板目录</a>
+<header><div class="shell nav-inner">
+<a href="./index.html" class="brand" aria-label="Avery 风格库首页"><img src="./mark.svg" width="34" height="34" alt=""><b>AVERY</b><i>/</i><span>MOTION ARCHIVE</span></a>
+<nav aria-label="主导航"><a href="#library">模板目录</a><a href="./inbox.html">灵感收件箱</a><a id="repo-link" hidden target="_blank" rel="noopener noreferrer">GitHub</a></nav>
 </div></header>
 <main class="shell">
 <section class="hero" aria-labelledby="hero-title">
-  <div class="intro">
-    <div class="byline"><span></span>Avery 胡同学的视觉参考库</div>
-    <h1 id="hero-title">视频风格<br>收藏库<span class="period">.</span></h1>
-    <p>从创作者的原片与开源工程里，<br class="on-wide">找到适合下一镜的表达方式。</p>
-    <a href="#directory" class="browse"><i aria-hidden="true"><span></span><span></span><span></span><span></span></i>浏览风格目录</a>
-  </div>
-  <section class="feature" aria-label="动态风格示意">
-    <div class="feature-screen">
-      <canvas id="hero-art" width="960" height="490" aria-label="原创动态手法示意"></canvas>
-      <div class="screen-top"><span class="lens" aria-hidden="true"></span> 动态手法示意</div>
-      <div class="feature-titles"><div id="hero-en" class="hero-en"></div><button id="hero-name" class="hero-name" title="查看风格详情"></button></div>
-      <button type="button" class="play" id="hero-play" aria-label="暂停示意" title="暂停示意"></button>
-    </div>
-    <div class="feature-bar"><span class="feature-time" id="feature-time" aria-hidden="true">00:00</span><input id="scrub" aria-label="示意片段进度" type="range" min="0" max="1000" step="1" value="0"><div class="feature-paging"><button class="icon-button" type="button" id="prev" aria-label="上一个风格示意">‹</button><span id="feature-index"></span><button class="icon-button" type="button" id="next" aria-label="下一个风格示意">›</button></div></div>
-  </section>
-</section>
-<section id="directory" class="directory" aria-labelledby="catalog-heading">
-  <div class="directory-head"><h2 id="catalog-heading">风格目录</h2><label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="6.2"></circle><path d="m15 15 5 5"></path></svg><input type="search" id="query" placeholder="搜索风格、标签或作者" aria-label="搜索风格、标签或作者" autocomplete="off"></label></div>
-  <div class="filter-bar"><div id="filters" class="filters" aria-label="按场景筛选"></div><label class="status"><span class="sr-only">收藏状态</span><select id="status"><option value="all">全部状态</option><option value="selected">已收藏</option><option value="candidate">候选参考</option></select></label></div>
-  <div class="results"><span id="results-text" aria-live="polite"></span><span>封面为手法示意，详情可看原作。</span></div>
-  <div id="cards" class="cards"></div>
-  <div class="empty" id="empty" hidden><h3 id="empty-title"></h3><p id="empty-copy"></p><button type="button" class="text-action" id="reset">查看全部风格</button></div>
+<div class="hero-copy"><p class="byline"><i></i>Avery 胡同学的镜头工作台</p><h1 id="hero-title">AI 视频<br>风格库<span>.</span></h1>
+<p class="intro">选一段镜头，换上自己的文案和素材。<br>调整到满意，再带走整套工程。</p><a href="#library" class="browse"><span class="tiles" aria-hidden="true"></span>浏览模板</a></div>
+<div class="screen"><div class="preview-frame"><video id="featured-video" muted playsinline loop preload="metadata" aria-label="模板静音样片"></video><div class="feature-badge"><i></i>样片放映</div></div>
+<div class="transport"><button id="play" type="button" class="play" aria-label="播放样片" title="播放样片">▶</button><div class="feature-info"><a id="feature-link"></a><small id="feature-en"></small></div><span class="timer" id="timer" aria-hidden="true"></span><div class="stepper"><button type="button" id="prev" aria-label="上一支样片">‹</button><span id="position"></span><button type="button" id="next" aria-label="下一支样片">›</button></div></div>
+<label class="scrub"><span class="sr">样片进度</span><input id="timeline" type="range" min="0" max="1000" value="0" step="1"></label>
+</div></section>
+<section id="library" class="library" aria-labelledby="library-heading">
+<div class="section-top"><h2 id="library-heading">按场景选模板</h2><label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="6"></circle><path d="m15 15 5 5"></path></svg><input type="search" id="query" placeholder="搜索镜头、用途或风格" aria-label="搜索镜头、用途或风格"></label></div>
+<div class="filter-row"><div class="filters" id="filters" aria-label="选择剪辑场景"></div><span id="count" aria-live="polite"></span></div>
+<div id="cards" class="cards"></div><div id="empty" hidden><p>没有找到相符的模板。</p><button type="button" id="clear">查看所有模板</button></div>
 </section>
 </main>
-<footer><div class="footer-inner"><span>AVERY <em>/</em> MOTION ARCHIVE</span><a href="./inbox.html">记下一个灵感</a></div></footer>
-<dialog id="detail" aria-labelledby="detail-title">
-  <div class="modal-inner">
-    <div class="modal-bar"><span>风格详情</span><button id="close" class="close" type="button" aria-label="关闭详情">×</button></div>
-    <div class="media-box" id="media-box"><canvas width="960" height="470" id="detail-art" aria-label="原创手法示意"></canvas><div class="media-label" id="media-label">手法示意</div><button type="button" class="original-play" id="watch">播放作者原片</button></div>
-    <div class="modal-content"><div class="meta" id="detail-meta"></div><h2 id="detail-title"></h2><p class="detail-en" id="detail-en"></p>
-    <p class="credit" id="detail-author"></p><div id="tags" class="tags"></div>
-    <section id="detail-why-section" hidden><h3>喜欢这段的原因</h3><p id="detail-why"></p></section><section><h3>镜头观察</h3><p id="detail-note"></p></section><section><h3>适用场景</h3><p id="detail-use"></p></section>
-    <div class="links"><a id="detail-source" class="primary" target="_blank" rel="noopener noreferrer">打开作者原作</a><a id="detail-repo" target="_blank" rel="noopener noreferrer">查看源仓库</a></div></div>
-  </div>
-</dialog>
-<template id="card-template"><article><a class="card"><div class="thumb"><canvas width="640" height="360" aria-hidden="true"></canvas><span class="format"></span></div><div class="card-content"><div class="card-meta"></div><h3></h3><div class="card-credit"></div></div></a></article></template>
-<noscript><p>启用 JavaScript 即可播放示意、筛选目录和打开风格卡。</p></noscript>
+<footer><div class="shell footer-inner"><span>AVERY <em>/</em> MOTION ARCHIVE</span><span>AI 视频风格库 · 试用版</span></div></footer>
+<template id="card"><article><a class="card"><div class="cover"><img alt="" loading="lazy"><span class="length"></span></div><div class="card-body"><div class="category"></div><h3></h3><p></p><div class="card-base"><span class="card-en"></span><b>试用模板</b></div></div></a></article></template>
+<noscript><p>在浏览器启用 JavaScript 即可预览、改素材和下载工程。</p></noscript>
 </body></html>
