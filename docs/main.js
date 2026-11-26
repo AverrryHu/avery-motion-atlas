@@ -221,18 +221,19 @@ function createPlayer(container, style, videoId) {
     video.focus({preventScroll:true});
     if (Number.isFinite(at)) {
       frameTarget = at;
-      // Prefer a range the browser already knows, including previously buffered media.
-      const ranges = video.seekable;
-      for (let i = 0; i < ranges.length; i++) {
-        if (at >= ranges.start(i) && at <= ranges.end(i)) {
-          video.currentTime = at;
-          frameTarget = null;
-          break;
+      if (seekSourceReady) {
+        seekLatestFrame();
+      } else if (!rangeRequest) {
+        // Skip the probe if the native player already exposes this position.
+        const ranges = video.seekable;
+        for (let i = 0; i < ranges.length; i++) {
+          if (at >= ranges.start(i) && at <= ranges.end(i)) {
+            video.currentTime = at;
+            frameTarget = null;
+            break;
+          }
         }
-      }
-      if (frameTarget !== null) {
-        if (seekSourceReady) seekLatestFrame();
-        else if (!rangeRequest) rangeRequest = prepareSeekSource();
+        if (frameTarget !== null) rangeRequest = prepareSeekSource();
       }
     }
     resume();
