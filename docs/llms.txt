@@ -30,6 +30,12 @@
 
 [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/tactile-test/style.md) · [看场景示例](https://averrryhu.github.io/avery-motion-atlas/?scene=product)
 
+### 无对白叙事 · 立体木版画旅程
+
+示范片是《给灯塔送一颗星》。换一个选题可以拍《唱针落下，第一声音乐从哪里来？》。把唱片封套印成开场。镜头贴着唱针走进沟槽，让第一声音乐落在针尖轻颤的一刻，再拉远看桌边的人开始跟着打拍子。
+
+[导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/woodblock-journey/style.md) · [看场景示例](https://averrryhu.github.io/avery-motion-atlas/?scene=silent)
+
 ## 全部风格
 
 ### 午夜电台 · Midnight Frequency
@@ -86,3 +92,14 @@
 - 节奏：在手碰到产品前留一点时间，操作发生时跟紧，再让结果留在画面里。
 - [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/tactile-test/style.md)
 - [样片《把音量拧小一点》](https://averrryhu.github.io/avery-motion-atlas/styles/tactile-test/film.mp4)
+
+### 立体木版画旅程 · Woodblock Journey
+
+套色版画沿着一个动作展开纵深。镜头跟着它走，乐音从它触碰的地方响起。
+
+无对白叙事 / 科普
+
+- 画面：远山用大色面，近处才显出鞍布的金线和瓦檐的阴影。把一抹亮色留给目光要追的东西。
+- 节奏：让动作和乐音一起落下。切近或拉远时接住同一个视觉焦点，观众可以一路跟到结尾。
+- [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/woodblock-journey/style.md)
+- [样片《给灯塔送一颗星》](https://averrryhu.github.io/avery-motion-atlas/styles/woodblock-journey/film.mp4)

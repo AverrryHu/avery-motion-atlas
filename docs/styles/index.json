@@ -177,6 +177,41 @@
           "image": "styles/tactile-test/frame-3.jpg"
         }
       ]
+    },
+    {
+      "id": "woodblock-journey",
+      "name": "立体木版画旅程",
+      "english": "Woodblock Journey",
+      "description": "套色版画沿着一个动作展开纵深。镜头跟着它走，乐音从它触碰的地方响起。",
+      "scenes": [
+        "无对白叙事",
+        "科普"
+      ],
+      "filmTitle": "给灯塔送一颗星",
+      "logline": "送星人骑着锦鲤穿过港町。篮里的星星跌上布篷，弹出三个音，最后飞进海上的灯室。",
+      "duration": 36,
+      "film": "styles/woodblock-journey/film.mp4",
+      "cover": "styles/woodblock-journey/cover.jpg",
+      "prompt": "styles/woodblock-journey/style.md",
+      "look": "远山用大色面，近处才显出鞍布的金线和瓦檐的阴影。把一抹亮色留给目光要追的东西。",
+      "pacing": "让动作和乐音一起落下。切近或拉远时接住同一个视觉焦点，观众可以一路跟到结尾。",
+      "beats": [
+        {
+          "at": 2.1,
+          "label": "港町和锦鲤印在同一张纸上",
+          "image": "styles/woodblock-journey/frame-1.jpg"
+        },
+        {
+          "at": 13.2,
+          "label": "星星触到金色布篷，第二个音落下",
+          "image": "styles/woodblock-journey/frame-2.jpg"
+        },
+        {
+          "at": 29.1,
+          "label": "灯塔亮起，岸边的窗户也有了暖光",
+          "image": "styles/woodblock-journey/frame-3.jpg"
+        }
+      ]
     }
   ],
   "scenes": [
@@ -207,6 +242,13 @@
       "style": "tactile-test",
       "topic": "这颗键盘旋钮，盲操作好用吗？",
       "application": "用一次真实操作回答：手离开键盘、摸到旋钮、转动；把手指的迟疑和声音变化都保留下来。"
+    },
+    {
+      "id": "silent",
+      "name": "无对白叙事",
+      "style": "woodblock-journey",
+      "topic": "唱针落下，第一声音乐从哪里来？",
+      "application": "把唱片封套印成开场。镜头贴着唱针走进沟槽，让第一声音乐落在针尖轻颤的一刻，再拉远看桌边的人开始跟着打拍子。"
     }
   ]
 }
