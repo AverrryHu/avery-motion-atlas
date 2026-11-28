@@ -2,7 +2,7 @@
   "use strict";
 
   const storageKey = "avery-motion-archive.inbox.v1";
-  const scenes = { talk: "口播包装", explain: "讲解画面", science: "知识科普", product: "产品演示" };
+  const scenes = { talk: "口播", product: "产品宣传", cinema: "电影叙事", science: "知识科普", shot: "单镜头 / 特效" };
   const byId = id => document.getElementById(id);
   const form = byId("inspiration-form");
   const warning = byId("storage-warning");
@@ -26,7 +26,11 @@
     if (!stored) return [];
     const list = JSON.parse(stored);
     if (!Array.isArray(list)) throw new Error("Unexpected draft data");
-    return list.filter(d => d && typeof d.id === "string" && typeof d.source === "string" && httpUrl(d.source));
+    return list.filter(d => d && typeof d.id === "string" && typeof d.source === "string" && httpUrl(d.source))
+      .map(draft => {
+        const selected = Array.isArray(draft.scenes) ? draft.scenes : [];
+        return { ...draft, scenes: [...new Set(selected.map(id => id === "explain" ? "science" : id))] };
+      });
   }
 
   function storageFailed() {

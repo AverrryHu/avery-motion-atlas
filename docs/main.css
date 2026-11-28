@@ -119,6 +119,11 @@ textarea:focus-visible {
   gap: 13px;
   white-space: nowrap;
 }
+.film-brand {
+  font-weight: 720;
+  font-size: clamp(16px, 2vw, 22px);
+  letter-spacing: -.025em;
+}
 .wordmark {
   font:
     italic bold 36px/0.95 Georgia,

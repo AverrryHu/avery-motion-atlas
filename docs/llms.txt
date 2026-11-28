@@ -1,105 +1,553 @@
-# Avery 的 AI 视频风格库
+# Avery的视频风格库
 
-读取选中风格的导演提示词，把镜头、剪辑和声音的做法用到用户的选题。片长、平台、人物和故事随当前任务确定。
+根据选题和使用场景选参考。保留镜头、色彩和剪辑关系，另写人物、画面与故事。作品与预览按条目标注来源。
 
-[完整目录 JSON](https://averrryhu.github.io/avery-motion-atlas/styles/index.json)
+[精选参考 JSON](https://averrryhu.github.io/avery-motion-atlas/selection.json) · [在线选片](https://averrryhu.github.io/avery-motion-atlas/)
 
-## 从场景选风格
+## 口播（7）
 
-### 口播叙事 · 随身影像手记
+先看说话的人。观察哪句话值得切出去给证据，哪句话要回到脸上，让一个表情把意思说完。
 
-示范片是《我把手机翻了个面》。换一个选题可以拍《我第一次带机器狗下楼》。讲到等电梯时，把镜头让给停在门前的机器狗；留住电梯的叮声，再接回你的感受。
+### 桌边口述，切到实际操作
 
-[导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/pocket-essay/style.md) · [看场景示例](https://averrryhu.github.io/avery-motion-atlas/?scene=talk)
+《5 tools I use every day》 · Ali Abdaal · OpenMotion · 原片节选 · 动图
 
-### 知识讲解 · 纸上调查
+让人先认出使用工具的那个人，再看他在桌边具体怎么做。每个插入镜头都替他说清一个日常动作，工具清单因而有了生活的顺序。
 
-示范片是《消失的一站》。换一个选题可以拍《「保存」图标为什么长这样？》。把一张软盘、旧软件截图和今天的保存按钮摆在一起，让观众先认出轮廓，再解释它们的关系。
+**可复用的导演提示词**
 
-[导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/paper-trail/style.md) · [看场景示例](https://averrryhu.github.io/avery-motion-atlas/?scene=explain)
+把选题讲成自己做成一件事的一天。在桌边用一句话交代眼前的任务。讲到动词时，切进真实操作，让观众看到一次输入和它带来的结果。旁白沿用同一口气，下一句个人判断再回到人的脸上。
 
-### 科普可视化 · 微观漫游
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=open-ali-abdaal-workflow) · [看官方示例](https://releases.open-design.ai/open-motion/media/sha256/03b9096a894f0572289ec31f9476854e660113852a97b4898c5b88158030b9a8.gif) · [出处](https://github.com/nexu-io/openmotion#ai-talking-head-edits)
 
-示范片是《两滴之间》。换一个选题可以拍《一滴墨落进清水，会怎样散开？》。先让人认出水杯，再贴近墨水的边缘。等第一缕颜色分开时多停一会儿，让变化自己说明问题。
+### 杂志分栏口播
 
-[导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/small-universe/style.md) · [看场景示例](https://averrryhu.github.io/avery-motion-atlas/?scene=science)
+《01-D · 杂志分屏》 · 阿杜实验室 · 阿杜实验室 · 口播包装示例
 
-### 产品体验 · 手感实测
+人物与图像可以占据同一个跨页。当一侧保持安静，观众便有位置消化另一侧的新信息。
 
-示范片是《把音量拧小一点》。换一个选题可以拍《这颗键盘旋钮，盲操作好用吗？》。用一次真实操作回答：手离开键盘、摸到旋钮、转动；把手指的迟疑和声音变化都保留下来。
+**可复用的导演提示词**
 
-[导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/tactile-test/style.md) · [看场景示例](https://averrryhu.github.io/avery-motion-atlas/?scene=product)
+把本期口播排成一组杂志跨页，每页只承担一个观点。让真人停在一侧，证据图从另一侧接进来。换观点时沿着上一页的栏线翻过去。
 
-### 无对白叙事 · 立体木版画旅程
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=adu-01-d) · [看官方示例](https://adunext.github.io/adu-motion-video/examples/gallery/?template=01-D) · [出处](https://adunext.github.io/adu-motion-video/examples/gallery/?template=01-D)
 
-示范片是《给灯塔送一颗星》。换一个选题可以拍《唱针落下，第一声音乐从哪里来？》。把唱片封套印成开场。镜头贴着唱针走进沟槽，让第一声音乐落在针尖轻颤的一刻，再拉远看桌边的人开始跟着打拍子。
+### 创办者的实验日记
 
-[导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/woodblock-journey/style.md) · [看场景示例](https://averrryhu.github.io/avery-motion-atlas/?scene=silent)
+《The Founder Experiments, Ep. 1》 · @khris.sheer · OpenMotion · 原片节选 · 动图
 
-## 全部风格
+真人自述交代自己为什么要做这次实验，日常补拍则把判断放回生活里。这样的剪法可以保留尝试过程里的笨拙和不确定。
 
-### 午夜电台 · Midnight Frequency
+**可复用的导演提示词**
 
-把很大的城市讲得很近。暗处的空间由细小的光源和先于画面传来的声音串起来。
+从一个今天真想试的问题讲起。留三段现场素材，分别拍下准备、出错或犹豫，以及事情最终变成的样子。把讲者的犹豫剪在现场动作前，等观众看完结果再回到脸上说你改了什么。
 
-口播 / 讲解
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=open-khris-sheer-founder) · [看官方示例](https://releases.open-design.ai/open-motion/media/sha256/0359b48294cb978df976f9ae2ab6ca4644854bee438dca09accc1144c30259bc.gif) · [出处](https://github.com/nexu-io/openmotion#ai-talking-head-edits)
 
-- 画面：在暗处找一盏有来处的光，沿着它看清一个物件和正在做事的人。
-- 节奏：让声音先传到下个空间，镜头随后跟过去，停到一个小动作完成。
-- [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/midnight-frequency/style.md)
-- [样片《城市睡着以后》](https://averrryhu.github.io/avery-motion-atlas/styles/midnight-frequency/film.mp4)
+### 瑞士网格排版
 
-### 纸上调查 · Paper Trail
+《海报的五条规则》 · Lemo-Opuscar by Lemomo (LemoLab) · Lemo-Opuscar · 完整短片
 
-让观众和你一起读线索。纸张的折痕、边注和相互矛盾的记录推动叙事，直到两件证物彼此印证。
+同一张海报依次示范层级、对齐和破格。适合把口播里的几条判断压到同一块版面上，让观众直接看见差异。
 
-讲解 / 科普
+**可复用的导演提示词**
 
-- 画面：把票据、地图和通告放在同一张桌上，带着上一个疑问读下一件证物。
-- 节奏：新线索出现时切到近处，读到关键字时停下来，让观众自己连起来。
-- [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/paper-trail/style.md)
-- [样片《消失的一站》](https://averrryhu.github.io/avery-motion-atlas/styles/paper-trail/film.mp4)
+把【口播观点】拆成三句，在固定网格里每次只改变一个视觉变量。用同一支强调色引导阅读，给最终结论一次打破网格的机会。
 
-### 微观漫游 · Small Universe
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=lemo-swiss-motion) · [看官方示例](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/swiss-motion/) · [出处](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/swiss-motion/)
 
-贴近一个平时看不见的变化。让光和焦点带路，在变化真正发生时，把时间留给观众。
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 此片是排版示范，可借作口播里的全屏插画。
 
-科普 / 产品体验
+### 真人讲解，屏幕举证
 
-- 画面：逐渐贴近表面，用侧光照亮边缘，让微小的形变占满画面。
-- 节奏：等待时稳住镜头，变化发生时拉近，平息后再退远看一次。
-- [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/small-universe/style.md)
-- [样片《两滴之间》](https://averrryhu.github.io/avery-motion-atlas/styles/small-universe/film.mp4)
+《Tool demo with callouts》 · @john.tagudin · OpenMotion · 原片节选 · 动图
 
-### 随身影像手记 · Pocket Essay
+讲者、真实界面和局部指示各做一件事。观众知道为什么要看这一步，也能在界面里找到该动手的位置，适合一条视频只教会一个操作。
 
-从第一人称经历讲起。让手边的物件、无意录下的环境声，以及说话时的停顿留下各自的位置。
+**可复用的导演提示词**
 
-口播 / 产品体验
+先用正面口播说出观众会卡在哪里。切到真实操作画面，让鼠标和一个短标注指向同一处。观众找到它以后再点击。停在变化后的结果，最后回到人脸，用一句话解释下次什么时候会用到。
 
-- 画面：沿着第一人称的视线，看一眼手边的东西，再抬眼看看周围。
-- 节奏：分心时切近，重新专注时把镜头留久一些，让现场声接上。
-- [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/pocket-essay/style.md)
-- [样片《我把手机翻了个面》](https://averrryhu.github.io/avery-motion-atlas/styles/pocket-essay/film.mp4)
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=open-john-tagudin-capso) · [看官方示例](https://releases.open-design.ai/open-motion/media/sha256/a8a09b0b4837125c948bcdeff964ae7a9ff971ea0275927d045bc72f81141d72.gif) · [出处](https://github.com/nexu-io/openmotion#ai-talking-head-edits)
 
-### 手感实测 · Touch Test
+### 人物与悬浮工具卡
 
-用一次看得清、听得见的操作，拍出产品在手里的感觉。
+《What’s the best AI tool right now?》 · Dan Martell · OpenMotion · 原片节选 · 动图
 
-产品体验 / 讲解
+说话的人负责判断，悬浮小卡负责让人记住被比较的工具。名词有了固定的位置，观众就能把注意力留给讲者的理由。
 
-- 画面：让手、控制部件和使用后的变化在同一个空间里可以对照。
-- 节奏：在手碰到产品前留一点时间，操作发生时跟紧，再让结果留在画面里。
-- [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/tactile-test/style.md)
-- [样片《把音量拧小一点》](https://averrryhu.github.io/avery-motion-atlas/styles/tactile-test/film.mp4)
+**可复用的导演提示词**
 
-### 立体木版画旅程 · Woodblock Journey
+在人物肩侧预留一块干净的画面。每提出一个选择，只让它的名字或图标就位。说差异时，把两项留在同一画面。最后先说清选择标准，再收掉其他卡片，留一眼最终答案。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=open-dan-martell-tools) · [看官方示例](https://releases.open-design.ai/open-motion/media/sha256/0d7e7316322a28b6ce9013beaee4208c84b12bbb5565f04fcbc175c72e6aeadc.gif) · [出处](https://github.com/nexu-io/openmotion#ai-talking-head-edits)
+
+### 重音上的动态排字
+
+《01-E · 节拍字效》 · 阿杜实验室 · 阿杜实验室 · 口播包装示例
+
+一个词既是字幕也是施力点，字与旁边物件的撞击能给一句话留下记忆。
+
+**可复用的导演提示词**
+
+先听出一句话里最重的那个词，只让它在重音上进入并轻推邻近图形。停足一个阅读节拍，其余口播保持安静。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=adu-01-e) · [看官方示例](https://adunext.github.io/adu-motion-video/examples/gallery/?template=01-E) · [出处](https://adunext.github.io/adu-motion-video/examples/gallery/?template=01-E)
+
+## 产品宣传（8）
+
+看产品如何第一次露面，再看它做成一件事。留意观众在哪一刻不用读说明，也能明白卖点。
+
+### 双色套印的合作海报
+
+《overlap》 · 泡椒肥汤圆（feitangyuan） · onetake · 完整短片
+
+两张噪点色版各自都读不出图形，粉版与蓝版对准的一刻，交叠处才显出紫色的 &。套印精度直接说清了两人合作的价值。
+
+**可复用的导演提示词**
+
+把主题中必须合作的两部分分别交给两种油墨。先让色版错位并停一下，再借放大镜找到偏差。套准时才显出完整图形，让产品名占最后一拍。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=onetake-overlap) · [看官方示例](https://github.com/feitangyuan/onetake/blob/main/cases/overlap-15s/overlap.mp4) · [出处](https://github.com/feitangyuan/onetake/blob/main/cases/overlap-15s/README.md)
+
+### 暗场玻璃棚拍
+
+《Aura：听见光》 · Lemo-Opuscar by Lemomo (LemoLab) · Lemo-Opuscar · 完整短片
+
+透明耳机在黑场中靠边缘高光显形，再借爆炸视图解释内部。材质揭示与功能揭示有先后。
+
+**可复用的导演提示词**
+
+用一条移动光带沿【透明或半透明产品】的外缘走一遍。等观众读清轮廓，再把亮点移到内部构件。在重拍上让组件归位，把产品完整留在画面里。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=lemo-glass-product) · [看官方示例](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/glass-product/) · [出处](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/glass-product/)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。
+
+### 从拥堵到分流
+
+《Notion — Custom Agents》 · Notion · OpenMotion · 原片节选 · 动图
+
+先把任务排整齐，再让它们挤到难以辨认。产品接手后重新出现秩序。功能价值直接写在画面密度里。
+
+**可复用的导演提示词**
+
+用一组相同大小的任务表现问题如何越堆越多，把拥堵集中在同一位置。产品出现时让任务分路离开，用清楚的间距交代它解决了什么。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=openmotion-notion-custom-agents) · [看官方示例](https://open-design.ai/templates/notion-custom-agents-motion-design/) · [出处](https://open-design.ai/templates/notion-custom-agents-motion-design/)
+
+### 用一万多块屏幕拼图
+
+《domino》 · 泡椒肥汤圆（feitangyuan） · onetake · 完整短片
+
+从单部手机起步，成千上万块屏幕连锁倒下，视角拉远后才看见它们拼出的图。尺度变化本身承担了叙事。
+
+**可复用的导演提示词**
+
+选一种观众熟悉的小物件，让一个清楚的动作沿着它的同类传递。近看能读到触碰，拉远才能读出全貌。完成揭示后停住，让观众自己连起两个尺度。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=onetake-domino) · [看官方示例](https://github.com/feitangyuan/onetake/blob/main/cases/domino-25s/domino.mp4) · [出处](https://github.com/feitangyuan/onetake/blob/main/cases/domino-25s/README.md)
+
+### 沿轴产品拆解
+
+《二十一键》 · Lemo-Opuscar by Lemomo (LemoLab) · Lemo-Opuscar · 完整短片
+
+半块开源键盘逐层分开再合拢，外壳、按键和主控的位置关系始终可追踪。适合靠结构说服人的产品。
+
+**可复用的导演提示词**
+
+选【产品】的一条真实装配轴，保持机位朝向，镜头只慢慢绕开一个角度。轮到哪个部件发挥作用，就让它分离并停住，等观众认清再复位。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=lemo-teardown) · [看官方示例](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/teardown/) · [出处](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/teardown/)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。
+
+### 一个圆点串起整条片
+
+《one-dot》 · 泡椒肥汤圆（feitangyuan） · onetake · 完整短片
+
+同一个点依次承担输入提示、菜单、加载环、弹簧曲线和字母 i 上的小点。极少的图形足以让眼睛记住它走过的路径。
+
+**可复用的导演提示词**
+
+选择一个可以反复出现的几何元素，让它成为下一段的功能部件。每次改变身份前给它短暂停顿，保留位置或速度的连续性，结尾把它收进标题字形。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=onetake-one-dot) · [看官方示例](https://github.com/feitangyuan/onetake/blob/main/cases/one-dot-15s/one-dot.mp4) · [出处](https://github.com/feitangyuan/onetake/blob/main/cases/one-dot-15s/README.md)
+
+### 餐饮品牌的火焰快切
+
+《Burger King — Flame Shift》 · Vibe Motion · Vibe Motion · 品牌练习 · 动图
+
+火焰的暖色把多个近景串在一起，镜头可以切得很快，观众仍能记住主角是汉堡。适合用原料和制作动作讲质感的食品短片。
+
+**可复用的导演提示词**
+
+从产品自身的形状和品牌色里选一个重复母题，用它串起包装、成品和品牌字样。快切只用于推进，每到主产品给一个可辨认的完整停顿。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=vibe-burger) · [看官方示例](https://raw.githubusercontent.com/vibe-motion/skills/main/brand-launch-video-star/assets/burger-king-flame-shift.gif) · [出处](https://github.com/vibe-motion/skills#brand-launch-video-star)
+
+### 用一个请求串起两块屏
+
+《An agent payment with human approval》 · Stripe · OpenMotion · 原片节选 · 动图
+
+相同的一笔请求穿过对话和手机确认界面，信息链始终可追。适合解释带有人工确认的多设备流程。
+
+**可复用的导演提示词**
+
+挑一项观众能认出的请求，让同一个名称或数值跨越两个设备。每跨一次只改变界面和当前的动作，批准生效后回到最初那笔请求。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=openmotion-an-agent-payment-with-human-approval) · [看官方示例](https://open-design.ai/templates/an-agent-payment-with-human-approval-motion-design/) · [出处](https://open-design.ai/templates/an-agent-payment-with-human-approval-motion-design/)
+
+## 电影叙事（8）
+
+看光线、材质与空间怎样带出情绪。暂停在一个切点，找找上一镜留下的形、颜色或动作。
+
+### 纸雕灯箱里的末班车
+
+《末班夜车》 · Lemo-Opuscar by Lemomo (LemoLab) · Lemo-Opuscar · 完整短片
+
+雪山、隧道、海岸都围着同一列车展开。到站后逐扇熄灭的车窗，把告别这个抽象动作拍得很具体。
+
+**可复用的导演提示词**
+
+为【旅程】搭一只纸灯箱，远景只给地貌轮廓，近景留几层可遮住镜头的剪纸。让唯一的暖光随主角移动，到终点用光的变化完成叙事。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=lemo-paper-lantern) · [看官方示例](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/paper-lantern/) · [出处](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/paper-lantern/)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。
+
+### 城市交响蒙太奇
+
+《纽约的一天》 · Lemo-Opuscar by Lemomo (LemoLab) · Lemo-Opuscar · 完整短片
+
+车流、人流和天光各有自己的拍子。老纽约与当代街景并置，让一座城的时间成为可见的东西。
+
+**可复用的导演提示词**
+
+给【地点】找三种反复出现的运动，分别拍远景、中景和近景。让最稀疏的动作独奏，再按音乐逐拍叠入其他运动。结尾回到第一个机位。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=lemo-city-symphony) · [看官方示例](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/city-symphony/) · [出处](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/city-symphony/)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。
+
+### 六十年代间谍片头
+
+《天鹅绒密码》 · Lemo-Opuscar by Lemomo (LemoLab) · Lemo-Opuscar · 完整短片
+
+被追逐的钥匙给字幕一个空间尺度，剪影可以从字缝里穿过。打击乐成为剪辑点，四种颜色已经足够。
+
+**可复用的导演提示词**
+
+为【片名或事件】挑一个可传递的小道具，用大字和几何块搭出追逐路线。让人物从字的负形穿过去，把铜管或鼓的重音留给换向和揭晓。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=lemo-spy-titles) · [看官方示例](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/spy-titles/) · [出处](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/spy-titles/)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。
+
+### 暗处的胶片直刻
+
+《胶片直刻《夜里往上游》》 · Lemo-Opuscar by Lemomo (LemoLab) · Lemo-Opuscar · 完整短片
+
+深蓝底上，几粒琥珀色的光就勾出鱼腹。到拉远的一幅，整群鱼仍用同一串小光点来认，个体和群体的关系一眼就懂。
+
+**可复用的导演提示词**
+
+为主体找一个从近到远都辨得出的记号，例如三点灯火或一条断线。先在几乎全黑的画面里让它动一次，向远拉开时再揭出周围与它呼应的同类。让最亮的色留在这个记号上，刻线的微颤跟随主体发力。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=lemo-scratch-film) · [看官方示例](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/scratch-film/) · [出处](https://github.com/lemomo-ai/lemo-opuscar)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。
+
+### 赛璐璐夜行
+
+《城市灯火，1987》 · Lemo-Opuscar by Lemomo (LemoLab) · Lemo-Opuscar · 完整短片
+
+快递员、磁带和发射期限，把夜城霓虹变成有目标的行程。大色块的人物能从繁复的都市背景里读出来。
+
+**可复用的导演提示词**
+
+让【角色】带着一件必须送达的物品穿过夜城。把人物阴影压成两档，雨后街面的颜色留给背景。用沿途越来越亮的天空提示最后期限。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=lemo-cel-anime-80s) · [看官方示例](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/cel-anime-80s/) · [出处](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/cel-anime-80s/)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。
+
+### 一束光穿过五个空间
+
+《ebb》 · 泡椒肥汤圆（feitangyuan） · onetake · 完整短片
+
+流动光场贯穿五处空间。光铺满一个地方又退下去，下一处就从同一片光里出现，场景切换有了可以追随的方向。
+
+**可复用的导演提示词**
+
+让光、水或雾沿一个可辨认的方向穿过多个空间。每次让它先在旧场景积满再于新场景消退，在两次交接之间留出一处安静的停顿。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=onetake-ebb) · [看官方示例](https://github.com/feitangyuan/onetake/blob/main/cases/ebb-15s/ebb.mp4) · [出处](https://github.com/feitangyuan/onetake/blob/main/cases/ebb-15s/README.md)
+
+### 空走廊里的伪纪录片
+
+《后室录像带《夜班入职培训》》 · Lemo-Opuscar by Lemomo (LemoLab) · Lemo-Opuscar · 完整短片
+
+一条发黄的走廊尽头只有一把红椅子。天花板的透视线把视线推到椅子上，摄像机时间码和镜头里的员工守则，又让观众相信这里有人在值夜班。
+
+**可复用的导演提示词**
+
+让摄影机属于故事里的某个人，交代他为什么要记录。选一处会重复的空间，在远端放一个颜色明显的日常物件。每绕回同一处，只改变一个细节，镜头停到观众能发现。用一条现场可见的规定给最后的变化添上含义。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=lemo-backrooms) · [看官方示例](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/backrooms/) · [出处](https://github.com/lemomo-ai/lemo-opuscar)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。
+
+### 默片里的身体喜剧
+
+《逃跑的面包》 · Lemo-Opuscar by Lemomo (LemoLab) · Lemo-Opuscar · 完整短片
+
+一张双手托着面包的近景就交代了全片要追的道具；卷帘边的手摇银幕和黑底字幕卡，把动作与说话自然隔开。适合能靠一个道具讲完的小喜剧。
+
+**可复用的导演提示词**
+
+选一件观众认得的小东西，把误会或难题完全落在它的位置变化上。先拍清它在谁手里，再给人物留下能做完整动作的空间。把最想解释的一句话缩成一张字幕卡，等观众看懂动作再出现。结尾用道具换手来交代人物的变化。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=lemo-silent-film) · [看官方示例](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/silent-film/) · [出处](https://github.com/lemomo-ai/lemo-opuscar)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。
+
+## 知识科普（8）
+
+先问画面要解释哪一个关系。留意观众能不能跟住同一个主体，看见证据如何一步步出现。
+
+### 彩铅自然图鉴
+
+《树的另一半》 · Lemo-Opuscar by Lemomo (LemoLab) · Lemo-Opuscar · 完整短片
+
+赭色土层和细密排线把地下画成一本可走进去的自然图鉴。镜头只追一粒糖，观众先认清它的路线，再看到相连的树林。
+
+**可复用的导演提示词**
+
+把要解释的系统画在有纸纹的暖白底上，用铅笔排线分开层次，给正在移动的对象留一个识别色。先交代全貌，再跟它穿过一处平时看不见的边界。抵达后拉远，才补上名称和整体关系。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=lemo-colored-pencil) · [看官方示例](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/colored-pencil/) · [出处](https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/colored-pencil/STYLE.md)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。
+
+### 风场墨线地图
+
+《摩羯过琼州》 · Lemo-Opuscar by Lemomo (LemoLab) · Lemo-Opuscar · 完整短片
+
+台风的路线只是图中的一条线，周围成片弯折的流线才让观众理解风如何绕着气旋移动。
+
+**可复用的导演提示词**
+
+从【真实流动数据】里选一个变化足够明显的时间窗。固定地图尺度，用短线追踪局部方向，等风眼或边界变得清楚后再标注地名和日期。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=lemo-flow-field) · [看官方示例](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/flow-field/) · [出处](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/flow-field/)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。
+
+### 把证据放在同一条时间轴
+
+《兴登堡号：四分钟与三十二秒》 · Lemo-Opuscar by Lemomo (LemoLab) · Lemo-Opuscar · 完整短片
+
+同一段几十秒的事故，新闻片、照片和证词给出不同视角。共用时间轴让观众能够自己比对，尤其适合有出处的调查口播。
+
+**可复用的导演提示词**
+
+从【待核实的说法】里挑出一个能对齐的时刻。旁白说到哪一个细节，就让对应原始材料占满画面，再并排放入第二份证据，留一拍供观众对读。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=lemo-visual-investigation) · [看官方示例](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/visual-investigation/) · [出处](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/visual-investigation/)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。
+
+### 共享一个点的几何推演
+
+《Mathematics as evolving geometry》 · OpenAI · OpenMotion · 原片节选 · 动图
+
+新图沿用上张图的几个点，观众看得见哪条边移动、哪段关系保留。用在概念讲解里，一次形变就能顶替一段口头过渡。
+
+**可复用的导演提示词**
+
+选一个可以贯穿解释的点、一条边或一个交点，让前一幅图的局部直接变成下一幅的骨架。每次只引入一种关系，等它成立再推进。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=openmotion-mathematics-as-evolving-geometry) · [看官方示例](https://open-design.ai/templates/mathematics-as-evolving-geometry-motion-design/) · [出处](https://open-design.ai/templates/mathematics-as-evolving-geometry-motion-design/)
+
+### 示波器推演
+
+《吉布斯现象》 · Lemo-Opuscar by Lemomo (LemoLab) · Lemo-Opuscar · 完整短片
+
+方波边缘那个一直消不掉的尖角，既是悬念也是演示的落点。屏幕刻度让异常大小可以被看懂。
+
+**可复用的导演提示词**
+
+选【一个可演算现象】，让同一组数值驱动曲线、标线与读数。先展示整体形状，再连续推近最反直觉的一处，让误差或突变自己显现。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=lemo-oscilloscope-math) · [看官方示例](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/oscilloscope-math/) · [出处](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/oscilloscope-math/)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。
+
+### 实物数据雕塑
+
+《两条螺旋》 · Lemo-Opuscar by Lemomo (LemoLab) · Lemo-Opuscar · 完整短片
+
+两种能源的装机数字共用同一套计量单位。两道螺旋越过彼此的那个年份，成了观众记得住的形状。
+
+**可复用的导演提示词**
+
+把【两组可比数据】换成同等大小的实物单元，先示范一块代表多少。沿同一时间轴累加，在交叉点停下并切近景，让观众看出何时反超。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=lemo-data-physical) · [看官方示例](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/data-physical/) · [出处](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/data-physical/)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。
+
+### 纸面上的权衡
+
+《02-A · 纸面天平》 · 阿杜实验室 · 阿杜实验室 · 讲解示例
+
+秤臂的倾斜本身就在解释取舍。观众只需记住一个轮廓，就能读懂新条件怎样改变结论。
+
+**可复用的导演提示词**
+
+将两个选择放在同一张纸的两侧，用一架天平连接。每讲一个变量，只增减一枚纸片，让相同的视角见证秤臂的变化。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=adu-02-a) · [看官方示例](https://adunext.github.io/adu-motion-video/examples/gallery/?template=02-A) · [出处](https://adunext.github.io/adu-motion-video/examples/gallery/?template=02-A)
+
+### 热成像勘察
+
+《冬夜，一栋楼的体温》 · Lemo-Opuscar by Lemomo (LemoLab) · Lemo-Opuscar · 完整短片
+
+窗缝、暖气和猫都沿用同一条热色标，跨场景比较的是温度。前后两次勘察因此能用画面直接对照。
+
+**可复用的导演提示词**
+
+让【热量相关的问题】发生在一个具体地点，固定色标与读数位置。依次扫过正常区域、异常热区，再用相同机位回拍改造后的结果。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=lemo-thermal-camera) · [看官方示例](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/thermal-camera/) · [出处](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/thermal-camera/)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。
+
+## 单镜头 / 特效（9）
+
+只借一个镜头。看效果由什么触发、把目光带向哪里，以及动作结束时能接回什么画面。
+
+### 织在线帘上的图案
+
+《Printed Curtain》 · Vibe Motion，线帘引擎改编自 Jason Labbe · Vibe Motion · 镜头演示 · 动图
+
+同一幅图被丝线拆开又合拢，遮挡、形变、显影都来自一个物理动作。
+
+**可复用的导演提示词**
+
+把本镜的图案当成织物上的印花，先让它完整可辨。让一处外力拨开线帘，留下片刻错位，再靠重力慢慢拼合。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=vibe-curtain) · [看官方示例](https://raw.githubusercontent.com/vibe-motion/skills/main/printed-curtain-render/assets/maoxuezhang-printed-curtain.gif) · [出处](https://github.com/vibe-motion/skills#printed-curtain-render)
+
+### 剪影双重曝光
+
+《山海》 · Lemo-Opuscar by Lemomo (LemoLab) · Lemo-Opuscar · 完整短片
+
+动物外形给出第一重信息，内部风景给出栖息地。鲸身中的港湾过渡到真实海岸时，叠画也完成了叙事。
+
+**可复用的导演提示词**
+
+先让【主体】的轮廓在静止时就可辨认，再把与它有关系的第二个空间装入轮廓。用两组不同的移动速度形成层次，最后让内部景物接管全屏。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=lemo-double-exposure) · [看官方示例](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/double-exposure/) · [出处](https://lemomo-ai.github.io/lemo-opuscar/zh/styles/double-exposure/)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。
+
+### 把片名当作取景框
+
+《text-as-mask》 · Vincentwei1021 · Video ShotCraft · 单镜头示范
+
+巨型字形提供一个轮廓，产品界面只从字的内部露出。标题同时承担片名和取景框，两层信息只需要一次揭示。
+
+**可复用的导演提示词**
+
+先选择字腔宽、缩小后仍好认的短标题，把产品最有辨识度的局部放进字内。让字内画面动一次，等观众认出来，再放开到完整画面。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=shotcraft-text-as-mask) · [看官方示例](https://github.com/Vincentwei1021/video-shotcraft/releases/download/gallery-media/text-as-mask.mp4) · [出处](https://vincentwei1021.github.io/video-shotcraft/#text-as-mask)
+
+### 把平面街景推成纵深
+
+《Perspective Illusion》 · Vibe Motion · Vibe Motion · 镜头演示 · 动图
+
+最有意思的是观看尺度的反转：起初可以当作一张平面画读，绕开一点，原本重合的形状才显出纵深。
+
+**可复用的导演提示词**
+
+从一幅平面构图出发，把前景遮挡、中景主体和远景地标安排在一条视线上。镜头缓慢偏移，借视差让空间展开，回到起始角度时让轮廓再次对齐。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=vibe-perspective) · [看官方示例](https://raw.githubusercontent.com/vibe-motion/skills/main/perspective-illusion/assets/demo.gif) · [出处](https://github.com/vibe-motion/skills#perspective-illusion)
+
+### 沿一道切片换场
+
+《A world connected by computational fragments》 · Kimi · OpenMotion · 原片节选 · 动图
+
+代码条带和错位切片同时承担纹理与换场功能。视线可以跟随一条移动边缘，从一个场景进入另一个。
+
+**可复用的导演提示词**
+
+选取两个差异鲜明的场景，先在前景引入几条有方向的条带。让条带切开原画，露出下一场的对应轮廓，再逐步拼回完整画面。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=openmotion-a-world-connected-by-computational-fragments) · [看官方示例](https://open-design.ai/templates/a-world-connected-by-computational-fragments-motion-design/) · [出处](https://open-design.ai/templates/a-world-connected-by-computational-fragments-motion-design/)
+
+### 三次闪光，三种取景
+
+《paparazzi-flash》 · Vincentwei1021 · Video ShotCraft · 单镜头示范
+
+几次相机闪光把同一主体切成不同裁切，最终停在一个数字上。主体始终连续，紧促的节拍也有了明确的句号。
+
+**可复用的导演提示词**
+
+围绕同一主体准备能由远及近相认的三个构图，沿同一方向接切，闪光只在切点出现。最后留一拍稳定画面，让观众读完数字或短句。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=shotcraft-paparazzi-flash) · [看官方示例](https://github.com/Vincentwei1021/video-shotcraft/releases/download/gallery-media/paparazzi-flash.mp4) · [出处](https://vincentwei1021.github.io/video-shotcraft/#beat-cut-moves)
+
+### 隔着屏幕的鱼眼推镜
+
+《Fisheye Motion》 · Vibe Motion · Vibe Motion · 镜头演示 · 动图
+
+轻微摩尔纹和暗角给截屏一个可感的表面。镜头走近时，黄色标记能把注意力收在一个细节上。
+
+**可复用的导演提示词**
+
+从完整的界面或照片开始，以带暗角的桶形透视向关键细节推近。到位后才滑入一个短标记，四周继续安静。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=vibe-fisheye) · [看官方示例](https://raw.githubusercontent.com/vibe-motion/skills/main/fisheye-motion/assets/fisheye-demo.gif) · [出处](https://github.com/vibe-motion/skills#fisheye-motion)
+
+### 会呼吸的波形海报
+
+《Living waveform poster》 · Deezer · OpenMotion · 原片节选 · 动图
+
+标题静止，周围的波形负责制造节拍。把阅读和运动分配给不同图层，适合作单曲预告或节目片头。
+
+**可复用的导演提示词**
+
+让标题占住一个恒定位置，把节奏交给绕过文字的连续曲线。用振幅变化区分段落，始终给标题留一块稳定的阅读空间。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=openmotion-living-waveform-poster) · [看官方示例](https://open-design.ai/templates/living-waveform-poster-motion-design/) · [出处](https://open-design.ai/templates/living-waveform-poster-motion-design/)
+
+### 从指尖扩散的色彩
+
+《palette-theme-ripple》 · Vincentwei1021 · Video ShotCraft · 单镜头示范
+
+一次点选之后，新的主题色从交互起点向整个界面扩散。前后布局相同，观众能判断究竟改变了哪一层。
+
+**可复用的导演提示词**
+
+让变化从一个可见的触点发出，沿同一波前改写材质、光线或配色。保持主体轮廓与位置稳定，等边缘越过最后一个角落，再交代结果。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=shotcraft-palette-theme-ripple) · [看官方示例](https://github.com/Vincentwei1021/video-shotcraft/releases/download/gallery-media/palette-theme-ripple.mp4) · [出处](https://vincentwei1021.github.io/video-shotcraft/#theme-switch-moves)
+
+## 自制样片
+
+### 立体木版画旅程 · 《给灯塔送一颗星》
 
 套色版画沿着一个动作展开纵深。镜头跟着它走，乐音从它触碰的地方响起。
 
-无对白叙事 / 科普
+远山用大色面，近处才显出鞍布的金线和瓦檐的阴影。把一抹亮色留给目光要追的东西。
 
-- 画面：远山用大色面，近处才显出鞍布的金线和瓦檐的阴影。把一抹亮色留给目光要追的东西。
-- 节奏：让动作和乐音一起落下。切近或拉远时接住同一个视觉焦点，观众可以一路跟到结尾。
-- [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/woodblock-journey/style.md)
-- [样片《给灯塔送一颗星》](https://averrryhu.github.io/avery-motion-atlas/styles/woodblock-journey/film.mp4)
+让动作和乐音一起落下。切近或拉远时接住同一个视觉焦点，观众可以一路跟到结尾。
+
+[看样片与分镜](https://averrryhu.github.io/avery-motion-atlas/style.html?style=woodblock-journey) · [导演提示词](https://averrryhu.github.io/avery-motion-atlas/styles/woodblock-journey/style.md)
+
+风格参考源自 ChetasLua 的《The Tea Ride》。[原作](https://x.com/chetaslua/status/2125253343480275008)

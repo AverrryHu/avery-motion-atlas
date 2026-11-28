@@ -9,10 +9,6 @@ function make(tag, className, text) {
   return element;
 }
 
-function detailLink(id) {
-  return "./style.html?style=" + encodeURIComponent(id);
-}
-
 function durationText(seconds) {
   const total = Math.round(Number(seconds));
   if (!Number.isFinite(total) || total <= 0) return "";
@@ -242,107 +238,6 @@ function createPlayer(container, style, videoId) {
   return start;
 }
 
-function renderCatalog(styles) {
-  const cards = styles.map(style => {
-    const item = make("article", "card");
-    const link = make("a", "card-link");
-    link.href = detailLink(style.id);
-    const picture = make("div", "card-art");
-    const img = make("img");
-    img.src = style.cover;
-    img.alt = "";
-    img.width = 960;
-    img.height = 540;
-    img.loading = "lazy";
-    picture.append(img, make("span", "duration", durationText(style.duration)));
-    const heading = make("div", "card-title");
-    const arrow = make("span", "", "↗");
-    arrow.setAttribute("aria-hidden", "true");
-    heading.append(make("h3", "", style.name), arrow);
-    link.append(picture, make("p", "card-meta", style.scenes.join(" / ")), heading, make("p", "card-desc", style.description));
-    item.append(link);
-    return item;
-  });
-  byId("cards").replaceChildren(...cards);
-  const count = byId("style-count");
-  count.textContent = styles.length + " 种风格";
-  count.hidden = false;
-}
-
-const scenePaths = {
-  silent: ["M3 10h18v10H3zM3 6l17-3 .7 4L3.7 10zM7.2 5.3l2.6 3M12.6 4.3l2.6 3M17.1 3.5l2.6 3"],
-  talk: ["M12 15a4 4 0 0 0 4-4V7a4 4 0 0 0-8 0v4a4 4 0 0 0 4 4Z","M5.5 10.5a6.5 6.5 0 0 0 13 0M12 17.5V21m-3 0h6"],
-  explain: ["M3 5.5c3-1.2 5.9-.9 9 1.2 3.1-2.1 6-2.4 9-1.2v13c-3-1.2-5.9-.9-9 1.2-3.1-2.1-6-2.4-9-1.2z","M12 6.7v13"],
-  science: ["M9 3h6m-5 0v6l-6 9.8A1.4 1.4 0 0 0 5.2 21h13.6a1.4 1.4 0 0 0 1.2-2.2L14 9V3","M7.7 15h8.6"],
-  product: ["m12 2.8 8.7 4.8v9L12 21.5l-8.7-4.9v-9z","m3.6 7.8 8.4 4.8 8.4-4.8M12 12.6v8.5"]
-};
-
-function sceneIcon(id) {
-  const paths = scenePaths[id];
-  if (!paths) return null;
-  const ns = "http://www.w3.org/2000/svg";
-  const svg = document.createElementNS(ns, "svg");
-  svg.setAttribute("viewBox", "0 0 24 24");
-  svg.setAttribute("fill", "none");
-  svg.setAttribute("stroke", "currentColor");
-  svg.setAttribute("stroke-linecap", "round");
-  svg.setAttribute("stroke-linejoin", "round");
-  svg.setAttribute("aria-hidden", "true");
-  for (const line of paths) {
-    const path = document.createElementNS(ns, "path");
-    path.setAttribute("d", line);
-    svg.append(path);
-  }
-  return svg;
-}
-
-function renderHome(styles, scenes) {
-  renderCatalog(styles);
-  const available = scenes.filter(scene => styles.some(style => style.id === scene.style));
-  if (!available.length) throw new Error("No scenes");
-  const buttons = new Map();
-  let currentId;
-  function select(id) {
-    const scene = available.find(item => item.id === id) || available[0];
-    if (currentId === scene.id) return;
-    currentId = scene.id;
-    const style = styles.find(item => item.id === scene.style);
-    for (const [key, button] of buttons) button.setAttribute("aria-pressed", String(key === scene.id));
-    createPlayer(byId("feature-player"), style, "feature-video");
-    byId("feature-name").textContent = style.name;
-    byId("feature-desc").textContent = style.description;
-    byId("topic-title").textContent = scene.topic;
-    byId("topic-how").textContent = scene.application;
-    const link = new URL(detailLink(style.id), location.href);
-    link.searchParams.set("scene", scene.id);
-    byId("open-feature").href = link.href;
-    bindPrompt(byId("copy-feature"), style);
-    byId("feature").hidden = false;
-    byId("selection-status").textContent = scene.name + "，推荐风格：" + style.name;
-  }
-  for (const scene of available) {
-    const button = make("button", "scene-choice");
-    button.type = "button";
-    const icon = sceneIcon(scene.id);
-    if (icon) button.append(icon);
-    button.append(make("span", "", scene.name));
-    button.setAttribute("aria-controls", "feature");
-    button.addEventListener("click", () => {
-      if (currentId === scene.id) return;
-      const url = new URL(location.href);
-      url.searchParams.set("scene", scene.id);
-      url.hash = "";
-      history.pushState(null, "", url);
-      select(scene.id);
-    });
-    buttons.set(scene.id, button);
-    byId("scene-options").append(button);
-  }
-  function fromLocation() { select(new URLSearchParams(location.search).get("scene")); }
-  fromLocation();
-  window.addEventListener("popstate", fromLocation);
-}
-
 function renderFrames(style, play) {
   if (!style.beats?.length) return;
   const buttons = style.beats.map(beat => {
@@ -366,8 +261,8 @@ function renderFrames(style, play) {
   byId("frames-section").hidden = false;
 }
 
-async function renderDetail(style, scenes, sceneId) {
-  document.title = style.name + " · Avery 影像风格库";
+async function renderDetail(style, sceneId) {
+  document.title = style.name + " · Avery的视频风格库";
   document.querySelector('meta[name="description"]').content = style.description;
   const raw = new URL(style.prompt, document.baseURI).href;
   const alternate = make("link");
@@ -375,7 +270,18 @@ async function renderDetail(style, scenes, sceneId) {
   alternate.type = "text/markdown";
   alternate.href = raw;
   document.head.append(alternate);
-  if (scenes.some(scene => scene.id === sceneId)) byId("back").href = "./index.html?scene=" + encodeURIComponent(sceneId);
+  const alias = {explain: "science", silent: "cinema"};
+  const scene = alias[sceneId] || sceneId;
+  if (["talk", "product", "cinema", "science", "shot"].includes(scene)) {
+    byId("back").href = "./index.html?scene=" + scene + "#catalog";
+  }
+  byId("archive-note").hidden = style.status !== "archived";
+  if (style.inspiration) {
+    const ref = byId("inspiration-link");
+    ref.href = style.inspiration.url;
+    ref.textContent = style.inspiration.creator + "《" + style.inspiration.title + "》 ↗";
+    byId("inspiration").hidden = false;
+  }
   byId("detail-name").textContent = style.name;
   byId("detail-en").textContent = style.english;
   byId("film-title").textContent = "《" + style.filmTitle + "》";
@@ -404,15 +310,11 @@ async function renderDetail(style, scenes, sceneId) {
 async function init() {
   const response = await fetch("./styles/index.json", {cache: "no-cache"});
   if (!response.ok) throw new Error("Index unavailable");
-  const {styles, scenes = []} = await response.json();
+  const {styles} = await response.json();
   if (!Array.isArray(styles) || !styles.length) throw new Error("No styles");
-  if (document.body.dataset.page === "home") {
-    renderHome(styles, scenes);
-    return;
-  }
   const params = new URLSearchParams(location.search);
   const style = styles.find(entry => entry.id === params.get("style"));
   if (!style) throw new Error("Unknown style");
-  await renderDetail(style, scenes, params.get("scene"));
+  await renderDetail(style, params.get("scene"));
 }
 init().catch(() => { byId("load-error").hidden = false; });

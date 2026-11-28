@@ -3,55 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f7f6f0">
-  <meta name="description" content="Avery 的 AI 影像风格库。按口播、讲解、科普和产品体验选片，观看原创样片，把风格提示词带给自己的 AI。">
-  <title>Avery 影像风格库 · Motion Atlas</title>
+  <meta name="theme-color" content="#f8f7f4">
+  <meta name="description" content="Avery的视频风格库。按口播、产品宣传、电影、知识科普和单个镜头挑选视频参考，观看上游作品，读选片理由，复制导演提示词。">
+  <title>Avery的视频风格库</title>
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./main.css?v=4">
-  <script defer src="./main.js?v=4"></script>
+  <link rel="stylesheet" href="./selection.css?v=1">
+  <script defer src="./selection.js?v=1"></script>
 </head>
-<body data-page="home" id="top">
-  <a class="skip" href="#scene-picker">跳到场景选择</a>
-  <header class="mast"><div class="shell mast-row">
-    <a class="identity" href="./index.html" aria-label="Avery 影像风格库首页"><span class="wordmark" lang="en">Avery<span>.</span></span><span class="brand-title">影像风格库</span></a>
-    <nav aria-label="主导航"><a href="#catalog">全部风格</a><a class="github" href="https://github.com/AverrryHu/avery-motion-atlas">GitHub <span aria-hidden="true">↗</span></a></nav>
+<body>
+  <a class="skip" href="#catalog">跳到选片目录</a>
+  <header class="mast"><div class="wrap mast-inner">
+    <a class="identity" href="./index.html" aria-label="Avery的视频风格库首页"><span class="signature" lang="en">Avery</span><span>的视频风格库</span></a>
+    <nav aria-label="主导航"><a href="./llms.txt">Agent 目录</a><a href="https://github.com/AverrryHu/avery-motion-atlas">GitHub <span aria-hidden="true">↗</span></a></nav>
   </div></header>
-  <main class="shell">
+  <main class="wrap">
     <section class="intro" aria-labelledby="page-title">
-      <h1 id="page-title">这条视频，<em>怎么拍？</em></h1>
-      <p>按场景看样片，选一种喜欢的风格。<br class="desktop-break">复制提示词，交给 AI 拍你的选题。</p>
+      <div class="intro-copy"><h1 id="page-title">按场景选风格<span aria-hidden="true">.</span></h1>
+        <p>看原片，比较用色、镜头与节奏。<br>选中一个参考，把导演提示词带到自己的选题里。</p></div>
+      <a class="original-feature" href="./style.html?style=woodblock-journey" aria-label="看原创样片《给灯塔送一颗星》，立体木版画旅程，36 秒">
+        <img src="./styles/woodblock-journey/cover.jpg" alt="" width="504" height="284">
+        <span class="original-caption"><small>原创样片 · 0:36</small><strong>立体木版画旅程</strong><span>《给灯塔送一颗星》</span></span><span class="original-arrow" aria-hidden="true">↗</span>
+      </a>
     </section>
-    <section id="scene-picker" class="selector" aria-label="按使用场景选样片">
-      <div id="scene-options" class="scene-options" role="group" aria-label="视频场景"></div>
-    </section>
-    <section id="feature" class="feature" aria-labelledby="feature-name" hidden>
-      <div id="feature-player" class="player"></div>
-      <div class="feature-copy">
-        <div class="feature-head">
-          <p class="field-label">推荐风格</p>
-          <h2 id="feature-name"></h2>
-          <p id="feature-desc" class="body-copy"></p>
-        </div>
-        <div class="topic">
-          <p class="field-label">换个选题试试</p>
-          <h3 id="topic-title"></h3>
-          <p id="topic-how"></p>
-        </div>
-        <div class="feature-actions">
-          <button id="copy-feature" class="button primary" type="button"><span class="copy-glyph" aria-hidden="true"></span>复制风格提示词</button>
-          <a id="open-feature" class="text-link">看风格拆解 <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </section>
-    <p role="status" class="sr" id="selection-status"></p>
     <section id="catalog" class="catalog" aria-labelledby="catalog-title">
-      <div class="section-title"><h2 id="catalog-title">全部风格</h2><span id="style-count" class="count" hidden></span></div>
-      <div class="cards" id="cards"></div>
+      <div class="catalog-head"><h2 id="catalog-title">参考选片</h2><p id="count" class="count" role="status" aria-live="polite"></p></div>
+      <div id="scene-options" class="scene-options" role="group" aria-label="按视频场景筛选"></div>
+      <p id="scene-intro" class="scene-intro" hidden></p>
+      <div id="cards" class="cards" aria-busy="true"></div>
+      <div id="load-error" class="error" hidden><p>暂时没有载入选片目录。</p><a href="./llms.txt">查看文字版目录 ↗</a></div>
+      <noscript><p class="error">可从<a href="./llms.txt">文字版目录</a>选择场景、查看原作与提示词。</p></noscript>
     </section>
-    <p class="error" id="load-error" hidden>风格目录暂时无法读取。<a href="./llms.txt">查看文字版目录</a></p>
-    <noscript><p class="error">此页面需要 JavaScript 来播放和选择样片。<a href="./llms.txt">查看文字版目录和短片链接</a></p></noscript>
   </main>
-  <footer class="footer"><div class="shell foot-row"><span>Avery 胡同学 <span class="footer-slash">/</span> Motion Atlas</span><a href="./llms.txt">给 Agent 的目录 <span aria-hidden="true">↗</span></a></div></footer>
-  <div id="notice" class="notice" role="status" aria-live="polite"></div>
+  <footer class="wrap"><span>Avery的视频风格库</span><a href="#catalog">回到选片目录 ↑</a></footer>
+  <dialog id="viewer" aria-labelledby="ref-title">
+    <div class="viewer-top"><span id="ref-label"></span><button type="button" id="dismiss" aria-label="关闭参考详情">关闭 <span aria-hidden="true">×</span></button></div>
+    <div class="viewer-inner"><div class="viewer-heading"><h2 id="ref-title"></h2><p id="ref-original"></p></div>
+      <div id="ref-media"></div>
+      <div class="ref-sources"><p id="ref-credit"></p><div id="ref-links"></div><p id="ref-source-note" hidden></p></div>
+      <section class="detail-section"><h3>入选理由</h3><p id="ref-why"></p></section>
+      <section class="detail-section prompt-box"><h3>导演提示词</h3><p id="ref-prompt"></p><div class="detail-actions"><button type="button" id="copy-prompt">复制提示词</button><button type="button" id="copy-url">复制本条链接</button></div></section>
+      <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+      <textarea id="copy-manual" aria-label="请手动复制已选中的文字" hidden readonly></textarea>
+    </div>
+  </dialog>
 </body>
 </html>

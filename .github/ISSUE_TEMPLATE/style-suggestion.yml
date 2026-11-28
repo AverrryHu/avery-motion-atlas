@@ -23,10 +23,11 @@ body:
     attributes:
       label: 适用场景
       options:
-        - label: 口播包装
-        - label: 讲解画面
+        - label: 口播
+        - label: 产品宣传
+        - label: 电影叙事
         - label: 知识科普
-        - label: 产品演示
+        - label: 单镜头 / 特效
   - type: textarea
     id: detail
     attributes:

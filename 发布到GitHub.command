@@ -7,7 +7,7 @@ cd -- "$(dirname -- "$0")"
 fail() { printf '\n%s\n' "$*" >&2; exit 1; }
 command -v git >/dev/null || fail '请先在终端运行 xcode-select --install 安装 Git。'
 command -v gh >/dev/null || fail '请先安装 GitHub CLI（https://cli.github.com），再双击发布。'
-[[ -f docs/index.html && -f docs/styles/index.json ]] || fail '请先完整解压项目，并保留 docs 文件夹。'
+[[ -f docs/index.html && -f docs/selection.json && -f docs/styles/index.json ]] || fail '请先完整解压项目，并保留 docs 文件夹。'
 
 # Read account identity from GitHub. Browser login keeps passwords out of the script.
 if ! account=$(gh api user --jq '[.login, .id] | @tsv' 2>/dev/null); then
@@ -49,7 +49,7 @@ fi
 
 if [[ "$origin_set" == false ]]; then
   # GitHub atomically rejects an existing name. Never adopt it by name alone.
-  if ! gh repo create "$repo" --public --source=. --remote=origin --description 'Avery 的 AI 视频风格收藏库'; then
+  if ! gh repo create "$repo" --public --source=. --remote=origin --description 'Avery的视频风格库'; then
     fail "创建 $repo 失败。如同名仓库已存在，请在该仓库的本地克隆中发布，或从项目 Settings 核对归属。"
   fi
 fi
