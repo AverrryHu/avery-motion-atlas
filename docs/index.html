@@ -7,8 +7,9 @@
   <meta name="description" content="Avery的视频风格库。按口播、产品宣传、电影、知识科普和单个镜头挑选视频参考，观看上游作品，读选片理由，复制导演提示词。">
   <title>Avery的视频风格库</title>
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./selection.css?v=1">
-  <script defer src="./selection.js?v=1"></script>
+  <link rel="stylesheet" href="./selection.css?v=2">
+  <script defer src="./reference-image.js?v=1"></script>
+  <script defer src="./selection.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#catalog">跳到选片目录</a>
@@ -19,17 +20,22 @@
   <main class="wrap">
     <section class="intro" aria-labelledby="page-title">
       <div class="intro-copy"><h1 id="page-title">按场景选风格<span aria-hidden="true">.</span></h1>
-        <p>看原片，比较用色、镜头与节奏。<br>选中一个参考，把导演提示词带到自己的选题里。</p></div>
+        <p>看原片，比较用色、镜头与节奏。<br>把导演提示词连同参考画面一起交给你的 AI。</p></div>
       <a class="original-feature" href="./style.html?style=woodblock-journey" aria-label="看原创样片《给灯塔送一颗星》，立体木版画旅程，36 秒">
         <img src="./styles/woodblock-journey/cover.jpg" alt="" width="504" height="284">
         <span class="original-caption"><small>原创样片 · 0:36</small><strong>立体木版画旅程</strong><span>《给灯塔送一颗星》</span></span><span class="original-arrow" aria-hidden="true">↗</span>
       </a>
     </section>
     <section id="catalog" class="catalog" aria-labelledby="catalog-title">
-      <div class="catalog-head"><h2 id="catalog-title">参考选片</h2><p id="count" class="count" role="status" aria-live="polite"></p></div>
+      <div class="catalog-head"><h2 id="catalog-title">参考选片</h2>
+        <div class="catalog-controls"><p id="count" class="count" role="status" aria-live="polite"></p>
+          <select id="source-filter" aria-label="按参考来源筛选" aria-controls="cards"><option value="">全部来源</option></select>
+        </div>
+      </div>
       <div id="scene-options" class="scene-options" role="group" aria-label="按视频场景筛选"></div>
       <p id="scene-intro" class="scene-intro" hidden></p>
       <div id="cards" class="cards" aria-busy="true"></div>
+      <p id="empty-filter" class="empty-filter" hidden>这个来源暂未收录此场景的参考。<button type="button" id="clear-source">查看此场景的全部来源</button></p>
       <div id="load-error" class="error" hidden><p>暂时没有载入选片目录。</p><a href="./llms.txt">查看文字版目录 ↗</a></div>
       <noscript><p class="error">可从<a href="./llms.txt">文字版目录</a>选择场景、查看原作与提示词。</p></noscript>
     </section>
@@ -39,11 +45,15 @@
     <div class="viewer-top"><span id="ref-label"></span><button type="button" id="dismiss" aria-label="关闭参考详情">关闭 <span aria-hidden="true">×</span></button></div>
     <div class="viewer-inner"><div class="viewer-heading"><h2 id="ref-title"></h2><p id="ref-original"></p></div>
       <div id="ref-media"></div>
+      <div id="ref-frames" class="ref-frames" aria-label="原作参考画面" hidden></div>
       <div class="ref-sources"><p id="ref-credit"></p><div id="ref-links"></div><p id="ref-source-note" hidden></p></div>
       <section class="detail-section"><h3>入选理由</h3><p id="ref-why"></p></section>
-      <section class="detail-section prompt-box"><h3>导演提示词</h3><p id="ref-prompt"></p><div class="detail-actions"><button type="button" id="copy-prompt">复制提示词</button><button type="button" id="copy-url">复制本条链接</button></div></section>
-      <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
-      <textarea id="copy-manual" aria-label="请手动复制已选中的文字" hidden readonly></textarea>
+      <section class="detail-section prompt-box"><h3>完整导演提示词</h3>
+        <div class="detail-actions"><button type="button" id="copy-prompt">复制完整提示词（含原作链接）</button><button type="button" id="save-image">保存参考图给 AI</button><button type="button" id="copy-url">复制本条链接</button></div>
+        <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+        <textarea id="copy-manual" aria-label="请手动复制已选中的文字" hidden readonly></textarea>
+        <div id="ref-prompt"></div>
+      </section>
     </div>
   </dialog>
 </body>

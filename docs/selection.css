@@ -49,6 +49,11 @@ a:focus-visible, button:focus-visible, textarea:focus-visible { outline: 3px sol
 .original-arrow { position: absolute; bottom: 12px; right: 16px; font-size: 23px; }
 .catalog { padding: 20px 0 72px; border-top: 2px solid var(--ink); }
 .catalog-head { gap: 12px; margin-bottom: 17px; }
+.catalog-controls { display: flex; gap: clamp(8px,1.8vw,20px); align-items: center; }
+.catalog-controls select { max-width: 13em; background: var(--paper); color: var(--ink); font: inherit; font-size: 13px; border: 1px solid #c7cbc2; border-radius: 3px; min-height: 34px; padding: 3px 6px; }
+.catalog-controls select:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.empty-filter { padding-block: 14px 26px; color: var(--muted); font-size: 14px; }
+.empty-filter button { background: none; border: 0; padding: 5px 0; color: var(--accent); text-decoration: underline; }
 .catalog-head h2 { font: 650 clamp(25px, 2.15vw, 33px)/1.2 var(--serif); letter-spacing: -.035em; }
 .count, .scene-intro { color: var(--muted); }
 .count { font-size: 13px; font-variant-numeric: tabular-nums; }
@@ -91,6 +96,9 @@ dialog::backdrop { background: rgb(14 23 21 / .70); }
 .media-stage img, .media-stage video { display: block; width: 100%; max-height: min(54dvh,470px); object-fit: contain; }
 .media-stage img { cursor: pointer; }
 .media-stage:has(a) a { display: grid; width: 100%; place-items: center; }
+.ref-frames { display: flex; gap: 8px; margin-top: 8px; }
+.ref-frames a { display: block; width: min(30%,160px); }
+.ref-frames img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #e5e5df; }
 .no-media { padding: 20px; border: 1px solid var(--line); font-size: 14px; color: var(--muted); }
 .no-media a { color: var(--accent); }
 .ref-sources { align-items: flex-start; flex-wrap: wrap; gap: 5px 18px; margin-top: 11px; padding-bottom: 17px; border-bottom: 1px solid var(--line); font-size: 13px; color: var(--muted); }
@@ -100,6 +108,9 @@ dialog::backdrop { background: rgb(14 23 21 / .70); }
 .detail-section h3 { font-size: 16px; font-weight: 680; }
 .detail-section p { font-size: 15px; margin-top: 7px; line-height: 1.78; white-space: pre-line; overflow-wrap: anywhere; }
 .prompt-box { background: #eeefe8; padding: 15px 18px 17px; }
+#ref-prompt { margin-top: 16px; }
+#ref-prompt p + p { margin-top: 14px; }
+#ref-prompt a { color: var(--accent); text-decoration: underline; }
 .detail-actions { flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 .detail-actions button { border: 1px solid #abb2a7; background: transparent; border-radius: 3px; padding: 8px 13px; font-size: 13px; }
 #copy-prompt { background: var(--ink); color: white; border-color: var(--ink); }

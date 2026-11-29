@@ -4,6 +4,7 @@ const byId = id => document.getElementById(id);
 const viewer = byId("viewer");
 let catalog;
 let selectedScene;
+let selectedSource;
 let activeEntry;
 let trigger;
 let nearViewport;
@@ -34,12 +35,14 @@ function externalLink(url, text) {
   return link;
 }
 
-function pageURL(scene, ref) {
+function pageURL(scene, ref, source = selectedSource) {
   const url = new URL(location.href);
   if (scene && scene !== "all") url.searchParams.set("scene", scene);
   else url.searchParams.delete("scene");
   if (ref) url.searchParams.set("ref", ref);
   else url.searchParams.delete("ref");
+  if (source) url.searchParams.set("source", source);
+  else url.searchParams.delete("source");
   url.hash = "";
   return url;
 }
@@ -168,15 +171,18 @@ function listForScene(id) {
   return entries;
 }
 
-function setScene(id) {
-  if (id === selectedScene) return;
+function setFilters(id, source) {
+  if (id === selectedScene && source === selectedSource) return;
   selectedScene = id;
-  const filtered = listForScene(id);
+  selectedSource = source;
+  const filtered = listForScene(id).filter(entry => !source || entry.source === source);
   const scene = sceneFor(id);
   for (const button of byId("scene-options").querySelectorAll("button")) {
     button.setAttribute("aria-pressed", String(button.value === id));
   }
   byId("count").textContent = filtered.length + " 个参考";
+  byId("source-filter").value = source;
+  byId("empty-filter").hidden = filtered.length > 0;
   byId("scene-intro").textContent = scene?.intro || "";
   byId("scene-intro").hidden = !scene?.intro;
   nearViewport?.disconnect();
@@ -189,11 +195,42 @@ function sourceButton(url, text) {
   return externalLink(url, text + " ↗");
 }
 
+function showFrames(entry) {
+  const strip = byId("ref-frames");
+  const frames = entry.referenceFrames || [];
+  strip.replaceChildren();
+  strip.hidden = frames.length === 0;
+  frames.forEach((path, index) => {
+    const url = siteURL(path);
+    if (!url) return;
+    const link = externalLink(url, "");
+    const img = element("img");
+    img.alt = entry.name + "，参考画面 " + (index + 1);
+    img.loading = "lazy";
+    img.src = url;
+    link.append(img);
+    strip.append(link);
+  });
+}
+
+function promptPreview(text) {
+  const paragraphs = document.createDocumentFragment();
+  for (const paragraph of text.split("\n\n")) {
+    const p = element("p");
+    for (const part of paragraph.split(/(https?:\/\/[^\s]+)/g)) {
+      if (/^https?:\/\//.test(part)) p.append(sourceButton(part, "打开"));
+      else p.append(part);
+    }
+    paragraphs.append(p);
+  }
+  return paragraphs;
+}
+
 function detailMedia(entry) {
   const wrapper = byId("ref-media");
   wrapper.replaceChildren();
   const media = siteURL(entry.media);
-  const image = siteURL(entry.image);
+  const image = siteURL(entry.imageRole === "context" ? entry.referenceFrames?.[0] : entry.image);
   const visit = siteURL(entry.previewUrl) || siteURL(entry.sourceUrl);
   function useExternal() {
     const fallback = element("p", "no-media");
@@ -241,7 +278,7 @@ function showEntry(entry) {
   document.title = entry.name + " · Avery的视频风格库";
   byId("ref-label").textContent = [sceneFor(entry.scene)?.name, entry.format].filter(Boolean).join(" / ");
   byId("ref-title").textContent = entry.name;
-  byId("ref-original").textContent = entry.original !== entry.name ? entry.original || "" : "";
+  byId("ref-original").textContent = [entry.original !== entry.name && entry.original, entry.originalSpec].filter(Boolean).join(" · ");
   const source = [entry.source, entry.credit].filter(Boolean);
   byId("ref-credit").textContent = [...new Set(source)].join(" · ");
   const refLinks = byId("ref-links");
@@ -250,6 +287,10 @@ function showEntry(entry) {
   const sourceURL = siteURL(entry.sourceUrl);
   if (preview) refLinks.append(sourceButton(preview, "看来源示例"));
   if (sourceURL && sourceURL !== preview) refLinks.append(sourceButton(sourceURL, "原始出处"));
+  if (entry.styleGuideUrl && entry.styleGuideUrl !== sourceURL) refLinks.append(sourceButton(siteURL(entry.styleGuideUrl), "作者风格说明"));
+  if (entry.image && entry.image !== entry.previewUrl && entry.image !== entry.media && entry.imageRole !== "context") {
+    refLinks.append(sourceButton(siteURL(entry.image), "打开参考画面"));
+  }
   const licenseURL = siteURL(entry.licenseUrl);
   if (licenseURL && entry.licenseLabel) refLinks.append(sourceButton(licenseURL, entry.licenseLabel));
   else if (entry.licenseLabel) refLinks.append(element("span", "", entry.licenseLabel));
@@ -257,11 +298,14 @@ function showEntry(entry) {
   sourceNote.textContent = [...new Set([entry.assetNote, entry.acquisitionNote].filter(Boolean))].join(" ");
   sourceNote.hidden = !sourceNote.textContent;
   byId("ref-why").textContent = entry.why;
-  byId("ref-prompt").textContent = entry.prompt;
+  byId("ref-prompt").replaceChildren(promptPreview(entry.prompt));
   byId("copy-prompt").disabled = !entry.prompt;
+  byId("save-image").disabled = false;
+  byId("save-image").hidden = !(entry.image || entry.referenceFrames?.length || entry.media);
   byId("copy-status").textContent = "";
   byId("copy-manual").hidden = true;
   detailMedia(entry);
+  showFrames(entry);
   if (!viewer.open) viewer.showModal();
   viewer.scrollTop = 0;
 }
@@ -271,7 +315,8 @@ function reflectURL() {
   const requestedScene = params.get("scene");
   const id = aliases[requestedScene] || requestedScene;
   const entry = catalog.entries.find(item => item.id === params.get("ref"));
-  setScene(sceneFor(id) ? id : "all");
+  const source = params.get("source");
+  setFilters(sceneFor(id) ? id : "all", catalog.sources?.some(item => item.name === source) ? source : "");
   if (entry) { showEntry(entry); return; }
   if (viewer.open) {
     viewer.close();
@@ -336,6 +381,19 @@ async function init() {
     });
     byId("scene-options").append(button);
   }
+  const sourceFilter = byId("source-filter");
+  for (const source of catalog.sources || []) {
+    sourceFilter.add(new Option(source.name, source.name));
+  }
+  function changeSource(source) {
+    history.pushState(null, "", pageURL(selectedScene, null, source));
+    reflectURL();
+  }
+  sourceFilter.addEventListener("change", () => changeSource(sourceFilter.value));
+  byId("clear-source").addEventListener("click", () => {
+    changeSource("");
+    sourceFilter.focus();
+  });
   byId("dismiss").addEventListener("click", dismiss);
   viewer.addEventListener("cancel", event => { event.preventDefault(); dismiss(); });
   viewer.addEventListener("click", event => {
@@ -343,8 +401,27 @@ async function init() {
     const rect = viewer.getBoundingClientRect();
     if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dismiss();
   });
-  byId("copy-prompt").addEventListener("click", () => copy(byId("ref-prompt").textContent, "已复制导演提示词"));
+  byId("copy-prompt").addEventListener("click", () => {
+    const entry = catalog.entries.find(item => item.id === activeEntry);
+    if (entry) copy(entry.prompt, "已复制导演提示词与参考资料");
+  });
   byId("copy-url").addEventListener("click", () => copy(pageURL(selectedScene, activeEntry).href, "已复制本条参考的链接"));
+  byId("save-image").addEventListener("click", async () => {
+    const entry = catalog.entries.find(item => item.id === activeEntry);
+    if (!entry) return;
+    const button = byId("save-image");
+    const status = byId("copy-status");
+    button.disabled = true;
+    status.textContent = "正在读取原作画面…";
+    try {
+      await saveReferenceImage(entry, byId("ref-media").querySelector("video")?.currentTime);
+      if (activeEntry === entry.id) status.textContent = "已导出 PNG，可与提示词一起上传给 AI。";
+    } catch {
+      if (activeEntry === entry.id) status.textContent = "暂时无法导出。可打开上方来源示例，截取需要的画面并上传给 AI。";
+    } finally {
+      if (activeEntry === entry.id) button.disabled = false;
+    }
+  });
   window.addEventListener("popstate", reflectURL);
   reflectURL();
 }
