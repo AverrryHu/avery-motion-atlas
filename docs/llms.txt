@@ -4,11 +4,40 @@
 
 [精选参考 JSON](https://averrryhu.github.io/avery-motion-atlas/selection.json) · [在线选片](https://averrryhu.github.io/avery-motion-atlas/)
 
-共收录 72 个案例，选自 [OpenMotion](https://github.com/nexu-io/openmotion)、[Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar)、[Vibe Motion](https://github.com/vibe-motion/)、[阿杜实验室](https://github.com/adunext/adu-motion-video)、[Video ShotCraft](https://github.com/Vincentwei1021/video-shotcraft)、[onetake](https://github.com/feitangyuan/onetake)、[Anidoodle](https://github.com/alexgreensh/anidoodle)。
+共收录 150 个案例，选自 [OpenMotion](https://github.com/nexu-io/openmotion)、[Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar)、[Vibe Motion](https://github.com/vibe-motion/)、[阿杜实验室](https://github.com/adunext/adu-motion-video)、[Video ShotCraft](https://github.com/Vincentwei1021/video-shotcraft)、[onetake](https://github.com/feitangyuan/onetake)、[Anidoodle](https://github.com/alexgreensh/anidoodle)。
 
-## 口播（10）
+## 口播（27）
 
 先看说话的人。观察哪句话值得切出去给证据，哪句话要回到脸上，让一个表情把意思说完。
+
+### 在讲者旁翻出一块终端
+
+左边的真人一直在说，右边白色流程卡突然换成深色终端。只是把证据放到了人旁边，一句抽象的「封装」就有了可看的结果。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是口播，参考风格是「在讲者旁翻出一块终端」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《01-C · 纵深舞台》｜阿杜实验室｜阿杜实验室｜口播包装示例
+原作出处与作者说明　https://adunext.github.io/adu-motion-video/examples/gallery/?template=01-C
+动态画面参考　https://adunext.github.io/adu-motion-video/assets/demos/01-C.gif
+视频直链　https://adunext.github.io/adu-motion-video/assets/demos/01-C.mp4
+
+导演说明
+叙事与节奏　把讲者当成舞台上一处固定的位置。先用浅色图解交代做法，讲到实际使用时再把演示窗口推到同一块位置。
+构图与色彩　白色横向舞台里，左边保留竖幅人物，右边给卡片和终端足够宽度。沿用同一组边缘和投影，让两种证据看起来在同一处。
+镜头与切点　讲者这一镜保持连续。先让图解展开，讲到「用它」时在右半边换成实际操作，停到人能读完第一行结果。
+新片的声画配合　让人声先说出操作，再轻轻敲一下键盘作为动作的回应。终端出现后给结果留一拍，避免连续敲击遮住解释。
+换到我的选题　做工具教程时，用真实终端或操作录屏替换深色窗口。只留这一句要验证的命令和输出，字号按手机上也看得清来定。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=adu-01-c)
+
+18 秒有声原工程节选，GIF 只展示其中一段。
 
 ### 桌边口述，切到实际操作
 
@@ -38,6 +67,36 @@
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=open-ali-abdaal-workflow)
 
 OpenMotion 收录的原片节选，原作署名见上方。
+
+### 原文留在左边，结论逐条落下
+
+原稿仍在一侧缓慢滚动，每听完一句话才落下一条摘要。观众随时能把讲者的判断放回它的出处。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是口播，参考风格是「原文留在左边，结论逐条落下」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《doc-park-left-pill-deal》｜Vincentwei1021｜Video ShotCraft｜单镜头示范
+原作出处与作者说明　https://github.com/Vincentwei1021/video-shotcraft/blob/main/gallery/source/doc-park-left-pill-deal.md
+官方示例　https://github.com/Vincentwei1021/video-shotcraft/releases/download/gallery-media/doc-park-left-pill-deal.mp4
+来源配图　https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/main/gallery/media/poster/doc-park-left-pill-deal.jpg
+视频直链　https://vincentwei1021.github.io/video-shotcraft/media/doc-park-left-pill-deal.mp4
+
+导演说明
+叙事与节奏　先展示要读的材料，把页面推向左侧，腾出的半幅用来接住口播中的三条短结论。每条说完再请下一条入场。
+构图与色彩　选一份能公开展示的文稿，保留可辨认的标题和段落。结论放在空白侧，每张只容纳一句，字号能在手机上读清。
+镜头与切点　文稿微缩侧移时保持重心在左；每条结论先落定，再沿着语音重音加深正文。换条前让旧解释先退出。
+新片的声画配合　用轻纸声提示第一张摘要落下。后两条依靠人声停连带节奏，留清楚每个结论的最后一个词。
+换到我的选题　适合拆论文、复盘采访或解释测评方法。把真实段落裁在左边，每条判断对应可追溯的一段原话，保留必要限定。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=shotcraft-doc-park-left-pill-deal)
+
+示例片与海报来自 Video ShotCraft 的同名镜头卡。
 
 ### 定格画线的战术复盘
 
@@ -72,6 +131,36 @@ OpenMotion 收录的原片节选，原作署名见上方。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 可借作口播中的复盘或证据画面。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
+### 从输入框一路变成能播放的交付物
+
+输入文字被装进消息，任务卡折成进度行，生成的文件标签再展开成播放器。整段教学始终能指出刚才那件东西去了哪里。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是口播，参考风格是「从输入框一路变成能播放的交付物」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《skill-demo》｜泡椒肥汤圆（feitangyuan）｜onetake｜完整短片
+原作出处与作者说明　https://github.com/feitangyuan/onetake/blob/main/cases/skill-demo-15s/README.md
+官方示例　https://github.com/feitangyuan/onetake/blob/main/cases/skill-demo-15s/skill-demo.mp4
+动态画面参考　https://raw.githubusercontent.com/feitangyuan/onetake/main/assets/cases/skill-demo.gif
+视频直链　https://raw.githubusercontent.com/feitangyuan/onetake/main/cases/skill-demo-15s/skill-demo.mp4
+
+导演说明
+叙事与节奏　让观众先读到一句目的，再用它实际发起操作。选中技能、显示进度、得到文件、点开结果，沿同一条视线路径完成。
+构图与色彩　把小界面放在大面积安静的背景中，保留输入框、进度行、文件标签之间的位置关系。最终预览要足够大。
+镜头与切点　当某一步真正完成时，再让旧元素变成下一步的容器。给点击播放单独一拍，随后把时间留给观众看实际输出。
+新片的声画配合　关键输入配少量键音。进度更新用轻触点，结果开始播放才加入更完整的节目声音，使操作和成片听感有层次。
+换到我的选题　适合讲解“把原始口播处理成剪辑文件”。保留实际导出文件名和播放器，缩短后台等待，给成片留下可判断效果的时长。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=onetake-skill-demo)
+
+原片由 onetake 提供。项目另列非商业与商业许可，详情见作者仓库。
+
 ### 杂志分栏口播
 
 人物与图像可以占据同一个跨页。当一侧保持安静，观众便有位置消化另一侧的新信息。
@@ -101,6 +190,35 @@ OpenMotion 收录的原片节选，原作署名见上方。
 
 作者公开的旧版演示，部分段落为局部或静音示范。
 
+### 每个序号只记一个动词
+
+序号帮观众记住讲到第几条，随语气出现的关键词则告诉他这一条应该记什么。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是口播，参考风格是「每个序号只记一个动词」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《6 essential skills to transform your career》｜@careerwithriya｜OpenMotion｜原片节选 · 动图
+原作出处与作者说明　https://github.com/nexu-io/openmotion#creator-video-gallery
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/docs/readme/people/careerwithriya.jpg
+动图直链　https://releases.open-design.ai/open-motion/media/sha256/7716c7166bf9f098f67845d55872e08f5765eaeb1439eb5760db785fa6d2d41e.gif
+
+导演说明
+叙事与节奏　开场给出条数和承诺。每讲一条，先把关键词说完整，再用一句例子收住，下一条从呼吸停顿处切入。
+构图与色彩　给侧边留一列固定的序号位置，人物眼睛始终可见。把实义动词放在离脸稍远的空处。
+镜头与切点　先出序号，重读时再让关键词短促入画。上一条解释结束才清空，允许重要的一条停得更久。
+新片的声画配合　在人声换气处换条，不必让每个字都踩拍。只给新序号用同一种轻音。
+换到我的选题　挑三至五条可以马上试的技巧，每条都写成一个动词和一个场景，量多时拆成两期。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=openmotion-numbered-skills)
+
+OpenMotion 收录的真人口播参考节选，导演说明中的声音设计供新片使用。
+
 ### 创办者的实验日记
 
 真人自述交代自己为什么要做这次实验，日常补拍则把判断放回生活里。这样的剪法可以保留尝试过程里的笨拙和不确定。
@@ -129,6 +247,39 @@ OpenMotion 收录的原片节选，原作署名见上方。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=open-khris-sheer-founder)
 
 OpenMotion 收录的原片节选，原作署名见上方。
+
+### 静音也读得通的数据口播
+
+蜂群损失和总量增长可以同时发生。一段口播先给观众两个看似冲突的数字，再带他们去账本里找答案。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是口播，参考风格是「静音也读得通的数据口播」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《蜜蜂账本》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/caption-news/
+原示例规格　59.5 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/caption-news/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/caption-news/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/caption-news/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/caption-news/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/caption-news.mp4
+
+导演说明
+叙事与节奏　先用一行字幕提出矛盾，把同期素材放在字幕后面。等统计口径讲清，再把开头的两个数字放回同一画面。
+构图与色彩　单行字幕避开证据所在的位置，数字的年份、对象和单位与数字一起出现。只给当前解释的词加底色。
+镜头与切点　说到损失时上局部，说到总量时切全表。滚动数字停稳后，留出一口气让观众自己读。
+新片的声画配合　保留连贯的人声，在更换统计口径时短暂停乐。数字跳动时只在最终落点给一次轻响。
+换到我的选题　适合拆解用户数和活跃数、曝光和播放等容易混用的概念。先找齐原始记录，再决定对照哪两个数字。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=lemo-caption-news)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
 
 ### 瑞士网格排版
 
@@ -163,6 +314,34 @@ OpenMotion 收录的原片节选，原作署名见上方。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 此片是排版示范，可借作口播里的全屏插画。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
+### 按一句话的动词切换讲解画面
+
+十秒钟里，旁白从拆脚本讲到写代码与渲染，画面按这些任务分段。每段把刚说到的动作留在屏幕中央，适合给一大段工具口播找替换镜头。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是口播，参考风格是「按一句话的动词切换讲解画面」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《auto-motion · 字幕转 MG 动画节选》｜Vibe Motion｜Vibe Motion｜口播包装 · 成片十秒节选
+原作出处与作者说明　https://github.com/vibe-motion/auto-motion#%E6%95%88%E6%9E%9C%E6%BC%94%E7%A4%BA
+动图直链　https://raw.githubusercontent.com/vibe-motion/auto-motion/main/readme-assets/auto-motion-demo.gif
+
+导演说明
+叙事与节奏　字幕决定一镜讲多长，句子里的动词决定那一镜究竟演什么。
+构图与色彩　固定竖屏的字幕带，给中部图形留同一块工作区。角色名、代码窗口、流程关系图各负责说明一种信息，让图形与对应字幕能同时读完。
+镜头与切点　先按语义拆句，给“拆分”“编写”“渲染”各找一个看得懂的视觉动作。只在职责或因果关系变化时换构图，连续的半句话留在原镜头里。
+新片的声画配合　以实际口播作主节拍，切镜尽量落在新动词出现的那一拍。代码窗口弹出可以给轻击声；保留字幕时不必再为每个字加响声。
+换到我的选题　解释 AI 工具协作时，可先用一条原始录音标出三个动作，然后给每个动作挑一张录屏或一个动态图。原有字幕时间码直接作为对齐参考。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=vibe-auto-motion-srt)
+
+Vibe Motion 项目 README 的成片节选，原页并列展示输入字幕和生成动画。
+
 ### 重音上的动态排字
 
 一个词既是字幕也是施力点，字与旁边物件的撞击能给一句话留下记忆。
@@ -192,6 +371,35 @@ OpenMotion 收录的原片节选，原作署名见上方。
 
 作者公开的旧版演示，部分段落为局部或静音示范。
 
+### 把一句建议拆成三张行动卡
+
+黑底上先出现「起身练」，随后三张小卡接过大字的位置。观众看得到一个笼统建议究竟能拆成哪些小动作。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是口播，参考风格是「把一句建议拆成三张行动卡」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《01-A · 原片节奏》｜阿杜实验室｜阿杜实验室｜口播包装示例
+原作出处与作者说明　https://adunext.github.io/adu-motion-video/examples/gallery/?template=01-A
+动态画面参考　https://adunext.github.io/adu-motion-video/assets/demos/01-A.gif
+视频直链　https://adunext.github.io/adu-motion-video/assets/demos/01-A.mp4
+
+导演说明
+叙事与节奏　先抛一个让人想回答的问题，用一个大动词给出答案。把答案分成三次能立刻做的动作，再让卡片退场，把话还给讲者。
+构图与色彩　黑底留给正文，关键词用蓝色，人物缩在右上。三张卡片排在同一条线上，让每张卡的第一行都能扫读。
+镜头与切点　先留一拍看清大动词，再按口播顺序送进三张卡。最后一张落稳才一起倾斜退场，接到下一句。
+新片的声画配合　把口播动词放在每张卡的入场点上。三次入场只挑最重要的一次加强提示声，让剩下两次跟随语气。
+换到我的选题　讲工作习惯时，把「提高效率」换成三个今天就能照做的动作，每卡只写一个动词和对应物件。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=adu-01-a)
+
+17.05 秒横屏有声样片；GIF 为其中的短段。
+
 ### 真人讲解，屏幕举证
 
 讲者、真实界面和局部指示各做一件事。观众知道为什么要看这一步，也能在界面里找到该动手的位置，适合一条视频只教会一个操作。
@@ -220,6 +428,36 @@ OpenMotion 收录的原片节选，原作署名见上方。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=open-john-tagudin-capso)
 
 OpenMotion 收录的原片节选，原作署名见上方。
+
+### 每换一个动词，胶片走一格
+
+左边的截图只在右边换动词时走一格。讲者每说出一种能力，画面会给出一张能证明它的页面。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是口播，参考风格是「每换一个动词，胶片走一格」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《word-relay-filmstrip》｜Vincentwei1021｜Video ShotCraft｜单镜头示范
+原作出处与作者说明　https://github.com/Vincentwei1021/video-shotcraft/blob/main/gallery/source/word-relay-filmstrip.md
+官方示例　https://github.com/Vincentwei1021/video-shotcraft/releases/download/gallery-media/word-relay-filmstrip.mp4
+来源配图　https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/main/gallery/media/poster/word-relay-filmstrip.jpg
+视频直链　https://vincentwei1021.github.io/video-shotcraft/media/word-relay-filmstrip.mp4
+
+导演说明
+叙事与节奏　让同一主体贯穿一段枚举，给每个动作准备一张可读的画面。词与图一对一出现，说完一个动作才换下一组。
+构图与色彩　一侧用等高截图组成竖向胶片，另一侧固定主体名。突出当前帧，邻帧压暗，把关键词中线对齐这一格的中心。
+镜头与切点　切词时让胶片恰好走一格；读到例子期间保持静止。上一动词退出后新动词再进入，防止文字残影干扰阅读。
+新片的声画配合　每换一件证据给一次轻响，旁白先念动词再说用途；截图需要读细节时延长停留。
+换到我的选题　适合介绍 Agent 的检索、整理、导出能力。给每个动词配实际结果截图，必要时放大那张截图里真正变化的区域。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=shotcraft-word-relay-filmstrip)
+
+示例片与海报来自 Video ShotCraft 的同名镜头卡。
 
 ### 把旧照片剪成一份案卷
 
@@ -254,6 +492,35 @@ OpenMotion 收录的原片节选，原作署名见上方。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 可借作口播中的复盘或证据画面。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
+### 一天只解释一个概念
+
+一段个人讲解配可读的字幕，适合系列课。每集能单独说清一个问题，连续看又能积累概念。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是口播，参考风格是「一天只解释一个概念」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《10 Days of AI Basics, Day 1》｜@harpercarrollai｜OpenMotion｜原片节选 · 动图
+原作出处与作者说明　https://github.com/nexu-io/openmotion#creator-video-gallery
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/docs/readme/people/harpercarrollai.jpg
+动图直链　https://releases.open-design.ai/open-motion/media/sha256/9b4a957dc004efc4f1ddfdfed546ca3ccc6b1a1978c15d0887d0175b84caa39f.gif
+
+导演说明
+叙事与节奏　用一句日常疑问开场，紧接着举例；观众已经懂了这个例子，再补上术语，并用一句话回扣问题。
+构图与色彩　保持正对镜头的近景，字幕按意群断行。术语第一次出现时留足位置，其他词沿用固定字号。
+镜头与切点　一句话里的因果关系尽量留在同一镜。个人例子说完时短暂停顿，把新术语交给下一个字幕段。
+新片的声画配合　保留自然的强调和短停顿。讲新词时压低底乐，举例时让语速回到聊天速度。
+换到我的选题　做 AI 入门系列可把一集缩成一个疑问，如为什么模型会忘。先用一次自己的真实经历把问题说清楚。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=openmotion-one-concept-series)
+
+OpenMotion 收录的真人口播参考节选，导演说明中的声音设计供新片使用。
+
 ### 把方法交给下一位角色
 
 小角色把物件交给下一位，观众能沿着同一个道具跟完几句口播。尤其适合解释“前一步得到的东西，下一步怎样接着用”。
@@ -282,6 +549,39 @@ OpenMotion 收录的原片节选，原作署名见上方。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=adu-05-a)
 
 作者公开的旧版演示，部分段落为局部或静音示范。
+
+### 让老新闻撞上当年的街景
+
+一张报纸预言跳舞会伤膝，下一段资料却让孩子们继续跳。保留这两种声音，历史人物就有了自己的脾气。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是口播，参考风格是「让老新闻撞上当年的街景」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《膝盖警报》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/newsreel/
+原示例规格　54.6 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/newsreel/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/newsreel/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/newsreel/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/newsreel/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/newsreel.mp4
+
+导演说明
+叙事与节奏　把观众带到某一天，读出当年的一条主张，然后给同一时代的人一个用行动作答的镜头。
+构图与色彩　报纸局部放大到能读标题，紧接有明确年代和地点的活动影像。保留原始画幅，在边角标清来源。
+镜头与切点　报纸旋入作为引子，读到主张停住。切人群动作时让第一步舞步完整落地，再回到材料。
+新片的声画配合　主持人可以模仿新闻播报的速度，转到人群时让乐句空一拍。只有来源确证的声音才标成同期。
+换到我的选题　适合回看早年的人们怎样想象一项发明。至少配两份出处，分清当年的宣传观点与后来查证的记录。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=lemo-newsreel)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
 
 ### 人物与悬浮工具卡
 
@@ -312,9 +612,260 @@ OpenMotion 收录的原片节选，原作署名见上方。
 
 OpenMotion 收录的原片节选，原作署名见上方。
 
-## 产品宣传（17）
+### 把一个工具拆成一棵小树
+
+「开源项目怎么赚钱」旁边的出镜人物缩成小圆窗，工具卡下方长出分支。观众始终能看回那张母卡，知道三个答案在分什么。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是口播，参考风格是「把一个工具拆成一棵小树」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《01-B · 连续形变》｜阿杜实验室｜阿杜实验室｜口播包装示例
+原作出处与作者说明　https://adunext.github.io/adu-motion-video/examples/gallery/?template=01-B
+动态画面参考　https://adunext.github.io/adu-motion-video/assets/demos/01-B.gif
+视频直链　https://adunext.github.io/adu-motion-video/assets/demos/01-B.mp4
+
+导演说明
+叙事与节奏　以真人提出问题，人物退到边上，把真正要拆解的对象留在中央。先让母卡站稳，所有选项才从它下面分出来。
+构图与色彩　白底只留一张主卡，蓝色细线承担上下关系。开头的竖幅人物窗可以很大，进入图解后缩到角落。
+镜头与切点　母卡出现后让连线从底边长出，末端停稳再显示子项。切新段前让整棵树保留一小句口播的时间。
+新片的声画配合　问句说完留一个短空隙给母卡。分支露出时分别落在选项的第一个字上，读完前让画面和底乐都稳住。
+换到我的选题　讲一款 AI 工具的三种用法时，把产品放在母卡，下一层只放同一层级的用途，每个用途配一个实际例子。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=adu-01-b)
+
+20.25 秒横屏有声样片；GIF 为其中的短段。
+
+### 把使用证据放进画中画
+
+同一段里既能看见人如何评价，也能看见支撑评价的画面。小窗值得出现的时机是说到可验证细节的那一句。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是口播，参考风格是「把使用证据放进画中画」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《AI creator with product》｜@ugc.rachelll｜OpenMotion｜原片节选 · 动图
+原作出处与作者说明　https://github.com/nexu-io/openmotion#creator-video-gallery
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/docs/readme/people/ugc-rachelll.jpg
+动图直链　https://releases.open-design.ai/open-motion/media/sha256/0b779052281e89a3efc44e5a4b4492e245a12a14c0c5118813e59876419ad5c5.gif
+
+导演说明
+叙事与节奏　先建立产品和使用者的关系。说出具体感受后补上证据，等观众看见细节再回到评价。
+构图与色彩　给人脸和要看的证据留下各自的视线空间。需要看细部时证据占大画面，把人移到角落。
+镜头与切点　以评价中的具体名词作为小窗入口；说到结果时让证据完整停留，再把注意力交还给真人。
+新片的声画配合　证据出现时让讲者的原声跨过切点。除非操作声本身能说明差别，否则把听觉焦点留给判断。
+换到我的选题　做衣服实测时，谈面料就插手捏纹理的特写，谈版型就插穿着侧面。每个判断只配能支撑它的画面。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=openmotion-product-pip-proof)
+
+OpenMotion 收录的真人口播参考节选，导演说明中的声音设计供新片使用。
+
+### 把施工名册剪成城市海报
+
+《410 天》把地标的建造拉回到每天上工的人。横梁、工照和名册能替口播完成一次从建筑到人的转身。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是口播，参考风格是「把施工名册剪成城市海报」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《410 天》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/kino-montage/
+原示例规格　60 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/kino-montage/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/kino-montage/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/kino-montage/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/kino-montage/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/kino-montage.mp4
+
+导演说明
+叙事与节奏　先给成品让人认出轮廓，再顺着一根梁切进工地。最后把镜头停在一张有名字的照片上。
+构图与色彩　工地影像装在斜向窗口里，人物剪影压在窗沿前。一种醒目的墨色专门标注时间或人名。
+镜头与切点　用相近角度的梁接力，把全景剪到工人近处。名册出现时撤掉快切，让名字有被读出来的时间。
+新片的声画配合　给工具和机械一个重复音型，人物出场改用单一节拍。留给姓名的静处比再添一声撞击更有分量。
+换到我的选题　可用于拆解一件作品背后的工种。用可溯源的工照、署名页和时间记录，人数只在有口径时出现。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=lemo-kino-montage)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
+
+### 竖屏里把关键词换成两条要点
+
+荧光黄画面上先读到 CLEAR，翻成深蓝后才出现两条白底说明。底部人物窗的位置保持稳定，讲解时观众知道什么时候抬眼去看字。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是口播，参考风格是「竖屏里把关键词换成两条要点」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《06-A · 原生竖屏》｜阿杜实验室｜阿杜实验室｜口播包装示例
+原作出处与作者说明　https://adunext.github.io/adu-motion-video/examples/gallery/?template=06-A
+动态画面参考　https://adunext.github.io/adu-motion-video/assets/demos/06-A.gif
+视频直链　https://adunext.github.io/adu-motion-video/assets/demos/06-A.mp4
+
+导演说明
+叙事与节奏　以一个能单独记住的词开场，背景变色时切换到解释，把两条说明依次送进上半屏。人物始终为观众保留一个落脚点。
+构图与色彩　只给上半屏排关键词和要点，人物窗靠下。用荧光黄和深蓝区分提问、解释两段，浅色卡片上的文字保持深色。
+镜头与切点　关键词落稳后让整屏换色，下一段先出小标题，再按语义逐条展开说明；人物窗不随背景四处移动。
+新片的声画配合　把变色放在语句转折的停顿。第一条和第二条之间以人声换气区分，第二条说完才把音乐推回去。
+换到我的选题　讲一个工具的使用原则时，先给出便于记忆的短词，下一屏配两条能实际操作的检查方法。可把底部占位头像换成本人实拍。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=adu-06-a)
+
+10.5 秒原生竖屏静音示意，公开预览使用人物占位图。
+
+### 把一段讲解画成一页手帐
+
+一滴黄色从花朵走到蜂蜜罐，既是讲解里的主角，也是整页笔记的阅读顺序。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是口播，参考风格是「把一段讲解画成一页手帐」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《蜜蜂怎样酿蜜》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/sketchnote/
+原示例规格　51 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/sketchnote/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/sketchnote/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/sketchnote/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/sketchnote/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/sketchnote.mp4
+
+导演说明
+叙事与节奏　让一个物件贯穿整段口播。每讲完一步，就在页上留下一个小图；结尾拉远，让观众自己顺着图复述一遍。
+构图与色彩　用黑线分出小图标，暖黄只给主角，灰色负责阴影。给最终要连成的路线预留整条空白。
+镜头与切点　讲到某一步才伸出指向下一格的箭头。最后撤走笔尖，停在能读完所有步骤的全页。
+新片的声画配合　一句口播放一次落笔，转场让细小的笔声接下去。最后的总览留几秒纯音乐供复看。
+换到我的选题　适用于做饭、手作或 AI 工作流。选定一个确实在各个步骤中传递的东西，例如原料、文件或请求。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=lemo-sketchnote)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
+
+### 把一杯咖啡画回它的来路
+
+杯子与果子在同一张速写页里轮流担任主角。一道工序一个颜色，讲者能腾出时间解释最容易错过的那一步。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是口播，参考风格是「把一杯咖啡画回它的来路」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《一杯咖啡，从一颗果子开始》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/ipad-sketch/
+原示例规格　51 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/ipad-sketch/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/ipad-sketch/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/ipad-sketch/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/ipad-sketch/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/ipad-sketch.mp4
+
+导演说明
+叙事与节奏　从手里的成品倒问它最初是什么，再沿正向过程一点点画回来。让最后一只杯子与第一只位置相同。
+构图与色彩　铅笔先定轮廓，平涂色块跟在后面，略微露出纸。保留上一工序的小图，作为观众刚刚到过的位置。
+镜头与切点　用缩放、平移模拟翻看自己的画布。刚讲完的图退到一边，下一种材料从一根共享轮廓上长出来。
+新片的声画配合　保留简短的研磨、倾倒等实物声作为段落接缝。旁白在工序最关键的颜色变化前说完。
+换到我的选题　适合从成品反讲制造或制作过程。优先用真实材料的形状、颜色和先后次序来安排画布。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=lemo-ipad-sketch)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
+
+### 在看片灯下复核一个数字
+
+电报里写下的时长与档案记录相差两秒。让观众先亲眼读完两份记录，结论才有值得等待的重量。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是口播，参考风格是「在看片灯下复核一个数字」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《差两秒》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/archive-lighttable/
+原示例规格　40 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/archive-lighttable/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/archive-lighttable/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/archive-lighttable/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/archive-lighttable/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/archive-lighttable.mp4
+
+导演说明
+叙事与节奏　开头报出一个流传的数字，随即把第一手材料铺到看片台上。逐件核对日期和用词，结尾说清哪些得到确认。
+构图与色彩　冷白灯台承住底片和电报，每份材料的编号贴在边缘。放大镜只盖住正在读的那一行，原件边界仍留在画面里。
+镜头与切点　先读整页，放大镜落下后沿一行文字缓移。切到第二份证物时保留第一份的小角，方便对照。
+新片的声画配合　移动纸页和放下镜片给自然切点。读到冲突数字时压下伴奏，允许观众先形成自己的判断。
+换到我的选题　适合科技史、事件回顾或核查流传说法。保留可查的出处，并说明原件、誊录或二手转述各自的身份。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=talk&ref=lemo-archive-lighttable)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
+
+## 产品宣传（34）
 
 看产品如何第一次露面，再看它做成一件事。留意观众在哪一刻不用读说明，也能明白卖点。
+
+### 先看海报，再看控制点
+
+蝴蝶既是海报主角，也是正在被修改的矢量图。观众能在成品里找到刚才动手的那一处。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是产品宣传，参考风格是「先看海报，再看控制点」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《Figma — Draw inspiration》｜Figma｜OpenMotion｜原作参考视频
+原作出处与作者说明　https://x.com/figma/status/1920168282751185360
+原示例规格　1280 × 720 · 约 53 秒
+原作者完整风格说明　https://github.com/nexu-io/openmotion/tree/main/library/templates/catalog/motion-dfb1a35a-a70e-489f-8e02-b74068fc0b8c
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-dfb1a35a-a70e-489f-8e02-b74068fc0b8c/source/assets/reference-2.webp
+补充画面 1　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-dfb1a35a-a70e-489f-8e02-b74068fc0b8c/source/assets/reference-4.webp
+视频直链　https://r.open-design.ai/files/9146aa9ea36464348758d7cb627a9b0f7fa977aab2ab3461632298093c3ef568
+
+导演说明
+叙事与节奏　先亮出成品，让观众记住主体。回到编辑态只做一次可辨认的改动，再展示改完的整张海报。
+构图与色彩　保持轮廓朝向和重心一致，把控制点放在边缘清楚的区域；选中态只保留用得上的控件。
+镜头与切点　将一次拖动从按下拍到松手。作品回到海报版面时沿同一轮廓对齐剪接。
+新片的声画配合　拖动前一句交代意图。松手后给结果留一小段静音，让眼睛先发现差别。
+换到我的选题　从自己的设计文件里挑一次肉眼能辨认的修改，如弧度或填色，保留修改前后的同尺寸画面。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=openmotion-figma-draw-butterfly)
+
+视频来自 OpenMotion 收录的原作参考，配图取自该条目的对应参考帧。
 
 ### 双色套印的合作海报
 
@@ -345,6 +896,39 @@ OpenMotion 收录的原片节选，原作署名见上方。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=onetake-overlap)
 
 原片由 onetake 提供。项目另列非商业与商业许可，详情见作者仓库。
+
+### 让设计图自己暴露问题
+
+接云机的修订线最后长成了一朵真雨云。让产品的外形服从一次可见的修订，就能把“为什么这样设计”演给人看。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是产品宣传，参考风格是「让设计图自己暴露问题」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《专利申请中：接云机》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/blueprint/
+原示例规格　46.7 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/blueprint/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/blueprint/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/blueprint/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/blueprint/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/blueprint.mp4
+
+导演说明
+叙事与节奏　从一条实际约束开场，画出第一版，演示它在哪里卡住。保留修改痕迹，带观众看第二版如何解决同一问题。
+构图与色彩　蓝底白线分清轮廓和尺寸，修订笔迹留一种专色。产品的关键部位与实物的方向保持一致。
+镜头与切点　按轴线、外壳、部件的顺序画出。限制出现时停笔，在该改动的局部修正，最后切回完整轮廓。
+新片的声画配合　用尺规和笔尖的声音标记施工顺序。改对的一刻让机器第一次正常运转，用结果声代替庆祝音效。
+换到我的选题　适合结构改良或工程玩具发布。有真实规格就标单位，概念草案则标清假设。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=lemo-blueprint)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
 
 ### 用一段真实输入发布产品
 
@@ -379,6 +963,35 @@ OpenMotion 收录的原片节选，原作署名见上方。
 
 [仓库许可 · Apache-2.0](https://github.com/alexgreensh/anidoodle/blob/main/LICENSE) 配图是作者的项目横幅。具体输入、成画与剪接请看完整发布片。
 
+### 一弯地平线长成品牌标志
+
+标志里本来就有一条弧线，动效从这里起笔，日轮与倒影渐渐有了方向。观众可以在字标出现之前先猜出图形的意象。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是产品宣传，参考风格是「一弯地平线长成品牌标志」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《Pixel2Motion · Horizon》｜Vibe Motion｜Vibe Motion｜标志动效 · 演示动图
+原作出处与作者说明　https://github.com/vibe-motion/skills#pixel2motion
+原作者完整风格说明　https://github.com/vibe-motion/skills/blob/main/pixel2motion/SKILL.md
+动图直链　https://raw.githubusercontent.com/vibe-motion/skills/main/pixel2motion/assets/demo.gif
+
+导演说明
+叙事与节奏　图形按可辨认的部件依次长出，品牌名押到标志已经读得懂的那一刻。
+构图与色彩　用大块白底托住黑色低弧，暖色半圆与水平的倒影隔开。图形和字标各占一个高度，给字标留下独立呼吸的位置。
+镜头与切点　先让一笔弧线展开，再建立弧线上下的关系。倒影短线逐渐变短，最后才排出字标并让画面稳定，方便观众记住完整外形。
+新片的声画配合　给伸展的弧线一层轻微的滑音，倒影各笔可以共用一个渐弱的尾音。字标停稳时保留静区。
+换到我的选题　先从自己的标志里找一个能成立的意象，如屋脊、波纹或轨道，把其余笔画安排成这个意象的后果。结束帧要能直接用作原品牌标识。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=vibe-horizon-ripple-mark)
+
+Vibe Motion 的 Pixel2Motion 示例。
+
 ### 俯拍桌面上的连锁反应
 
 按键弹出小球，小球拨开开关，最后一张倒下的卡片按住发送。整套功能有了一条手指能沿着走完的路线。
@@ -408,6 +1021,35 @@ OpenMotion 收录的原片节选，原作署名见上方。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=onetake-knockon)
 
 原片由 onetake 提供。项目另列非商业与商业许可，详情见作者仓库。
+
+### 两颗信号球合出一个工具结果
+
+暗处的蓝球和橙球先分开，之后镜头把更亮的蓝色核心和成功提示放在一起。两项输入的协作有了一个可见的结束时刻。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是产品宣传，参考风格是「两颗信号球合出一个工具结果」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《04-A · 仪器台演示》｜阿杜实验室｜阿杜实验室｜产品流程演示
+原作出处与作者说明　https://adunext.github.io/adu-motion-video/examples/gallery/?template=04-A
+动态画面参考　https://adunext.github.io/adu-motion-video/assets/demos/04-A.gif
+视频直链　https://adunext.github.io/adu-motion-video/assets/demos/04-A.mp4
+
+导演说明
+叙事与节奏　先介绍需要协作的两端，再让它们在同一台仪器上相遇。核心亮起时给出结果，观众能把这个结果认回前面那两个输入。
+构图与色彩　深底把蓝、橙分给两端，顶部预留一行写工具名或本次任务。成功时保留蓝色作为结果的主色，压低四周亮度。
+镜头与切点　先给两枚球同时可见的镜头，输入名称依次亮起。聚合到单个核心后停住，把成功状态和真正产出放在相邻的两镜。
+新片的声画配合　给两路输入各一个短音色，聚合后用单一低音收住。把真实产出留给人声解释，不持续铺设电子提示音。
+换到我的选题　演示 Agent 协作时，分别给输入和编辑工具固定颜色。成功后下一镜直接放导出的片段，验证刚才完成了什么。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=adu-04-a)
+
+横屏静音的控制台局部示例。
 
 ### 用颜色追踪机械传动
 
@@ -442,6 +1084,36 @@ OpenMotion 收录的原片节选，原作署名见上方。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
+### 热成像冷下来，才成为照片
+
+咖啡壶先以热区和大色块存在，轮廓逐层清晰，最后连蒸汽的余热都退去。一张图的生成过程由此有了可见的时间。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是产品宣传，参考风格是「热成像冷下来，才成为照片」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《infra》｜泡椒肥汤圆（feitangyuan）｜onetake｜完整短片
+原作出处与作者说明　https://github.com/feitangyuan/onetake/blob/main/cases/infra-25s/README.md
+官方示例　https://github.com/feitangyuan/onetake/blob/main/cases/infra-25s/infra.mp4
+动态画面参考　https://raw.githubusercontent.com/feitangyuan/onetake/main/assets/cases/infra.gif
+视频直链　https://raw.githubusercontent.com/feitangyuan/onetake/main/cases/infra-25s/infra.mp4
+
+导演说明
+叙事与节奏　让一句具体的出图请求点燃整幅画面。先让人辨出粗略主体，逐级增加细节，最后保留一个最晚完成的部位交代收尾。
+构图与色彩　热区用一套假色，最终成片回到正常色调。不同分辨率的壶身、把手和壶嘴保持位置对应，避免像换了多张无关图片。
+镜头与切点　每次分辨率提升落在一处真实细节上。成图后稍停，再展示变体；在最后一缕蒸汽处结束冷却过程。
+新片的声画配合　字符升温可以加短促气声，轮廓精度提升配稀疏清脆的敲击。照片落定时让气声退远，留环境声。
+换到我的选题　适合给新品视觉提案讲清“从草图到定稿”。选能在低分辨率也被认出的真实商品，明确哪个细节代表最终品质。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=onetake-infra)
+
+原片由 onetake 提供。项目另列非商业与商业许可，详情见作者仓库。
+
 ### 暗场里的多屏展陈
 
 几组作品像展品一样分布在暗场，镜头可以从整体走近其中一屏。为软件作品集做宣传时，既能展示范围，也有机会停下来读清一个结果。
@@ -471,6 +1143,34 @@ OpenMotion 收录的原片节选，原作署名见上方。
 
 作者公开的旧版演示，部分段落为局部或静音示范。
 
+### 让小机器人陪用户填完表单
+
+左边是严肃的输入过程，右边是一只会看、会回避、也会庆祝的小机器人。角色动作把输入、隐私和完成三个界面状态分得很清楚。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是产品宣传，参考风格是「让小机器人陪用户填完表单」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《Anidoodle · 表单伙伴》｜Alex Greenshpun｜Anidoodle｜交互录屏 · 原作动图
+原作出处与作者说明　https://github.com/alexgreensh/anidoodle#web-pages-that-notice-you
+动图直链　https://raw.githubusercontent.com/alexgreensh/anidoodle/main/assets/readme/interactive.gif
+
+导演说明
+叙事与节奏　让陪伴角色的肢体动作翻译界面状态，观众先看角色反应，再理解发生了什么。
+构图与色彩　把真正能操作的表单放在一边，手绘角色放在另一边。两边维持固定位置，面部与手的轮廓要清楚，避免背景图案压过字段文字。
+镜头与切点　随着输入把视线交给文本区；进入密码字段才让角色捂眼，提交成功再释放成庆祝动作。每一次表演由能说清楚的状态触发。
+新片的声画配合　普通输入保留轻键声，捂眼时收掉装饰音，成功才给一次短促回应。带讲解时把确认声放在旁白停顿处。
+换到我的选题　用于注册引导或表单录屏时，先挑三种真正不同的状态，为每种状态安排一种可识别的小动作。使用虚构的演示信息，确保用户读清按钮和成功反馈。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=ani-form-companion)
+
+Alex Greenshpun 在 Anidoodle 项目页展示的交互插画。
+
 ### 从拥堵到分流
 
 先把任务排整齐，再让它们挤到难以辨认。产品接手后重新出现秩序。功能价值直接写在画面密度里。
@@ -499,6 +1199,37 @@ OpenMotion 收录的原片节选，原作署名见上方。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=openmotion-notion-custom-agents)
 
 OpenMotion 的可改编演示；品牌名称按其作品页标注。
+
+### 用播放头解释关键帧
+
+同一瞬间能看见播放头的位置和物体的姿态。观众可以据此猜下一帧会发生什么。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是产品宣传，参考风格是「用播放头解释关键帧」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《Figma — Figma Motion》｜Figma｜OpenMotion｜原作参考视频
+原作出处与作者说明　https://x.com/figma/status/2069827742800253230
+原示例规格　1280 × 720 · 约 68 秒
+原作者完整风格说明　https://github.com/nexu-io/openmotion/tree/main/library/templates/catalog/motion-e6ac921a-f56f-4170-a2be-938cec5d028b
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-e6ac921a-f56f-4170-a2be-938cec5d028b/source/assets/reference-2.webp
+视频直链　https://r.open-design.ai/files/d4b2bd6881774c3ac7b836cc4ec7ba178eecd63c9f1d9a184521b473992e8616
+
+导演说明
+叙事与节奏　先播放一遍，再倒回刚刚发生形变的时刻。把拖动、停住、重新播放安排成三拍。
+构图与色彩　预览区留给主体，下方保留时间轴。只加亮当前关键帧，其他控制柄降低对比。
+镜头与切点　拖动播放头时同时展示形变。换到另一种尺寸的对象之前，先让这次动作在全速下完整跑一遍。
+新片的声画配合　把轻点声给选中的关键帧。连续拖动时留给旁白解释，回放使用一段完整节拍。
+换到我的选题　拍剪映或 AE 教程时挑一个观众容易误判的形变，让时间位置和对象姿态同时入镜。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=openmotion-timeline-preview)
+
+视频来自 OpenMotion 收录的原作参考，配图取自该条目的对应参考帧。
 
 ### 暗场玻璃棚拍
 
@@ -533,6 +1264,39 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
+### 让绘图机用一张图证明精度
+
+机械臂的换笔、抬笔和真正落墨都看得见。只要最后的等高线合拢，精度便有了观众可以检查的证据。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是产品宣传，参考风格是「让绘图机用一张图证明精度」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《8848.86》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/pen-plotter/
+原示例规格　49.9 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/pen-plotter/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/pen-plotter/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/pen-plotter/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/pen-plotter/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/pen-plotter.mp4
+
+导演说明
+叙事与节奏　给机器一个有难度但容易看懂的交付物。从第一条线开始看，选一次换笔和一处需要对齐的接缝，最后展示成图。
+构图与色彩　把笔架、纸和正在工作的笔放进同一桌面关系。近景用斜光看墨线，最终以正俯视交卷。
+镜头与切点　空走可以略过，但保留一次完整的抬笔、取笔、落笔。进到最细密的线段时放慢，让观众比较线距。
+新片的声画配合　让电机转动、笔尖接触纸的声音区分空走和绘制。写完最后几个数字时撤掉背景乐。
+换到我的选题　换成雕刻机、缝纫机或装配设备时，设计一张能显露误差的测试件，并交代所用材料。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=lemo-pen-plotter)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
+
 ### 餐饮品牌的火焰快切
 
 火焰的暖色把多个近景串在一起，镜头可以切得很快，观众仍能记住主角是汉堡。适合用原料和制作动作讲质感的食品短片。
@@ -560,6 +1324,35 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=vibe-burger)
 
 Vibe Motion 以 Burger King 为题制作的品牌练习。
+
+### 让线条一路切进产品界面
+
+同一发布片让抽象的亮点、波线和真正可辨的界面轮流成为视觉中心。界面一露面，就把前面烘托的“能力”落到了看得到的产品上。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是产品宣传，参考风格是「让线条一路切进产品界面」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《Moonshot AI — Product Hypercut》｜Vibe Motion｜Vibe Motion｜品牌练习 · 动图
+原作出处与作者说明　https://github.com/vibe-motion/skills#brand-launch-video-star
+原作者完整风格说明　https://github.com/vibe-motion/skills/blob/main/brand-launch-video-star/SKILL.md
+动图直链　https://raw.githubusercontent.com/vibe-motion/skills/main/brand-launch-video-star/assets/moonshot-product-hypercut.gif
+
+导演说明
+叙事与节奏　用一段抽象节奏引入品牌，再切进真实界面，让最后的视觉印象落到可描述的功能。
+构图与色彩　先以深底和小面积高亮建立品牌气质。切到产品页时保留界面真实的明暗分区，把最亮的区域留给这一步操作或结果。
+镜头与切点　先让线条跨过画面带出方向，再切进一块真实界面。以一处移动的焦点串联后面的窗口和几何图形，完整操作画面比抽象过场多留一拍。
+新片的声画配合　设计一个可重复的短脉冲，抽象镜头里拉长，切到界面时收为短促落点。为旁白解释产品能力的位置让出空间。
+换到我的选题　换到自己的 AI 产品时，先找一个能在录屏里证明的任务。抽象线条只负责把人带到这一步，结尾给出能读清的输入和结果。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=vibe-moonshot-interface-hypercut)
+
+Vibe Motion 以 Moonshot AI 为题制作的产品发布练习。
 
 ### 用一万多块屏幕拼图
 
@@ -591,6 +1384,36 @@ Vibe Motion 以 Burger King 为题制作的品牌练习。
 
 原片由 onetake 提供。项目另列非商业与商业许可，详情见作者仓库。
 
+### 让一只手证明网页真的会动
+
+一只可见的手在卡片之间操作，磁吸按钮和弹性反馈各有明确的触发点。网页动效变成观众能跟着判断的用法。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是产品宣传，参考风格是「让一只手证明网页真的会动」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《motion-web》｜泡椒肥汤圆（feitangyuan）｜onetake｜完整短片
+原作出处与作者说明　https://github.com/feitangyuan/onetake/blob/main/cases/motion-web-15s/README.md
+官方示例　https://github.com/feitangyuan/onetake/blob/main/cases/motion-web-15s/motion-web.mp4
+动态画面参考　https://raw.githubusercontent.com/feitangyuan/onetake/main/assets/cases/motion-web.gif
+视频直链　https://raw.githubusercontent.com/feitangyuan/onetake/main/cases/motion-web-15s/motion-web.mp4
+
+导演说明
+叙事与节奏　从一句关于网页交互的判断开始，交代输入、构建和结果，再挑几次手与页面的接触现场证明。最后回到短而明确的判断。
+构图与色彩　把小界面放在宽留白里，指针或手与交互区域同框。展示多个页面时保留一致的浏览器边界。
+镜头与切点　手到按钮再给反馈；功能切换用短串硬切，验证单个交互时保持镜头稳定。最精彩的弹性反应播到落稳。
+新片的声画配合　点击用短音，弹性回摆以轻尾音跟随。快速拼接处减少额外音效，让三两声真实操作承担节拍。
+换到我的选题　适合展示个人网站、插件或交互作品。挑选几处鼠标能实际触发的变化，录下动作前后并保留静止画面作比较。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=onetake-motion-web)
+
+原片由 onetake 提供。项目另列非商业与商业许可，详情见作者仓库。
+
 ### 用一个请求串起两块屏
 
 相同的一笔请求穿过对话和手机确认界面，信息链始终可追。适合解释带有人工确认的多设备流程。
@@ -619,6 +1442,38 @@ Vibe Motion 以 Burger King 为题制作的品牌练习。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=openmotion-an-agent-payment-with-human-approval)
 
 OpenMotion 的可改编演示；品牌名称按其作品页标注。
+
+### 沿一束蓝光看产品发布
+
+选中状态里的蓝光一路延伸到玻璃符号。即使场景从软件切到舞台，观众也能跟住这条线。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是产品宣传，参考风格是「沿一束蓝光看产品发布」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《A product launch connected by blue light》｜Framer｜OpenMotion｜原作参考视频
+原作出处与作者说明　https://x.com/framer/status/2066939366568804508
+原示例规格　1280 × 720 · 约 75 秒
+原作者完整风格说明　https://github.com/nexu-io/openmotion/tree/main/library/templates/catalog/motion-5805e419-651f-45b7-90be-302c93f79b21
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-5805e419-651f-45b7-90be-302c93f79b21/source/assets/reference-4.webp
+补充画面 1　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-5805e419-651f-45b7-90be-302c93f79b21/source/assets/reference-2.webp
+视频直链　https://r.open-design.ai/files/ba8da3f154c37fb36463089b4644efa497e9a22ed90f3d656399942dea4b9c53
+
+导演说明
+叙事与节奏　以一个亮起的选中框提出问题，切到一次编辑和它带来的页面变化，等观众看清结果再把蓝光抽成片名。
+构图与色彩　黑底、白字，只给可操作物和收尾符号用蓝；并列的页面共用上下边线。
+镜头与切点　局部编辑完成再拉远。切换轮盘或画廊时固定外框，让内容在框内换位。
+新片的声画配合　选中动作给很轻的触发音。产品结果停稳后再抬音乐，发布名称落下时收束。
+换到我的选题　给自己的应用找一个真实存在的状态色，用同一色串联一次操作、一个结果和片尾署名。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=openmotion-framer-blue)
+
+视频来自 OpenMotion 收录的原作参考，配图取自该条目的对应参考帧。
 
 ### 沿轴产品拆解
 
@@ -653,6 +1508,39 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
+### 把一个功能剪成五秒挑战
+
+一句指令、一次操作、一个清楚的结果，让人能跟着做。最后把分开的动作串起来，一台设备究竟会什么就有了答案。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是产品宣传，参考风格是「把一个功能剪成五秒挑战」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《五秒宇航员》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/microgame/
+原示例规格　59.8 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/microgame/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/microgame/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/microgame/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/microgame/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/microgame.mp4
+
+导演说明
+叙事与节奏　从最小的操作目标开始，每关只考一个动作。最后让观众用前面学过的两个动作完成一次完整任务。
+构图与色彩　指令只保留一个动词，计时位置固定。每关可以换美术材料，动作目标和结果提示始终清楚。
+镜头与切点　在倒计时结束前给实际操作留时间。通关后转到下一关，最后一关放宽时间，把前面练过的步骤连起来。
+新片的声画配合　开局提示能把注意力拉回，得分音留给成功的瞬间。艰难动作前让节拍变疏，避免用户还没看清就进下一关。
+换到我的选题　适用于软件快捷键、相机按键或创作工具。各关都用真实可重复的操作，不让 UI 动效替代演示。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=lemo-microgame)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
+
 ### 一个圆点串起整条片
 
 同一个点依次承担输入提示、菜单、加载环、弹簧曲线和字母 i 上的小点。极少的图形足以让眼睛记住它走过的路径。
@@ -680,6 +1568,36 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
 
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=onetake-one-dot)
+
+原片由 onetake 提供。项目另列非商业与商业许可，详情见作者仓库。
+
+### 退回聊天窗口，揭晓刚才的片子是回复
+
+观众先看见一句输入，又被送进它生成的成片；最后镜头退回，才发现整场演示只是聊天窗口里的一张回复卡。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是产品宣传，参考风格是「退回聊天窗口，揭晓刚才的片子是回复」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《onetake-2-launch》｜泡椒肥汤圆（feitangyuan）｜onetake｜完整短片
+原作出处与作者说明　https://github.com/feitangyuan/onetake/blob/main/cases/onetake-2-launch-36s/README.md
+官方示例　https://github.com/feitangyuan/onetake/blob/main/cases/onetake-2-launch-36s/onetake-2-launch.mp4
+动态画面参考　https://raw.githubusercontent.com/feitangyuan/onetake/main/assets/cases/onetake-2.gif
+视频直链　https://raw.githubusercontent.com/feitangyuan/onetake/main/cases/onetake-2-launch-36s/onetake-2-launch.mp4
+
+导演说明
+叙事与节奏　开头完整给出一条输入，把发送动作接入最有冲击力的成片片段。中间露出少量制作证据，最终把画面收回含原输入的聊天窗口。
+构图与色彩　同一枚蓝点或一道细光持续标出当前操作对象。成片铺满时保留能还原为回复卡边框的构图。
+镜头与切点　从发送点进入样片；展示时间线时选中一格，让它展开成结果镜头。最后拉远到窗口，先读出卡片关系再出片尾。
+新片的声画配合　开头留键盘声，发送后才让音乐进入。展示制作证据时压低背景，拉回聊天界面时重新听到轻微的操作环境。
+换到我的选题　适合做 AI 创作工具发布。选一条能公开的真实输入及对应交付物，把实际使用的中间稿与最终结果保持同一次任务的连续性。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=onetake-onetake-2-launch)
 
 原片由 onetake 提供。项目另列非商业与商业许可，详情见作者仓库。
 
@@ -711,6 +1629,38 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=openmotion-demand-becomes-a-desktop-release)
 
 OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。声音设计为本库对新片的建议。
+
+### 同一份文档穿过三块屏幕
+
+屏幕姿态一直变，文档标题和协作者却始终能认出来。跨设备协作有了看得见的连续性。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是产品宣传，参考风格是「同一份文档穿过三块屏幕」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《Magic Share》｜Ordinary Folk · Lark｜OpenMotion｜原作参考视频
+原作出处与作者说明　https://www.ordinaryfolk.co/project/lark-magic-share
+原示例规格　1280 × 720 · 约 37 秒
+原作者完整风格说明　https://github.com/nexu-io/openmotion/tree/main/library/templates/catalog/motion-1e48dea5-903d-48f6-b10e-99a70f1c183d
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-1e48dea5-903d-48f6-b10e-99a70f1c183d/source/assets/reference-4.webp
+补充画面 1　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-1e48dea5-903d-48f6-b10e-99a70f1c183d/source/assets/reference-2.webp
+视频直链　https://r.open-design.ai/files/f7a1c405c195dc7ceb846fe2db2bed553798dc23f7b040ad6453d091e719f5fe
+
+导演说明
+叙事与节奏　让一个人先在电脑上做事。切到第二台设备时保留上一镜正在编辑的内容，最后让多人操作汇集到同一张表。
+构图与色彩　设备留在浅色空间，给头像、项目名称和内容区留相同阅读层级；界面跟随屏幕平面转动。
+镜头与切点　一台设备离开前把正在编辑的行送到下一镜的入口。窗口拆开后仍用上一镜的头像带路。
+新片的声画配合　转设备时延续同一条旁白。每位协作者完成各自的动作后才给一个确认声。
+换到我的选题　录一个真实的跨设备任务，如电脑改稿、平板批注、手机确认。每段都保留同一标题或待办行。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=openmotion-lark-screen-handoff)
+
+视频来自 OpenMotion 收录的原作参考，配图取自该条目的对应参考帧。
 
 ### 会翻页的组装说明书
 
@@ -745,6 +1695,39 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
+### 用剩余积木拼出一个能用的东西
+
+一桌零件慢慢变成可发射的火箭，组装过程本身就给成品立下了约定，最后必须真的让它动一次。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是产品宣传，参考风格是「用剩余积木拼出一个能用的东西」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《零件拼出的火箭》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/brick-toy/
+原示例规格　54 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/brick-toy/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/brick-toy/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/brick-toy/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/brick-toy/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/brick-toy.mp4
+
+导演说明
+叙事与节奏　先清点最有辨识度的三块零件，跟一块进入主体。留下一个拼错再调整的小动作，结尾用搭好的东西完成任务。
+构图与色彩　以桌面为舞台，凸点、接缝和塑料高光帮助判断尺寸。给将要拼上的零件与孔位留出同时可见的角度。
+镜头与切点　落下前先悬停一个姿势，扣紧后才让下一件入场。成品运动时保留逐格感，让它与组装保持同一材质。
+新片的声画配合　把扣合声分出大小和远近，接近完成时逐渐疏开。发射或启用的声音由最后一块扣紧触发。
+换到我的选题　适合模块化产品或套件。依据真实装配关系决定顺序，别让不兼容的部件靠剪辑接在一起。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=lemo-brick-toy)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
+
 ### 日历里空出的半小时
 
 年历里的一格展开成一天，一天里的一道空隙又展开成半小时。日程工具替人腾出的时间，变成了这趟推镜能抵达的地方。
@@ -772,6 +1755,36 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
 
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=onetake-clearing)
+
+原片由 onetake 提供。项目另列非商业与商业许可，详情见作者仓库。
+
+### 三条提示词，在同一张桌上开成三部片
+
+三次输入由长变短，输入栏每次都变成另一种作品。结尾拉远，同一桌面上的三块屏幕同时播放，观众可以直接比较。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是产品宣传，参考风格是「三条提示词，在同一张桌上开成三部片」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《onetake-launch》｜泡椒肥汤圆（feitangyuan）｜onetake｜完整短片
+原作出处与作者说明　https://github.com/feitangyuan/onetake/blob/main/cases/onetake-launch-30s/README.md
+官方示例　https://github.com/feitangyuan/onetake/blob/main/cases/onetake-launch-30s/onetake-launch.mp4
+动态画面参考　https://raw.githubusercontent.com/feitangyuan/onetake/main/assets/cases/onetake-launch.gif
+视频直链　https://raw.githubusercontent.com/feitangyuan/onetake/main/cases/onetake-launch-30s/onetake-launch.mp4
+
+导演说明
+叙事与节奏　给同一项能力安排三个用途，先完整演示第一条输入，后两条逐渐精简。三个结果留在同一空间，直到结尾才展示它们的位置关系。
+构图与色彩　共用暖色桌面和同一款输入条。三部片各有清楚的材质或色彩，例如日程界面、耳机广告与活动海报。
+镜头与切点　镜头从一条输入栏运动到下一条之前先停稳，把每次发送与新片开场直接连在一起。最后只后退，不再增加第四个案例。
+新片的声画配合　第一条键入时保留安静，首次发送引入音乐。第二、三条各给自己的环境声；拉成全景后用统一音乐收束。
+换到我的选题　可把同一套 AI 工具用于电商图、社媒预告和现场大屏。选差异足够清楚的三个成品，先后展示同一项能力怎样适应不同场景。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=onetake-onetake-launch)
 
 原片由 onetake 提供。项目另列非商业与商业许可，详情见作者仓库。
 
@@ -808,6 +1821,38 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
+### 让同一件商品穿过整套物料
+
+音箱一次次出现在不同版式里。观众可以自己检查换了场景和画幅后，商品还能不能认出来。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是产品宣传，参考风格是「让同一件商品穿过整套物料」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《One product across a complete launch kit》｜Runway｜OpenMotion｜原作参考视频
+原作出处与作者说明　https://x.com/runwayml/status/2116227954518978729
+原示例规格　1280 × 720 · 约 64 秒
+原作者完整风格说明　https://github.com/nexu-io/openmotion/tree/main/library/templates/catalog/motion-7f4c8c30-d91d-4e75-b930-057ff030376b
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-7f4c8c30-d91d-4e75-b930-057ff030376b/source/assets/reference-2.webp
+补充画面 1　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-7f4c8c30-d91d-4e75-b930-057ff030376b/source/assets/reference-4.webp
+视频直链　https://r.open-design.ai/files/ed5eace7235c6e3b67785a84c050b07a76babdf152ccd437dd8c4a0f7da2e6be
+
+导演说明
+叙事与节奏　先亮出最终商品页，再回到最初需求。先排少量大图让人认出产品，再扩成整墙素材，最后选一张动起来。
+构图与色彩　统一深色底，短说明和产品图分居两侧。宽竖画幅都保留同一轮廓、关键配色和醒目细节。
+镜头与切点　四张图可单独阅读时再增加数量。切到某张动图前先让它在阵列里亮起，放大后保持在原来的画面方向。
+新片的声画配合　让音乐在第一张成品出现时就给出主题，回到制作过程时减薄，到整墙亮出时再恢复层次。
+换到我的选题　为服装上新可选一件有独特口袋或拼色的样衣，做主图、竖版穿搭和详情图，让这个细节贯穿所有尺寸。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=product&ref=openmotion-runway-launch-kit)
+
+视频来自 OpenMotion 收录的原作参考，配图取自该条目的对应参考帧。
+
 ### 从发光像素拉出复古桌面
 
 琥珀色像素拉远成光标、命令行和窗口。标题栏落下时界面才切到浅色，两套配色因此成了产品登场的两个阶段。
@@ -838,9 +1883,42 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 
 原片由 onetake 提供。项目另列非商业与商业许可，详情见作者仓库。
 
-## 电影叙事（13）
+## 电影叙事（22）
 
 看光线、材质与空间怎样带出情绪。暂停在一个切点，找找上一镜留下的形、颜色或动作。
+
+### 把神话演在一张灯幕上
+
+人物只要转腕、提弓，侧面剪影就能把后羿的意图说清。透光的镂纹还让观众看得出这一切发生在戏台上。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是电影叙事，参考风格是「把神话演在一张灯幕上」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《后羿射日》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/shadow-puppet/
+原示例规格　54.4 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/shadow-puppet/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/shadow-puppet/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/shadow-puppet/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/shadow-puppet/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/shadow-puppet.mp4
+
+导演说明
+叙事与节奏　先把要解决的困境铺在幕布上，再让角色从侧边入场。用一次动作让景物发生肉眼可见的改变。
+构图与色彩　人物保持侧面轮廓，手臂与道具要从身体里分得出来。灯幕中央给动作，花纹和山景退到边上。
+镜头与切点　按偶戏的关节拆动作，抬腕、开弓、放手各占一个清晰姿势。景片横移承担转场。
+新片的声画配合　脚步和锣鼓跟角色出入场，蓄力时把伴奏减到一声鼓点。动作落定才让余音铺开。
+换到我的选题　适合讲神话、地方传说或一个动作寓言。先剪纸试演主角的三个姿势，再决定是否补旁白。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=lemo-shadow-puppet)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
 
 ### 让蓝图里的蝴蝶飞进水彩
 
@@ -873,6 +1951,36 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=ani-mechanical-lepidoptera)
 
 [仓库许可 · Apache-2.0](https://github.com/alexgreensh/anidoodle/blob/main/LICENSE) 作者另附蓝晒起稿与水彩飞行两个动态片段。
+
+### 把鼠标指针交给片中角色
+
+小角色踩图标就打开应用，跳着输入文字，再举着文件跑去浏览器。一个普通的桌面操作有了行动的人和可追踪的道具。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是电影叙事，参考风格是「把鼠标指针交给片中角色」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《clawd》｜泡椒肥汤圆（feitangyuan）｜onetake｜完整短片
+原作出处与作者说明　https://github.com/feitangyuan/onetake/blob/main/cases/clawd-desktop-19s/README.md
+官方示例　https://github.com/feitangyuan/onetake/blob/main/cases/clawd-desktop-19s/clawd.mp4
+动态画面参考　https://raw.githubusercontent.com/feitangyuan/onetake/main/assets/cases/clawd.gif
+视频直链　https://raw.githubusercontent.com/feitangyuan/onetake/main/cases/clawd-desktop-19s/clawd.mp4
+
+导演说明
+叙事与节奏　把桌面当作一张实体工作台，让一个小角色从第一个图标出发，亲手完成打开、输入、搬运和交付，最后回到起点。
+构图与色彩　给主角鲜明的轮廓，把图标大小当成道具尺寸的参照。每一次接触都留出入画方向和可以落脚的空间。
+镜头与切点　先让角色落下，再给界面反馈。文件拖动时维持它和角色的相对位置；笑点落地前让角色站住观察。
+新片的声画配合　落脚按接触面换音色，轻点键帽与举起文件各用不同的触感；反应出现时停掉节拍，让角色的小动作能被看见。
+换到我的选题　可把自己的品牌角色放进剪辑时间线、文件夹或工作台。先选一个只需三步能完成的任务，为每一步设计角色真的做得到的动作。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=onetake-clawd)
+
+原片由 onetake 提供。项目另列非商业与商业许可，详情见作者仓库。
 
 ### 纸雕灯箱里的末班车
 
@@ -907,6 +2015,38 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
+### 一颗红点串起不同人的一天
+
+人物和地点每段都换，红色信号却在一个人发出动作时离开，到下一个人身边落下。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是电影叙事，参考风格是「一颗红点串起不同人的一天」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《Connected customer worlds》｜Ordinary Folk · Twilio｜OpenMotion｜原作参考视频
+原作出处与作者说明　https://www.ordinaryfolk.co/project/twilio-cep
+原示例规格　1280 × 720 · 约 101 秒
+原作者完整风格说明　https://github.com/nexu-io/openmotion/tree/main/library/templates/catalog/motion-9c62b31c-d5e8-4027-8057-e8f1c3949f6c
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-9c62b31c-d5e8-4027-8057-e8f1c3949f6c/source/assets/reference-4.webp
+补充画面 1　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-9c62b31c-d5e8-4027-8057-e8f1c3949f6c/source/assets/reference-2.webp
+视频直链　https://r.open-design.ai/files/7b78120eb892478df774f72e16c66c366cdccba3db6deafa0a0d0c6417ede8e5
+
+导演说明
+叙事与节奏　把故事分给几个彼此有关的人。上一人的动作发出信号，下一人接住它并做出回应，最后才让观众看见两者的关系。
+构图与色彩　给人物与空间统一一组冷色，红粉只用于传递中的点、线或小物；让接收方有清楚轮廓。
+镜头与切点　把上一镜信号离开的位置作为下一镜的出现位置。先看见人对它的反应，再切更宽的生活场景。
+新片的声画配合　给红点一个固定的短音型，地点变化交给环境声。交接时让后一场的环境声稍早进入。
+换到我的选题　可拍一件包裹、一次消息或一项服务如何经过几个人。每次交接都应给下个人一个行动理由。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=openmotion-twilio-red-signal)
+
+视频来自 OpenMotion 收录的原作参考，配图取自该条目的对应参考帧。
+
 ### 一束光穿过五个空间
 
 流动光场贯穿五处空间。光铺满一个地方又退下去，下一处就从同一片光里出现，场景切换有了可以追随的方向。
@@ -936,6 +2076,39 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=onetake-ebb)
 
 原片由 onetake 提供。项目另列非商业与商业许可，详情见作者仓库。
+
+### 让晚安的颜色慢慢浮出来
+
+小女孩爬上屋顶哄月亮睡觉，手里的蜡笔能把遥远的天体变成一个需要照顾的朋友。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是电影叙事，参考风格是「让晚安的颜色慢慢浮出来」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《月亮睡不着》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/crayon-book/
+原示例规格　52 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/crayon-book/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/crayon-book/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/crayon-book/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/crayon-book/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/crayon-book.mp4
+
+导演说明
+叙事与节奏　给一个日常物件安排小小的心事，跟着孩子想办法。最后让画面上的一个变化回答它是否安了心。
+构图与色彩　米色纸上的蜡笔留出颗粒，天空的薄色铺过去时露出先前画下的浅线。两个人物轮廓隔着一小块留白相望。
+镜头与切点　从地面到屋顶，用一笔向上的线衔接。等孩子坐好，再以更长的停顿表现事情正在平息。
+新片的声画配合　让画笔的摩擦先出现，旋律像近处的人轻声哼唱。安静下来时保留屋顶的风。
+换到我的选题　适合家庭品牌的睡前故事。用一个可观察的小麻烦和一个孩子能完成的小动作来组织情节。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=lemo-crayon-book)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
 
 ### 让颜色走进雨中的广场
 
@@ -970,6 +2143,36 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
+### 把被打断的一小时画成两个圆
+
+同一小时被并排画两次。左边每响一次提醒，笔就抬起并重新落下；右边一口气闭合成圆，专注的差别留在纸面上。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是电影叙事，参考风格是「把被打断的一小时画成两个圆」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《unbroken》｜泡椒肥汤圆（feitangyuan）｜onetake｜完整短片
+原作出处与作者说明　https://github.com/feitangyuan/onetake/blob/main/cases/unbroken-15s/README.md
+官方示例　https://github.com/feitangyuan/onetake/blob/main/cases/unbroken-15s/unbroken.mp4
+视频直链　https://raw.githubusercontent.com/feitangyuan/onetake/main/cases/unbroken-15s/unbroken.mp4
+请从这条视频的动作前后各截一帧，作为本条的构图参考。
+
+导演说明
+叙事与节奏　先并排开始同一项缓慢动作，只给一侧加入干扰。动作结束后定住，让观众自己比较连续线与断痕，然后用完整笔迹收尾。
+构图与色彩　采用相同纸底、笔粗和起点，给两幅笔迹等大的区域。把干扰留成能被数出来的断口，让差异在小屏幕上也清楚。
+镜头与切点　最初两支笔同步前行。每个提醒只抬起一笔，再略退回去接续；右边闭合时两侧都停住，之后再让左边退场。
+新片的声画配合　只在断笔处放轻短的提醒音，连续侧留摩擦的底声。圆闭合时让全片安静片刻，再进入片尾。
+换到我的选题　适合表现专注工具或创作习惯。圆可以换成一行字、一针缝线或一段旋律，但两边必须完成同一任务，区别来自同一项干扰。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=onetake-unbroken)
+
+原片由 onetake 提供。项目另列非商业与商业许可，详情见作者仓库。
+
 ### 从一个人写到许多种未来
 
 一个人在纸上落笔，随后才打开到不同人的生活。大幅度换场仍有一个具体动作可以回想，适合拍技术如何改变日常。
@@ -998,6 +2201,38 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=openmotion-many-possible-futures)
 
 OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。声音设计为本库对新片的建议。
+
+### 让同一条轮廓穿过几种媒介
+
+选框里的弧线后来能读成涂鸦和微景观。场景尽管变化，观众始终知道该跟哪条线。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是电影叙事，参考风格是「让同一条轮廓穿过几种媒介」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《Creative Cloud》｜BUCK · Adobe｜OpenMotion｜原作参考视频
+原作出处与作者说明　https://buck.co/work/adobe-creative-cloud-ident
+原示例规格　1280 × 720 · 约 10 秒
+原作者完整风格说明　https://github.com/nexu-io/openmotion/tree/main/library/templates/catalog/motion-e62d4e85-ccf4-4e3e-8388-ae70143cb3dc
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-e62d4e85-ccf4-4e3e-8388-ae70143cb3dc/source/assets/reference-4.webp
+补充画面 1　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-e62d4e85-ccf4-4e3e-8388-ae70143cb3dc/source/assets/reference-2.webp
+视频直链　https://r.open-design.ai/files/e8d62e79d54c2c12b002b0556fa67380064055e76faa16b6966eb9877a3b1c4b
+
+导演说明
+叙事与节奏　先从一笔轮廓的生成讲起，等它能被记住，再连续换材料和环境。收尾把景观拆回最初那笔线。
+构图与色彩　开头和每个新场景都把弧线的中心与大小对齐。允许周围素材变化，先给主体留出边界。
+镜头与切点　沿曲线擦过画面来换景。每一段换完材质先让观众找到那条弧，再添外围的小动作。
+新片的声画配合　每种媒介选一种材质声，如纸笔、喷涂、机械滚动。切场时上一声的尾部越过画面切点。
+换到我的选题　选一个在纸、照片和三维空间里都能辨认的日常形状，给每种媒介安排一个有意义的动作。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=openmotion-adobe-mark-landscapes)
+
+视频来自 OpenMotion 收录的原作参考，配图取自该条目的对应参考帧。
 
 ### 城市交响蒙太奇
 
@@ -1032,6 +2267,39 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
+### 让一片湿色带路
+
+雨带把不同地方连成一张会变色的画。沿着水迹走，观众可以从红土地一路辨认到绿色海岸。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是电影叙事，参考风格是「让一片湿色带路」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《跟着雨走》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/watercolor/
+原示例规格　113.6 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/watercolor/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/watercolor/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/watercolor/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/watercolor/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/watercolor.mp4
+
+导演说明
+叙事与节奏　选一段有起点和终点的旅程，顺着同一道水痕移动。每到一地才把当地的颜色引进原先的调色。
+构图与色彩　用浅底纸留出干燥区域；刷痕的边缘偶尔露白。把地点名字写在已经干透的空处。
+镜头与切点　前一片颜色还没散开，让下一笔从它的湿边接出去。遇到需要辨认的地貌慢下来，再继续前行。
+新片的声画配合　让滴水与远处的雨声随地点变化。音乐在跨过地域时换和声，避免每次笔触都发声。
+换到我的选题　适合季节变化或旅行路线。先画出连续路径，在每一站选一个真的会随环境变化的物件。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=lemo-watercolor)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
+
 ### 六十年代间谍片头
 
 被追逐的钥匙给字幕一个空间尺度，剪影可以从字缝里穿过。打击乐成为剪辑点，四种颜色已经足够。
@@ -1064,6 +2332,39 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=lemo-spy-titles)
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
+
+### 让远山守住每一站
+
+旅行者不断换地方，远处的山却反复出现。一眼认出的固定地标让每幅版画独立，也让旅程连成一条线。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是电影叙事，参考风格是「让远山守住每一站」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《走向远山》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/ukiyoe/
+原示例规格　44 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/ukiyoe/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/ukiyoe/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/ukiyoe/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/ukiyoe/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/ukiyoe.mp4
+
+导演说明
+叙事与节奏　选择一个会反复望见的目的地，沿路安排三种前景。抵达前给一次遮挡，直到末段才把地标完整露出来。
+构图与色彩　以前景枝叶、浪头或人物压住一角，山的轮廓始终简单。给天空柔和的渐变，前景色块保持清楚。
+镜头与切点　只在一幅画内缓慢横移，翻到下一景时让地标落在相近的位置。高潮前拉开前后层的速度差。
+新片的声画配合　每站留下可辨的近处环境声，远处沿用同一段音乐。最终拉远时让近景声音随画面退去。
+换到我的选题　适合路线、城市漫游或者一个人反复回访的地点。提前挑选每一站都能回望到的视觉参照。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=lemo-ukiyoe)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
 
 ### 暗处的胶片直刻
 
@@ -1098,6 +2399,39 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=lemo-scratch-film)
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
+
+### 让窗花上的洞说故事
+
+红纸真正被剪掉的空处可以透光，孩子展开窗花的动作因此有能力改变全村的夜色。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是电影叙事，参考风格是「让窗花上的洞说故事」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《年兽进村》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/papercut-red/
+原示例规格　49 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/papercut-red/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/papercut-red/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/papercut-red/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/papercut-red/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/papercut-red.mp4
+
+导演说明
+叙事与节奏　先给一个小缺口透过来的光，再给手里还折着的纸。让主角逐步展开，第一次看清完整图案时带出周围人的反应。
+构图与色彩　红纸剪影与背后透光的孔洞轮流充当主体。角色四肢的关节留出间隙，折叠轴两侧保持可辨的对称。
+镜头与切点　跟剪刀走一小段便停住，先让观众猜轮廓。展开的那一镜持续到纸张完全静下来，再切外景。
+新片的声画配合　剪刀声承接呼吸，展开时用干纸舒张的长响。最后让街巷里的远声传进来，交代光到了多远。
+换到我的选题　可用于节庆、手作或揭晓一个纪念图形。有实物时先试剪一张，避免画出一展开就断开的连接处。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=cinema&ref=lemo-papercut-red)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
 
 ### 赛璐璐夜行
 
@@ -1266,9 +2600,38 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
-## 知识科普（17）
+## 知识科普（31）
 
 先问画面要解释哪一个关系。留意观众能不能跟住同一个主体，看见证据如何一步步出现。
+
+### 在一只透明鱼缸里看见群游
+
+透明鱼缸给游动范围划出边界。单条鱼很小，转向时邻近的鱼却逐渐挤成一团，适合让观众先观察局部动作，再看群体形状。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是知识科普，参考风格是「在一只透明鱼缸里看见群游」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《Three.js Boids · 鱼群模拟》｜Vibe Motion｜Vibe Motion｜群体模拟 · 原作动图
+原作出处与作者说明　https://github.com/vibe-motion/skills#%E9%B1%BC%E7%BE%A4%E6%A8%A1%E6%8B%9F
+原作者完整风格说明　https://github.com/vibe-motion/threejs-boids/tree/%E4%BA%A4%E4%BA%92%E9%B1%BC%E7%BC%B8
+动图直链　https://raw.githubusercontent.com/vibe-motion/threejs-boids/%E4%BA%A4%E4%BA%92%E9%B1%BC%E7%BC%B8/demo.gif
+
+导演说明
+叙事与节奏　以固定边界为参照，先让人看出鱼群如何聚散，再把目光带回其中几条鱼。
+构图与色彩　保留缸沿、底部和几个不动的物件，给相机和鱼群提供尺度。给成群小鱼留出连续水域，让密集区域与稀疏边缘都能分辨。
+镜头与切点　先给能读出整缸的角度，稍作停留，让观众发现转向和聚散。需要换角度时，选择鱼群仍在同一侧的时刻，把上一镜的运动接到下一镜。
+新片的声画配合　用一层连续的水环境声贯穿镜头。讲局部规则时可短暂降低环境声，把空间让给旁白；不要给每条鱼配独立的游动声。
+换到我的选题　讲解群体行为时先提一个可观察的问题，例如鱼群经过障碍以后如何重新聚合。若要解释具体规则，配一次只改一个参数的演示，并明确这是模拟。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=vibe-boids-school)
+
+Vibe Motion 的 Three.js Boids 独立演示，收录于 skills 项目附录。
 
 ### 从点云里剥出地形
 
@@ -1303,6 +2666,35 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
+### 把产品打磨拆成一次开箱
+
+纸纹上「产品打磨」几字开始散开，下方纸箱张开，上面换成「用户、反馈、价值」。把前后的词放进同一次开箱，比单独罗列三个要点更好记。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是知识科普，参考风格是「把产品打磨拆成一次开箱」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《02-B · 纸面聚合》｜阿杜实验室｜阿杜实验室｜概念讲解短段
+原作出处与作者说明　https://adunext.github.io/adu-motion-video/examples/gallery/?template=02-B
+动态画面参考　https://adunext.github.io/adu-motion-video/assets/demos/02-B.gif
+视频直链　https://adunext.github.io/adu-motion-video/assets/demos/02-B.mp4
+
+导演说明
+叙事与节奏　把抽象结论印在纸面上，再让盒子接管中心。每次打开它都交付一个具体答案，最后把几个答案并排放好。
+构图与色彩　米白纸纹托黑字，纸箱保留简单棕色和折线。三张答案纸片分别占据不同位置，重点那张再上色。
+镜头与切点　大标题先完整停留，再错开几个字腾出位置。让盒盖从中间翻开，答案越过盒口后才开始阅读停顿。
+新片的声画配合　标题散开时保持安静，把一声纸板掀开的摩擦放在折线张开的一瞬。答案就位后用讲解填满留白。
+换到我的选题　解释用户调研时，把箱外写成一条待检验的判断，开箱交付真实反馈、观察和修正，每张纸片只摘一句。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=adu-02-b)
+
+作者公开的开箱舞台局部，静音，无出镜人物和字幕。
+
 ### 分九步画出一只猫头鹰
 
 成品看上去难，两只起稿圆却谁都会画。观众能看到轮廓、眼睛、阴影和羽毛怎样依次建立，也能在九步图上找回自己漏掉的那一步。
@@ -1333,6 +2725,36 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=ani-owl-lesson)
 
 [仓库许可 · Apache-2.0](https://github.com/alexgreensh/anidoodle/blob/main/LICENSE) 作者的分步图与带字幕的 MP4 来自同一份绘画课程。
+
+### 同一张图，让分界线来回扫两遍
+
+拉杆第一次甩过去时，观众知道图变了；它折回来慢扫过同一处纹理时，才有时间判断具体变了多少。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是知识科普，参考风格是「同一张图，让分界线来回扫两遍」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《before-after-slider-scrub》｜Vincentwei1021｜Video ShotCraft｜单镜头示范
+原作出处与作者说明　https://github.com/Vincentwei1021/video-shotcraft/blob/main/gallery/source/before-after-slider-scrub.md
+官方示例　https://github.com/Vincentwei1021/video-shotcraft/releases/download/gallery-media/before-after-slider-scrub.mp4
+来源配图　https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/main/gallery/media/poster/before-after-slider-scrub.jpg
+视频直链　https://vincentwei1021.github.io/video-shotcraft/media/before-after-slider-scrub.mp4
+
+导演说明
+叙事与节奏　先让观众认清原始图像。拉开大半幅给出整体效果，再沿原路慢慢扫回同一个细节，停在两版都能看见的位置。
+构图与色彩　使用同一机位和裁切的两张图；让布纹、笔画或暗部轮廓跨过分界线，标注分别放在各自的图内。
+镜头与切点　起手略向后蓄力，随后迅速拉开再小幅回弹。第二趟掠过细节时明显降速，把最后一次比较交给静帧。
+新片的声画配合　第一次甩杆配短滑音。慢扫段把声音让给旁白，说清要看哪处边缘；停杆后留出读图时间。
+换到我的选题　拍降噪、修复或布料展示时，先固定原素材和输出尺寸。给两侧明确的版本名，让观众能判断这一项处理实际改变了什么。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=shotcraft-before-after-slider-scrub)
+
+示例片与海报来自 Video ShotCraft 的同名镜头卡。
 
 ### 彩铅自然图鉴
 
@@ -1367,6 +2789,38 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
+### 沿一根细丝看见整体
+
+靠近时是几根弯曲的线，拉远后才读成球。尺度变化本身就能用来讲个体怎样组成系统。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是知识科普，参考风格是「沿一根细丝看见整体」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《IBM — watsonx》｜BUCK · IBM｜OpenMotion｜原作参考视频
+原作出处与作者说明　https://buck.co/work/ibm-watsonx
+原示例规格　1280 × 720 · 约 34 秒
+原作者完整风格说明　https://github.com/nexu-io/openmotion/tree/main/library/templates/catalog/motion-d151cc2c-40bc-4765-a767-3957bdee6ec2
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-d151cc2c-40bc-4765-a767-3957bdee6ec2/source/assets/reference-4.webp
+补充画面 1　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-d151cc2c-40bc-4765-a767-3957bdee6ec2/source/assets/reference-2.webp
+视频直链　https://r.open-design.ai/files/e439a45a1200f37f0de7917488dd98cc866c7ff3a7567692a8d452844851849b
+
+导演说明
+叙事与节奏　从一根线的去向讲起，让更多线沿相同方向出现。第一次拉远才揭示它们拼成什么，进入下一分支时重新贴近。
+构图与色彩　浅底上保留细丝的缝隙，能力名称放在纹理较稀的一侧；用浅紫和黑字区分结构与说明。
+镜头与切点　沿丝线弯曲方向进出近景。每次看清一种整体形状再更换文字，使文字和它解释的结构同时停留。
+新片的声画配合　近景可以留细微摩擦声，拉远时把声场放宽。只在第一次读出全貌时落下重拍。
+换到我的选题　用纤维、洋流或数据流讲跨尺度关系。先确定单根代表什么，再规定整体形状对应什么。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=openmotion-watsonx-filament)
+
+视频来自 OpenMotion 收录的原作参考，配图取自该条目的对应参考帧。
+
 ### 让表格自己揭开谜底
 
 画面先给合计，再打开藏着的分组列，同一批记录得出了相反的比较结果。表格的一个操作承担了整片的转折。
@@ -1400,6 +2854,39 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
+### 从手机定位一路画到原子钟
+
+用一块板把手机、卫星与时间误差留在同一空间，观众回头还能找到问题从哪儿来。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是知识科普，参考风格是「从手机定位一路画到原子钟」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《口袋里的爱因斯坦》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/whiteboard/
+原示例规格　111 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/whiteboard/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/whiteboard/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/whiteboard/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/whiteboard/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/whiteboard.mp4
+
+导演说明
+叙事与节奏　从一句人人能回答的问题落笔。每讲一个新条件，就在原图旁加一件东西；结尾沿着画过的线回到开头。
+构图与色彩　把手机留在板的一角，卫星和时钟围绕信号路径排开。单位紧邻测量值，标记颜色只用于本轮发生变化的一项。
+镜头与切点　落笔、连线、停顿，让一个推理步骤完整发生。换话题时沿板面移过去，用旧图的边缘交代方位。
+新片的声画配合　让人声决定书写速度。画到关键差值时停笔，读完数字再继续，擦板声只用在确实要删改的位置。
+换到我的选题　适合解释同步、延迟或测量误差。先明确从哪个日常现象出发，以及推导最后能回答什么。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=lemo-whiteboard)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
+
 ### 球面航线带出地理距离
 
 地名落在同一颗旋转的地球上，航线连接起点与终点。要说明跨洲路径时，弧线的走向比两张地点照片提供了更多空间信息。
@@ -1425,6 +2912,35 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
 
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=vibe-earth-route)
+
+### 让周线沿时间轴逐段生长
+
+横轴固定了历史的前后次序，图表把新一段行情加到已有轨迹末端。保留已画过的部分以后，观众容易看出某次振荡在全局里占多少。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是知识科普，参考风格是「让周线沿时间轴逐段生长」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《S&P 500 · 周线 K 线动画》｜Vibe Motion｜Vibe Motion｜数据动效 · 演示动图
+原作出处与作者说明　https://github.com/vibe-motion/skills#remotion-candlestick
+原作者完整风格说明　https://github.com/vibe-motion/skills/blob/main/remotion-candlestick/SKILL.md
+动图直链　https://raw.githubusercontent.com/vibe-motion/skills/main/remotion-candlestick/sp500-kline-demo.gif
+
+导演说明
+叙事与节奏　把长历史还原为一段正在形成的轨迹，先教会读一个单位，再让单位的积累显出趋势。
+构图与色彩　深底、细格和低亮度刻度做底，涨跌颜色保持一致。标题写清指标和采样周期，给当前读数和轴标签各留独立位置。
+镜头与切点　先交代起始年份和一根蜡烛代表什么，再让时间向前推。重要区间可以稍作停留，给观众机会把峰谷与刻度对起来。
+新片的声画配合　日期推进只需很轻的重复拍点，跨度或观察重点改变时才给强调音。数值变化无须每一根都配音。
+换到我的选题　同样的推进方式适合展示缓存命中率或系统响应历史，但要按真实数据选图形。有开高低收四类数值才用蜡烛图，单一观测值用线或点即可。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=vibe-candlestick-timeline)
+
+Vibe Motion 的 S&P 500 图表示例；上游说明使用历史周线数据。
 
 ### 共享一个点的几何推演
 
@@ -1454,6 +2970,36 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=openmotion-mathematics-as-evolving-geometry)
 
 OpenMotion 的可改编演示；品牌名称按其作品页标注。
+
+### 扫描线经过，证据才被框出来
+
+扫描线先经过页面，角标和标签随后出现。给“AI 识别了什么”安排可见的先后顺序，观众可以逐项检验。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是知识科普，参考风格是「扫描线经过，证据才被框出来」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《scanline-annotate-focus》｜Vincentwei1021｜Video ShotCraft｜单镜头示范
+原作出处与作者说明　https://github.com/Vincentwei1021/video-shotcraft/blob/main/gallery/source/scanline-annotate-focus.md
+官方示例　https://github.com/Vincentwei1021/video-shotcraft/releases/download/gallery-media/scanline-annotate-focus.mp4
+来源配图　https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/main/gallery/media/poster/scanline-annotate-focus.jpg
+视频直链　https://vincentwei1021.github.io/video-shotcraft/media/scanline-annotate-focus.mp4
+
+导演说明
+叙事与节奏　先完整呈现待识别的图，让视线随扫描线由上而下；区域扫完才给出识别名和计数，再用短暂停顿展示全貌。
+构图与色彩　页面保留原色，扫描线、四角框和计数统一用另一种颜色。标签贴近被识别的范围，给正文保留阅读空间。
+镜头与切点　扫描速度恒定。过了区域下缘再收拢四角，随后打出标签。相邻目标太密就减少标注量，让各次动作有先后。
+新片的声画配合　匀速段留低声底，标签确认配一声短脉冲，最后由旁白复述最重要的识别结果。
+换到我的选题　用于解释 OCR、界面识别或商品图标注。先收集真实识别框和输出名称；若是概念示意，直接标明演示性质。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=shotcraft-scanline-annotate-focus)
+
+示例片与海报来自 Video ShotCraft 的同名镜头卡。
 
 ### 风场墨线地图
 
@@ -1488,6 +3034,37 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
+### 从一个请求到整张网络
+
+单个节点、成排小点和地球网格分属不同尺度。先看到谁访问谁，流量的放大才有意义。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是知识科普，参考风格是「从一个请求到整张网络」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《An evolving web network》｜Parallel Web Systems｜OpenMotion｜原作参考视频
+原作出处与作者说明　https://x.com/p0/status/2056752047031279726
+原示例规格　1280 × 720 · 约 96 秒
+原作者完整风格说明　https://github.com/nexu-io/openmotion/tree/main/library/templates/catalog/motion-3ac3bd45-8732-4ce3-8331-ca6e96e2aed2
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-3ac3bd45-8732-4ce3-8331-ca6e96e2aed2/source/assets/reference-5.webp
+视频直链　https://r.open-design.ai/files/489bc8aba5a363dde6408adb5296238277a82af5694327d92a5cf240e85cfec3
+
+导演说明
+叙事与节奏　先定义点和线，再让一个不同颜色的访问者加入。把一次请求复制成一排请求，最后拉开看整体网络。
+构图与色彩　白底上限制节点色，给新增角色固定用橙。节点密度高时移走解释文字，保留一个可追踪的锚点。
+镜头与切点　先完整走完一条连线才复制其余流量。点阵到地球的转场保持同一中心，避免空间方向突变。
+新片的声画配合　一次请求用单个短音，大量请求出现时将它们压成连续节奏。解说先说角色，再解释增长。
+换到我的选题　用真实的机制给节点命名，如读者、文章、检索服务。没有测量数据时，用动作表达关系，别把点数当精确统计。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=openmotion-parallel-network-history)
+
+视频来自 OpenMotion 收录的原作参考，配图取自该条目的对应参考帧。
+
 ### 克拉尼粒子织网
 
 点的疏密让空间网的骨架自己显形。用在声学或模式形成的讲解里，观众可以先认出形状，再听为什么会出现这种形状。
@@ -1515,6 +3092,39 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=vibe-chladni)
 
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 3D Chladni 预览素材由 Lykno 创作，Vibe Motion 收录并注明 CC BY-NC 4.0。此例为粒子可视化。
+
+### 把观察过程刻进一张图版
+
+铜版图里的蜜蜂是按观察层次出现的。先看外形，再看翅脉和腹节，最后那层颜色才有解释对象。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是知识科普，参考风格是「把观察过程刻进一张图版」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《蜜蜂，图版七》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/engraving/
+原示例规格　40 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/engraving/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/engraving/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/engraving/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/engraving/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/engraving.mp4
+
+导演说明
+叙事与节奏　挑一个外形好认、内部细节值得看的对象，从轮廓开始逐层刻出来。在最难看懂的一处开一个局部放大窗。
+构图与色彩　线的方向沿物体表面走，阴面增加排线密度。标签留在边缘，指引线停在实际结构上。
+镜头与切点　刻完一层再揭一次纸样，让观众对照新增了什么。在局部切回全图时沿用相同朝向。
+新片的声画配合　刀尖轻响跟着线条走，揭纸的声音标出章节。旁白只在图样停稳时介绍结构名称。
+换到我的选题　适合植物、器物或零件图鉴。先找清晰的观察依据，标签命名和结构位置须能逐一对上。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=lemo-engraving)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
 
 ### 纸面上的权衡
 
@@ -1544,6 +3154,39 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=adu-02-a)
 
 作者公开的旧版演示，部分段落为局部或静音示范。
+
+### 用一面重复海报解释差异
+
+同一根香蕉排满画面时，“长得太像”立刻成为问题。只改动其中一格，表达的差异就比满屏说明更快被发现。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是知识科普，参考风格是「用一面重复海报解释差异」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《同一根香蕉》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/pop-art/
+原示例规格　52 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/pop-art/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/pop-art/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/pop-art/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/pop-art/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/pop-art.mp4
+
+导演说明
+叙事与节奏　建立一个规则完全相同的网格，先让观众认出重复，再让一格发生与主题有关的改变。拉远后揭开变化的范围。
+构图与色彩　主体轮廓、角度、间距先统一。波点固定在纸面上；让专色变化负责传达同种、变异或分类。
+镜头与切点　以一张图开场，连续拉远显出阵列。视觉规则建立后才用逐格翻色，结束时停在可比较的两组上。
+新片的声画配合　把复制的节拍做得规律，例外出现时少敲一下。讲数据的句子落在静止网格上。
+换到我的选题　适合解释标准件、品种或数据分布。先写明图标代表一个样本还是一个类别，避免观众自己猜。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=lemo-pop-art)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
 
 ### 把纵轴撑开的峰值
 
@@ -1576,6 +3219,39 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 
 配图来自作者 README 的分类演示；点开可播放本条镜头的独立示范。
 
+### 让镜头钻进上一层的一个点
+
+从银河一路缩到病毒，观众需要知道自己跨过了多少数量级。一个始终可追的小目标比连续堆放十张大小图更好跟。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是知识科普，参考风格是「让镜头钻进上一层的一个点」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《一路往下缩》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/flat-space-explainer/
+原示例规格　52 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/flat-space-explainer/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/flat-space-explainer/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/flat-space-explainer/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/flat-space-explainer/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/flat-space-explainer.mp4
+
+导演说明
+叙事与节奏　先在大场景中圈定下一层目标。缓慢靠近到它占满画面，再在内部找到下一站，每次变焦都回答“刚才那个点有多大”。
+构图与色彩　深色背景上用清楚的块面区分物体，比例尺固定一个角。标注实际单位，必要时注明示意比例。
+镜头与切点　每一站先停给人辨认，再顺同一轴线缩放。跨越过大的尺度时用刻度变化提示，避免制造连续实拍的错觉。
+新片的声画配合　镜头起步时抬一点音高，抵达时回到稳定的底音。单位和数量级读完再继续缩放。
+换到我的选题　适合存储单位、材料尺度或城市到房间的空间关系。选定可查的几处尺度，并计算相邻站之间的真实倍率。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=lemo-flat-space-explainer)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
+
 ### 四格并看颜料、版木、像素和水墨
 
 彩铅机器人、雨中桥上的木版鹭、追萤火虫的像素猫和墨竹小雀在四格里同步生长。观众从笔触怎样出现，直接看出不同媒介的做法。
@@ -1605,6 +3281,39 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 
 原作者仓库中的动态示范。声音段落供新片创作时使用。
 
+### 推近到可以数的地方
+
+玻片上的蓝色先只是视觉印象，两处取样圈和像素计数才让“更蓝”成为可核对的观察。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是知识科普，参考风格是「推近到可以数的地方」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《量出来的蓝》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/microscope/
+原示例规格　39.5 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/microscope/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/microscope/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/microscope/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/microscope/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/microscope.mp4
+
+导演说明
+叙事与节奏　从样本全貌开始，沿同一位置逐级放大。先让人猜哪一块更强，再标出面积相同的两块区域，演示自己的测量。
+构图与色彩　比例尺跟放大倍率一起更新。两个测量框沿用同一颜色标尺和暴露条件，保留框周围的组织作为方位参照。
+镜头与切点　换倍率时用短暂失焦交代光学变化，重新合焦才讲细节。画完两个圈后停住，数字在同一画面出现。
+新片的声画配合　安静的底声足够，调焦和确认测量时各给一次轻响。读数阶段留出人声频段。
+换到我的选题　适合显微、像素或材质比较。写清取样规则与单位，区分这次测量所得和由此推测的解释。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=lemo-microscope)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
+
 ### 把一首歌的形成过程画出来
 
 从提示词、段落和速度一路接到波形与成品。声音生产的几个抽象环节，被排成可以跟随的时间顺序。
@@ -1633,6 +3342,39 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=openmotion-controllable-song-composition)
 
 OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。声音设计为本库对新片的建议。
+
+### 让一条线带观众看完城市生长
+
+一张纸承住不同年份的地铁网络，持续出现的老站给新线提供了坐标。观众先看懂线路，再决定要不要读里程。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是知识科普，参考风格是「让一条线带观众看完城市生长」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《6 公里》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/transit-map/
+原示例规格　47 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/transit-map/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/transit-map/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/transit-map/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/transit-map/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/transit-map.mp4
+
+导演说明
+叙事与节奏　从第一段有据可查的线路出发，沿一支移动的笔尖到达新终点。每遇重要换乘站就拉远一次，看它接上了谁。
+构图与色彩　路线保持有限方向，换乘站用统一外圈，河流用淡色做参照。年份和长度贴在当次扩展附近。
+镜头与切点　沿线前进时保留旧站，新增支线时才改变镜头方向。终局停在全网，旧起点仍能从图上找到。
+新片的声画配合　车轮或节拍作为连续底层，换线用短音区分；规模数字出现时让运动和音乐一起放缓。
+换到我的选题　适合交通史、配送范围或可追溯的网络扩张。各阶段使用同一统计口径，示意线路另行标明。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=lemo-transit-map)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
 
 ### 把证据放在同一条时间轴
 
@@ -1666,6 +3408,39 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=lemo-visual-investigation)
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
+
+### 让跑过实验的小人自己排成图
+
+跑得快的小人先拿到豆子，也更早耗尽体力。最后让这批小人排成图，比另画一张统计图更能让人理解结果来自哪里。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是知识科普，参考风格是「让跑过实验的小人自己排成图」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《跑得快，就更好吗？》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/pip-simulation/
+原示例规格　52 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/pip-simulation/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/pip-simulation/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/pip-simulation/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/pip-simulation/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/pip-simulation.mp4
+
+导演说明
+叙事与节奏　先说明一个可执行的规则，只追踪两三个有差异的个体。扩大到整群再运行几代，结尾按结果把原班角色分组。
+构图与色彩　各组沿用固定颜色，大小或速度的编码先做图例。保留场地边界，让食物密度、拥挤程度有参照。
+镜头与切点　第一轮慢放追踪个体，后面几轮在同一机位推进。终局从原位置移动到图表分组，观众看得到谁被统计进去。
+新片的声画配合　让奔跑、取食、停下有不同的轻声。揭示群体结果时减少个体音效，让旁白说清这一次实验的条件。
+换到我的选题　适合资源竞争、排队或规则对比。确定规则、参数和随机种子，使用真实运行结果，并注明这是模型内的观察。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=science&ref=lemo-pip-simulation)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
 
 ### 示波器推演
 
@@ -1799,9 +3574,42 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
-## 单镜头 / 特效（15）
+## 单镜头 / 特效（36）
 
 只借一个镜头。看效果由什么触发、把目光带向哪里，以及动作结束时能接回什么画面。
+
+### 用留白把江面劈开
+
+水墨可以让两道笔势之间的白纸成为河面。剑锋经过时，空白的边界一变，观众就感到水真的让开了。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「用留白把江面劈开」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《剑客与江》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/ink-wash/
+原示例规格　48 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/ink-wash/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/ink-wash/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/ink-wash/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/ink-wash/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/ink-wash.mp4
+
+导演说明
+叙事与节奏　用远山和一叶小舟交代尺度，把人物缩在留白的边上。等他蓄力时停，落笔的一瞬改变整幅画的水势。
+构图与色彩　最浓的墨只落在需要追踪的人或物上。水面用岸边的倒影提示，给要发生的动作留一块干净纸面。
+镜头与切点　出剑前镜头慢，笔锋破开的方向与人物的手势一致。等墨迹缓慢洇开再给下一镜，不急着补第二个动作。
+新片的声画配合　先让环境声撑住大块留白，刀锋只给一次干脆的掠过声。余响顺着水纹变轻。
+换到我的选题　可改编一个有明确方向的动作，如船头破雾、笔尖分开墨水。试着只用三种墨色检查动作是否成立。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=lemo-ink-wash)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
 
 ### 织在线帘上的图案
 
@@ -1830,6 +3638,35 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=vibe-curtain)
 
 线帘引擎改编自 Jason Labbe 的 Dynamic Ropes 2，原项目按 CC BY-SA 4.0 署名。
+
+### 让对话框自己交代画幅
+
+视频消息能把横片、竖片的差异放进同一部手机里看。观众从气泡外形就能预判收到的是哪种素材，再读一眼气泡中的比例。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「让对话框自己交代画幅」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《wechat-2d · 视频消息动效》｜sxhzju（基础场景） / Vibe Motion（收录与渲染）｜Vibe Motion｜界面动效 · 官方演示动图
+原作出处与作者说明　https://github.com/vibe-motion/skills#wechat-2d-render
+原作者完整风格说明　https://github.com/sxhzju/wechat-2d
+动图直链　https://raw.githubusercontent.com/vibe-motion/skills/main/wechat-2d-render/assets/wechat-2d-demo.gif
+
+导演说明
+叙事与节奏　把不同规格的素材放进同一次收件过程，下一条的宽高变化就是切点。
+构图与色彩　保留同一块对话背景、头像位置与消息边距。示例把视频缩略框放在会话一侧，黑底白字标出比例；迁移时每张缩略图沿用原画幅，先别强行裁成方形。
+镜头与切点　先单独送达一条，让人建立聊天尺度，再交替送入高窄和扁宽的缩略框。消息改变大小的瞬间留出读数时间，后续消息沿已有队列往下排。
+新片的声画配合　给第一条到达一个熟悉的轻响，后面按消息的分组留停顿；持续解说时压低提示音。
+换到我的选题　可用于演示同一条采访的横版、竖版和方形交稿。用自己的文件和匿名对话，最后让一条最能体现裁切差别的视频展开，也可以停留在会话全景作对照。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=vibe-chat-frames)
+
+Vibe Motion 收录；基础聊天场景来自 sxhzju/wechat-2d。
 
 ### 在画桌上签出片名
 
@@ -1860,6 +3697,38 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 
 原作者仓库中的动态示范。声音段落供新片创作时使用。
 
+### 让攥紧的纸张变成成果卡
+
+纸张先往人物手心收，双手攥紧，成果卡才弹出来。最后手、表情、卡片依次停稳，交付一个新东西也有了动作上的来由。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「让攥紧的纸张变成成果卡」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《让动作接得上》｜阿杜实验室｜阿杜实验室｜手绘动作教学短片
+原作出处与作者说明　https://adunext.github.io/adu-motion-video/examples/handdrawn-continuity.html
+来源配图　https://adunext.github.io/adu-motion-video/assets/tutorials/frames/continuity-2.png
+补充画面 1　https://adunext.github.io/adu-motion-video/assets/tutorials/frames/continuity-1.png
+补充画面 2　https://adunext.github.io/adu-motion-video/assets/tutorials/frames/continuity-3.png
+补充画面 3　https://adunext.github.io/adu-motion-video/assets/tutorials/frames/continuity-4.png
+动图直链　https://adunext.github.io/adu-motion-video/assets/tutorials/handdrawn-demo.gif
+
+导演说明
+叙事与节奏　让一个结果从人物已经在做的动作里长出来。收拢、施力、释放、停稳四步都发生在同一个画面里。
+构图与色彩　浅纸色背景上只留一位手绘人物和几张散纸。让双手、纸张、最后的成果卡共用一个视觉中心，以免观众在最关键的一拍找不到它。
+镜头与切点　纸张从原来的位置收向手掌，人物先低头攥紧，再抬手放出成果。让卡片最后轻晃一下，等它稳了才切镜。
+新片的声画配合　给新片的收纸动作配短促的摩擦声，手攥到最紧时停一下，卡片弹出时只给一个轻响。结尾留给观众读卡。
+换到我的选题　讲资料整理时，可以把散纸换成几条采访摘录，最后弹出一张有标题的选题卡。观众要能认出新卡是刚才这些材料整理出来的。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=adu-handdrawn-continuity)
+
+作者的八秒静音插画演示，支持在原作页重播。
+
 ### 把片名当作取景框
 
 巨型字形提供一个轮廓，产品界面只从字的内部露出。标题同时承担片名和取景框，两层信息只需要一次揭示。
@@ -1889,6 +3758,36 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=shotcraft-text-as-mask)
 
+### 从一枚头像切进它的数据
+
+上一景的实心头像在原位扩成下一景的环形图。两圆共用圆心，观众在转场中也知道这组数据属于谁。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「从一枚头像切进它的数据」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《circle-match-iris》｜Vincentwei1021｜Video ShotCraft｜单镜头示范
+原作出处与作者说明　https://github.com/Vincentwei1021/video-shotcraft/blob/main/gallery/source/circle-match-iris.md
+官方示例　https://github.com/Vincentwei1021/video-shotcraft/releases/download/gallery-media/circle-match-iris.mp4
+来源配图　https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/main/gallery/media/poster/circle-match-iris.jpg
+视频直链　https://vincentwei1021.github.io/video-shotcraft/media/circle-match-iris.mp4
+
+导演说明
+叙事与节奏　先找一个代表对象的圆，让观众锁定它；借这个圆扩大视野，把对象的下一层信息放进同一个位置。
+构图与色彩　固定圆心，第一景其余元素降亮。第二景先露出环的外形，再显示刻度和名称，别让关键数字抢在关系之前出现。
+镜头与切点　让小圆轻轻回缩后开圈，外缘向外跑，内缘逐步腾空。环形图完全站稳时才开始绘制数据。
+新片的声画配合　开圈前空一拍，用渐宽的短声像跟住半径；图表稳定之后再读对象名称和数值。
+换到我的选题　可用人物头像接该人的使用时长，或用产品圆钮接本次任务进度。先核对前后图形代表的确实是同一个对象。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=shotcraft-circle-match-iris)
+
+示例片与海报来自 Video ShotCraft 的同名镜头卡。
+
 ### 沿一道切片换场
 
 代码条带和错位切片同时承担纹理与换场功能。视线可以跟随一条移动边缘，从一个场景进入另一个。
@@ -1917,6 +3816,37 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=openmotion-a-world-connected-by-computational-fragments)
 
 OpenMotion 的可改编演示；品牌名称按其作品页标注。
+
+### 从字形的一角拉出片名
+
+贴近时只见几何结构，退出到足够远才认出是字。一个镜头同时完成悬念和报名信息的交接。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「从字形的一角拉出片名」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《Linear — Orbit》｜Linear｜OpenMotion｜原作参考视频
+原作出处与作者说明　https://x.com/linear/status/2110391930169512250
+原示例规格　1280 × 720 · 约 29 秒
+原作者完整风格说明　https://github.com/nexu-io/openmotion/tree/main/library/templates/catalog/motion-3b955ba8-2f6f-47ef-910c-79115843bd6b
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-3b955ba8-2f6f-47ef-910c-79115843bd6b/source/assets/reference-2.webp
+视频直链　https://r.open-design.ai/files/ef2408d56e114cdde9ccd81e7e3e6c021a22fbe7ccd2faa586c94d32558788cb
+
+导演说明
+叙事与节奏　让观众猜一段线条是什么。先让它闭合，再拉开看标题，随后把标题推到背景，给活动日期让位。
+构图与色彩　裁取最有辨识度的字角占满开场；完整标题和日期分前后层，网址单独留一行。
+镜头与切点　拉远时线条逐渐填实。等最后一个字能读出来，让焦点从标题移到前景日期。
+新片的声画配合　让长音覆盖镜头后退，读全标题时停半拍。日期出现只保留短促落点。
+换到我的选题　用自己的课程名或活动名，先测试只露一角是否有悬念，再排字幅和揭晓距离。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=openmotion-linear-orbit-title)
+
+视频来自 OpenMotion 收录的原作参考，配图取自该条目的对应参考帧。
 
 ### 剪影双重曝光
 
@@ -1951,6 +3881,39 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
+### 风走到哪里，街景才上色
+
+钢笔画出了公园，帽子把看不见的风带过一个个角落。用色彩跟踪它，运动范围一眼就能判断。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「风走到哪里，街景才上色」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《风去了哪里》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/urban-sketch/
+原示例规格　33.4 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/urban-sketch/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/urban-sketch/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/urban-sketch/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/urban-sketch/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/urban-sketch.mp4
+
+导演说明
+叙事与节奏　先给观众整页淡线稿，以一个容易追的物件领路。让它擦过之处才有颜色，最后停住看它走过的轨迹。
+构图与色彩　背景用少量暖灰细线，树和长椅画出轮廓即可。只在物件刚经过的位置松松地铺色，允许颜料越线。
+镜头与切点　保持帽子的朝向与速度连贯。用树干短暂遮住它，再让它从另一侧钻出去，风力的变化就有了依据。
+新片的声画配合　把风声的左右移动与物件对齐。每次转向换一种很轻的材质声，收尾时只剩远处的公园声。
+换到我的选题　适合引导观众发现地图里的地点，或者介绍一条散步路线。替换领路物时先检查剪影是否好认。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=lemo-urban-sketch)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
+
 ### 把平面街景推成纵深
 
 最有意思的是观看尺度的反转：起初可以当作一张平面画读，绕开一点，原本重合的形状才显出纵深。
@@ -1976,6 +3939,35 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
 
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=vibe-perspective)
+
+### 摆灯来回扫亮一个词
+
+字始终待在原处，画面靠一道往返的亮区逐字显影。只要看过一次灯的行程，观众就知道下一个字会在哪里亮起来。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「摆灯来回扫亮一个词」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《light-spotlight-render · LIGHT》｜Vibe Motion｜Vibe Motion｜标题灯光 · 演示动图
+原作出处与作者说明　https://github.com/vibe-motion/skills#light-spotlight-render
+原作者完整风格说明　https://github.com/vibe-motion/skills/blob/main/light-spotlight-render/SKILL.md
+动图直链　https://raw.githubusercontent.com/vibe-motion/skills/main/light-spotlight-render/assets/demo.gif
+
+导演说明
+叙事与节奏　让一盏摆动的灯决定读字顺序，先认出运动，再拼出静止的标题。
+构图与色彩　深底与暗灰字形成一层低反差轮廓，把最亮的白色留给灯光经过的局部。一个短词放在同一水平线上，让光束一次可以覆盖相邻两三个字母。
+镜头与切点　在灯靠近时一点点抬亮文字，摆到行程末端放慢，折返时从刚读过的地方重新照回。收尾可在标题读全后切黑，避免截断最后一个字。
+新片的声画配合　按一次完整往返安排一个慢节拍。把声音最重的一点放在方向改变处，让扫过字面时的声响更轻。
+换到我的选题　悬疑篇章名、展览夜场预告或播客开场都可以用。先压成两个到五个字；遇到长副题，在扫光结束后的稳定画面另行呈现。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=vibe-spotlight-pendulum)
+
+Vibe Motion 的摆灯文字示例。
 
 ### 三次闪光，三种取景
 
@@ -2006,6 +3998,36 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=shotcraft-paparazzi-flash)
 
+### 一句话散成颗粒，再收成片名
+
+长句被打散时短暂失去字形，颗粒随后在同一处聚成更短的名字。观众能感到刚才那句话被压缩成了一个词。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「一句话散成颗粒，再收成片名」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《grain-dissolve》｜Vincentwei1021｜Video ShotCraft｜单镜头示范
+原作出处与作者说明　https://github.com/Vincentwei1021/video-shotcraft/blob/main/gallery/source/grain-dissolve.md
+官方示例　https://github.com/Vincentwei1021/video-shotcraft/releases/download/gallery-media/grain-dissolve.mp4
+来源配图　https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/main/gallery/media/poster/grain-dissolve.jpg
+视频直链　https://vincentwei1021.github.io/video-shotcraft/media/grain-dissolve.mp4
+
+导演说明
+叙事与节奏　让一句简短主张先被读完，再从字边开始松动；在最模糊的一瞬换成结尾短词，重新凝固后给它留白。
+构图与色彩　长句和片名共用一条中心线，浅色字配深底，颗粒限制在字形附近。第二个词放大到与第一句接近的视觉分量。
+镜头与切点　先读后散；选区边框在颗粒最活跃时隐去。颗粒收住后完全静止，结尾才有落脚点。
+新片的声画配合　把短暂的砂粒声系在字散开的瞬间，聚拢时同步收窄，片名清楚后留一小段安静。
+换到我的选题　可将一期知识视频的中心句收成章节名，或把产品宣言收成产品名。先写出两者的语义关系再确定字数。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=shotcraft-grain-dissolve)
+
+示例片与海报来自 Video ShotCraft 的同名镜头卡。
+
 ### 会呼吸的波形海报
 
 标题静止，周围的波形负责制造节拍。把阅读和运动分配给不同图层，适合作单曲预告或节目片头。
@@ -2034,6 +4056,38 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=openmotion-living-waveform-poster)
 
 OpenMotion 的可改编演示；品牌名称按其作品页标注。
+
+### 让一句话侧过身
+
+连在一起的标语有一个能读字的正面和一条能看材质的侧边。停留时长决定观众记住文案还是颜色。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「让一句话侧过身」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《Extruded manifesto loop》｜BUCK · Comfy｜OpenMotion｜原作参考视频
+原作出处与作者说明　https://buck.co/work/comfy-brand-refresh
+原示例规格　1280 × 720 · 约 11 秒
+原作者完整风格说明　https://github.com/nexu-io/openmotion/tree/main/library/templates/catalog/motion-5ec91ccc-4243-445b-8bf3-d7d85e65a309
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-5ec91ccc-4243-445b-8bf3-d7d85e65a309/source/assets/reference-4.webp
+补充画面 1　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-5ec91ccc-4243-445b-8bf3-d7d85e65a309/source/assets/reference-2.webp
+视频直链　https://r.open-design.ai/files/669726cd4bec70ccb9af31f9d1aa7b603e6130d7095085e52af15a70eb3158c6
+
+导演说明
+叙事与节奏　先读完整句，再让它像一块有厚度的牌子共同转身。回到正面时留出默读时间。
+构图与色彩　把短句排成紧凑的两三段，正面用高反差粗字，侧面另上一种色。词块间保持窄缝。
+镜头与切点　整块文字绕同一轴摆动，侧面刚够辨认厚度就回转。开头与结尾角度对齐，做成循环。
+新片的声画配合　在正面安排读句或鼓点，侧转用一次短滑音带过。正面停留时给语言让出空间。
+换到我的选题　为栏目片头写一句短标语，字多时先改写再定尺寸。循环播放时每一轮都能完整读完。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=openmotion-comfy-extruded-type)
+
+视频来自 OpenMotion 收录的原作参考，配图取自该条目的对应参考帧。
 
 ### 倒计时分屏在零点合一
 
@@ -2068,6 +4122,39 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。
 
+### 一根线接完几段人生
+
+笔尖始终在场，画面里每次告别也成为下一幅图的起笔。最后把笔交给孩子，故事有了一个具体的落点。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「一根线接完几段人生」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《笔不离纸》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/one-line/
+原示例规格　47.5 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/one-line/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/one-line/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/one-line/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/one-line/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/one-line.mp4
+
+导演说明
+叙事与节奏　挑三件轮廓能互相接续的物件。沿上一件物件的末笔勾出下一件，在最后一个形状成形后才让笔停下。
+构图与色彩　用统一线色留足空纸。把会变形的轮廓放在视线中央，次要轮廓可以随着笔尖离开而移出画面。
+镜头与切点　给观众一个认出旧形的节拍，再开始变形。转场在两个形状共有的弧线上发生，速度自然过渡。
+新片的声画配合　让落笔声贯穿时间跳跃。一次短呼吸可标出重要转折，终点的停笔与声音同时结束。
+换到我的选题　适合人物成长或产品演变。先列出每段经历的一件物品，拿纸试画，能自然接上再用。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=lemo-one-line)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
+
 ### 隔着屏幕的鱼眼推镜
 
 轻微摩尔纹和暗角给截屏一个可感的表面。镜头走近时，黄色标记能把注意力收在一个细节上。
@@ -2093,6 +4180,35 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
 
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=vibe-fisheye)
+
+### 沿风景扫回秋天的颜色
+
+湖面和秋叶一直处在同一幅构图里，观众能直接感到颜色如何改变季节感。中心旋焦回稳以后，画面才有余裕让人读远山。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「沿风景扫回秋天的颜色」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《colorize · 黑白到彩色》｜Vibe Motion｜Vibe Motion｜色彩转场 · 演示动图
+原作出处与作者说明　https://github.com/vibe-motion/skills#colorize
+原作者完整风格说明　https://github.com/vibe-motion/skills/blob/main/colorize/SKILL.md
+动图直链　https://raw.githubusercontent.com/vibe-motion/skills/main/colorize/assets/demo.gif
+
+导演说明
+叙事与节奏　保持景物位置连续，让从单色到全彩的过渡承担一次时间或心情的变化。
+构图与色彩　先挑一幅明暗成形、又有一处主色的画面。参考把暖叶放在较近的地方，把水面和远山留给冷色；黑白阶段仍要辨认得出前后景。
+镜头与切点　起步时旋焦保持克制，让色彩随横向扫过的边缘进入。回到全彩后等边缘和倒影都稳定，再切走。
+新片的声画配合　色彩展开可以伴随一层渐宽的环境声。清晰落稳时还原水面、树叶或街声，别让扫动音盖住真正的景物。
+换到我的选题　换成服装面料时，把最有差别的色块放在扫入路径上，用同一取景解释颜色变化。适合短暂的情绪转换，若在讲修复过程，应清楚标明所示阶段。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=vibe-color-reveal-lake)
+
+Vibe Motion 的 Colorize 效果示例。
 
 ### 从指尖扩散的色彩
 
@@ -2123,6 +4239,36 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=shotcraft-palette-theme-ripple)
 
+### 四个窗口轮流抢一拍
+
+四个小场景同时存在，最重要的动作在各格先后发生。最后一起停住时，观众可以回看整个工作现场。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「四个窗口轮流抢一拍」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《quad-split-parallel-scenes》｜Vincentwei1021｜Video ShotCraft｜单镜头示范
+原作出处与作者说明　https://github.com/Vincentwei1021/video-shotcraft/blob/main/gallery/source/quad-split-parallel-scenes.md
+官方示例　https://github.com/Vincentwei1021/video-shotcraft/releases/download/gallery-media/quad-split-parallel-scenes.mp4
+来源配图　https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/main/gallery/media/poster/quad-split-parallel-scenes.jpg
+视频直链　https://vincentwei1021.github.io/video-shotcraft/media/quad-split-parallel-scenes.mp4
+
+导演说明
+叙事与节奏　从一个主画面硬切到四个同时运转的现场，安排有限的注意力按顺序走一圈，再把四格停成一张最终状态图。
+构图与色彩　四格明暗交替，各放一项醒目的动作。标签用大字号，手机上看不清的界面只截最关键区域。
+镜头与切点　给各格错开高潮：先打字，再出结果，再点批准，最后收到回执。让各动作先读清，结尾四格同停。
+新片的声画配合　共用一条节拍，把主要击点轮流分给不同格。收尾动作完成时留一次整齐的停顿，让画面有读秒空间。
+换到我的选题　适合表现发布会后台或一人制作视频的并行工作。只有真正同时进行的环节才放在一起；流程先后放到下一镜解释。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=shotcraft-quad-split-parallel-scenes)
+
+示例片与海报来自 Video ShotCraft 的同名镜头卡。
+
 ### 制作花絮叠窗
 
 窗口越叠越密，四周仍露出上一层的边。大标题最后才压住中心，花絮和标题各有一个清楚的阅读时刻。
@@ -2151,6 +4297,38 @@ OpenMotion 的可改编演示；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=openmotion-making-of-window-collage)
 
 OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。声音设计为本库对新片的建议。
+
+### 让星球排队进入焦点
+
+队列横移时每颗星球还在自转。谁移动到阅读位置，谁就获得名称，观众一次只认识一个对象。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「让星球排队进入焦点」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《Focusable planet carousel》｜Studio Freight · Perplexity｜OpenMotion｜原作参考视频
+原作出处与作者说明　https://studiofreight.com/work/perplexity-comet
+原示例规格　1920 × 1080 · 约 15 秒
+原作者完整风格说明　https://github.com/nexu-io/openmotion/tree/main/library/templates/catalog/motion-fbb00c6a-6153-4a88-b8fe-fc15ad81d15b
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-fbb00c6a-6153-4a88-b8fe-fc15ad81d15b/source/assets/reference-4.webp
+补充画面 1　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-fbb00c6a-6153-4a88-b8fe-fc15ad81d15b/source/assets/reference-2.webp
+视频直链　https://r.open-design.ai/files/b81592d5e94d6516bee0dfcc6f2c68657ed4c36e5031a8372c774aa2e193a13d
+
+导演说明
+叙事与节奏　先让队列经过，让观众理解排列规律。到主要对象时停住横移，表面仍可转动，名称这才出现。
+构图与色彩　球心沿同一高度排列，两侧保留被裁掉的邻居。给活动球一个清晰的比例变化和文字空位。
+镜头与切点　分开控制行进与自转。队列减速到位后再显示标签，下一颗开始移动时先收掉旧标签。
+新片的声画配合　队列滑动时用低声部延续，到站用短音标记。语音只在当前对象停稳后介绍它。
+换到我的选题　展示几种模型或产品版本时，给每种一个不同的表面特征；保持同一大小基准，避免暗示错误的量级。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=openmotion-comet-planet-carousel)
+
+视频来自 OpenMotion 收录的原作参考，配图取自该条目的对应参考帧。
 
 ### 在刮版河谷里一镜追鹤
 
@@ -2185,6 +4363,39 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 样片和剧照来自原站。第三方素材的署名见作品页 CREDITS。 授权仅限项目有权授权的影片和静帧；作者风格说明另按 CC BY-NC 4.0。 作者另将此片旁白排除在 CC BY 4.0 之外。
 
+### 骑过一站，多印一种颜色
+
+骑车路线和三种油墨同步叠加，同一条街到了后半段会长出前面没有的颜色。变化有积累，转场也有了理由。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「骑过一站，多印一种颜色」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《周日骑行》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/risograph/
+原示例规格　40 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/risograph/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/risograph/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/risograph/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/risograph/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/risograph.mp4
+
+导演说明
+叙事与节奏　用一种颜色交代出发地，抵达第二站时叠第二种墨。把全部油墨留到抵达终点的那幅画。
+构图与色彩　先画出互相需要叠色的色版，以纸本身承担高光。轻微错版只落在轮廓外缘，不影响路线和主角。
+镜头与切点　让车轮、路牌或树干横过镜头时完成换版。新颜色先出现在刚到的地点，再逐步进入整幅街景。
+新片的声画配合　把踏板的节奏埋入音乐，叠上新色时引进一种新乐器。抵达后保留能记住地点的环境声。
+换到我的选题　可用于三站路线、三道工序或三种原料。每多一种颜色，都要在选题里找到一种确实增加的东西。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=lemo-risograph)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
+
 ### 唱针旁的循环片名
 
 旋转的唱片让时间一直向前，横向滚动的文字给音乐留出了自己的速度。适合作歌单、播客或人物故事中段的一段停留。
@@ -2210,6 +4421,38 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
 
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=vibe-vinyl)
+
+### 圆形按钮变成回忆的窗口
+
+小圆按钮和影像窗口共用一个中心。观众像亲手打开一段画面，回到按钮时也知道该从哪里继续。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「圆形按钮变成回忆的窗口」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《Voice Circle Reveal》｜Anthropic｜OpenMotion｜原作参考视频
+原作出处与作者说明　https://x.com/claudeai/status/2080376094939603366
+原示例规格　1280 × 720 · 约 11 秒
+原作者完整风格说明　https://github.com/nexu-io/openmotion/tree/main/library/templates/catalog/motion-dac924da-010f-4445-baf3-a39cb033e48f
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-dac924da-010f-4445-baf3-a39cb033e48f/source/assets/reference-2.webp
+补充画面 1　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-dac924da-010f-4445-baf3-a39cb033e48f/source/assets/reference-4.webp
+视频直链　https://r.open-design.ai/files/9c917b1f71d6e3d95682b968d7254b4fe52e81dc6d9e89f5ff1c5d147ab0d27a
+
+导演说明
+叙事与节奏　从手边一个小控件开始，打开一段与话语有关的生活影像，再把这段经历收回原处。
+构图与色彩　按钮孤立在暖白背景中心。影像显现后给词组预留明暗差，正文出现时降低背景的细节。
+镜头与切点　让圆形边缘由按钮连续扩开。照片被看清后才逐组显示字幕，文字退场再让圆收回原来大小。
+新片的声画配合　点击启动时给一个软音，圆形扩大时引入照片所在场景的环境声，收回时自然减弱。
+换到我的选题　为播客片段或个人叙事选一张真有故事的照片。用一句话触发，记忆结束后接回同一个口播机位。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=openmotion-voice-circle-reveal)
+
+视频来自 OpenMotion 收录的原作参考，配图取自该条目的对应参考帧。
 
 ### 拆开标志，再把它拼回去
 
@@ -2239,6 +4482,202 @@ OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。
 [选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=openmotion-slack-slack)
 
 OpenMotion 提供的演示与对应封面；品牌名称按其作品页标注。声音设计为本库对新片的建议。
+
+### 让一把黄伞带路
+
+在一片交通与天气图标里，黄伞既是颜色，也是故事角色。即使抽走文字，观众也能一路找到它。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「让一把黄伞带路」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《被落下的伞》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/pictogram-motion/
+原示例规格　50 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/pictogram-motion/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/pictogram-motion/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/pictogram-motion/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/pictogram-motion/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/pictogram-motion.mp4
+
+导演说明
+叙事与节奏　挑一个带独特色彩的小物件，先让它离开主人、经过一个等候的地方，再借天气或时间变化把它送回场景。
+构图与色彩　用同一套圆、半圆和直线搭出交通、人物与天气，黄色只留给要追的物件。图标间距足够辨认方向。
+镜头与切点　借车门开合、站牌滚动和雨滴落下作切点。不同场景的主角保持近似大小，直到最后一次数量变化。
+新片的声画配合　让每一种环境有一个单独的短音色，换场时以同一个主角音型连接。整排图标打开时才扩展声场。
+换到我的选题　可用于服务流程、失物招领、配送追踪。以同一个物件或订单编号贯穿，标清它何时由谁接手。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=lemo-pictogram-motion)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
+
+### 让照片撑开笔记窗口
+
+照片落下后，后面的文字和窗口都要腾位置。短短一个拖放动作，就能说清图片成为正文的一部分。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「让照片撑开笔记窗口」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《Drop an image into a note》｜Raycast｜OpenMotion｜原作参考视频
+原作出处与作者说明　https://x.com/raycast/status/2115443575848911241
+原示例规格　720 × 746 · 约 14 秒
+原作者完整风格说明　https://github.com/nexu-io/openmotion/tree/main/library/templates/catalog/motion-5a047c70-9589-404f-a761-03273bc226ad
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-5a047c70-9589-404f-a761-03273bc226ad/source/assets/reference-4.webp
+补充画面 1　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-5a047c70-9589-404f-a761-03273bc226ad/source/assets/reference-2.webp
+视频直链　https://r.open-design.ai/files/8a19d0bc52c43efa7f446d73c80c33d534815551e757d6a66de6674469097610
+
+导演说明
+叙事与节奏　等观众读完清单，再把一个文件拖进来。最后在图片后补一行字，证明新内容和原笔记连在一起。
+构图与色彩　暗色桌面只放一个窄文档和一个彩色文件。插入后图片左右边缘沿正文对齐，游标继续留在文档中。
+镜头与切点　拖动路线从文件出发，途中始终跟住指针。松手后图片展开，再让窗口高度随内容生长。
+新片的声画配合　拖动阶段用连续轻声或保持原声，松手给一次落点；补字可留几下键声，表明编辑还在继续。
+换到我的选题　演示素材收集或旅行笔记时，文件名、清单标题和插图内容来自同一件事，用户一眼看懂为什么要拖进去。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=openmotion-raycast-note-drop)
+
+视频来自 OpenMotion 收录的原作参考，配图取自该条目的对应参考帧。
+
+### 让一句警告插进画面
+
+楼梯、电话和窗户不断缩短人物之间的距离，几帧警告文字像念头闯进来。文字越少，留下的回声越清楚。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「让一句警告插进画面」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《身后》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/text-flash-cuts/
+原示例规格　46.2 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/text-flash-cuts/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/text-flash-cuts/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/text-flash-cuts/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/text-flash-cuts/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/text-flash-cuts.mp4
+
+导演说明
+叙事与节奏　建立一段有方向的接近过程。把一个反复出现的短词放在观众将要看清真相之前，揭示后留足时间看清结果。
+构图与色彩　以黑白建筑线条交代距离，关键字只用一种强调色。长信息另找稳定镜头呈现。
+镜头与切点　交替使用越来越近的局部和极短的文字插镜，保留一两个能呼吸的长停顿。试播时调低闪切频率，检查可读性。
+新片的声画配合　靠同一段脚步、电话声或呼吸串联碎片。警告出现时短促收声，揭示前留一次真正的安静。
+换到我的选题　适合有悬念的虚构片头或人物内心独白。先规定文字替谁说话，再决定观众最终会看到什么。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=lemo-text-flash-cuts)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
+
+### 石膏外壳裂开，字留在原地
+
+外壳所有面都向外离开，中心的黑字始终没动。注意力自然从体积转到字形。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「石膏外壳裂开，字留在原地」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《A cube opens to reveal a letter》｜Harvey｜OpenMotion｜原作参考视频
+原作出处与作者说明　https://x.com/harvey/status/2089722668761432349
+原示例规格　1280 × 720 · 约 5 秒
+原作者完整风格说明　https://github.com/nexu-io/openmotion/tree/main/library/templates/catalog/motion-0dbe4710-8f5a-4cd2-9f05-530371fa899d
+来源配图　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-0dbe4710-8f5a-4cd2-9f05-530371fa899d/source/assets/reference-4.webp
+补充画面 1　https://raw.githubusercontent.com/nexu-io/openmotion/main/library/templates/catalog/motion-0dbe4710-8f5a-4cd2-9f05-530371fa899d/source/assets/reference-2.webp
+视频直链　https://r.open-design.ai/files/b9be09b4c13d15b4a2138ebc5da606460ecb0d60139c0b26e85e596d40e58528
+
+导演说明
+叙事与节奏　用旋转先交代这是实心般的物体。裂缝出现后逐步放开各面，让中心的字最后独立站住。
+构图与色彩　用侧光读出灰色立方体棱边。字在中心留足遮挡空间，壳体离开时让背景转浅。
+镜头与切点　从小转动开始，先露一道可追踪的白缝，再将各面沿不同方向送出画幅。字的尺寸和位置保持稳定。
+新片的声画配合　先用沉闷的低声建立重量；细缝初现给一次短裂声，随后让壳体分离共用一条渐弱声。
+换到我的选题　为栏目缩写或章节编号做揭晓，预先检查正面角度下外壳能否完整包住字，退场后只留最终读物。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=openmotion-harvey-plaster-cube)
+
+视频来自 OpenMotion 收录的原作参考，配图取自该条目的对应参考帧。
+
+### 让慢半拍的人先动起来
+
+火烈鸟的身体只剩剪影，错开半拍就足以认出主角。水面那圈迟到的涟漪，给它一次重新找到队形的机会。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「让慢半拍的人先动起来」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《慢半拍》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/silhouette-rhythm/
+原示例规格　49 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/silhouette-rhythm/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/silhouette-rhythm/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/silhouette-rhythm/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/silhouette-rhythm/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/silhouette-rhythm.mp4
+
+导演说明
+叙事与节奏　先建立所有角色共同的拍子，给其中一个角色安排一次迟到。留一段看它观察同伴的时间，再让它用自己的方式跟回来。
+构图与色彩　选三种不用表情也能分辨的姿势，倒影下方留空。天空亮，角色保持整块剪影。
+镜头与切点　完整重复两次队形才打破它。错拍后定住主体，让水面继续活动，再靠那个涟漪带回节拍。
+新片的声画配合　打击乐给队伍落脚，主角第一次落后时用一个靠后的短响。它把拍子找回来时，两层声音合成一次落点。
+换到我的选题　适合群体中的个体、团队配合或一个节奏梗。只用站姿和落脚点做一次无声试剪。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=lemo-silhouette-rhythm)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
+
+### 让招牌里的角色跨过整条街
+
+霓虹猫在不同店招之间移动，鱼缸与冰饮杯在故事里都真的能盛水。用招牌原来画的东西推动情节，街景就有了戏。
+
+**可复制给 AI 的完整提示词**
+
+请担任我的短片导演，为下列选题设计分镜。使用场景是单镜头 / 特效，参考风格是「让招牌里的角色跨过整条街」。
+选题 [选题]　受众 [受众]　成片 [时长/画幅]　已有素材 [已有素材]
+
+看片参考　《夜宵》｜Lemo-Opuscar by Lemomo (LemoLab)｜Lemo-Opuscar｜完整短片
+原作出处与作者说明　https://lemomo-ai.github.io/lemo-opuscar/zh/styles/neon-tubes/
+原示例规格　48 秒 · 720p 网页版
+原作者完整风格说明　https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/neon-tubes/STYLE.md
+来源配图　https://lemomo-ai.github.io/lemo-opuscar/media/films/neon-tubes/still-1-640.webp
+补充画面 1　https://lemomo-ai.github.io/lemo-opuscar/media/films/neon-tubes/still-0-640.webp
+补充画面 2　https://lemomo-ai.github.io/lemo-opuscar/media/films/neon-tubes/still-3-640.webp
+视频直链　https://lemomo-ai.github.io/lemo-opuscar-films/neon-tubes.mp4
+
+导演说明
+叙事与节奏　从一块能认出品牌或地点的招牌起步，找出第二块能接住动作的招牌。用它们的形状设计一次意外，再回到街面。
+构图与色彩　转弯处保留玻璃管弧度，灯光照到墙面和水洼；空中的薄光不能盖住灯管本体。
+镜头与切点　角色的几种灯管姿势依次亮灭。过街时先给下一块招牌的位置，角色跨过去后再切近。
+新片的声画配合　灯管轻响随亮灭改变，雨声串起整条街。意外发生时允许招牌短暂熄灯，让环境接管声场。
+换到我的选题　适合夜市、店铺或城市片头。先盘点街上真实存在的招牌图形，再决定主角从哪里进出。
+
+先打开原作与画面参考，说出一个实际看见、想用在新片里的细节。若链接无法读取，说明看到了哪些材料、还缺什么，需要时请我补传原片或截图。
+按目标时长列出分镜。每镜写起止时间、主体动作、怎样入镜、在哪个动作或画面上切出，以及声音落在哪一拍。优先安排我已有的素材，并标出哪几镜需要补拍或生成。
+如果我要求交付成片，请按这份分镜生成或剪辑并导出视频。如果你只能输出文字，请给出可直接使用的逐镜生成提示词和剪辑指令。
+
+[选片卡](https://averrryhu.github.io/avery-motion-atlas/?scene=shot&ref=lemo-neon-tubes)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 项目有权授权的样片与剧照采用 CC BY 4.0；原作者风格文档为 CC BY-NC 4.0。第三方素材见原项目该片的 CREDITS。
 
 ## 自制样片
 
